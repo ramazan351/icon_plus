@@ -1,1451 +1,1439 @@
-﻿// ignore_for_file: constant_identifier_names, unused_field
+// ignore_for_file: constant_identifier_names, unused_field
 
 import 'package:flutter/widgets.dart';
 
-class PixelArtIconData {
-  final int code;
-
-  const PixelArtIconData(this.code);
-
-  IconData get iconData => IconData(
-        code,
-        fontFamily: 'PixelArtIcons',
-        fontPackage: 'icon_plus',
-      );
-}
-
 class PixelArtIcons {
   /// PixelArtIcons'  4g Icon
-  static const num4g = PixelArtIconData(0xe900);
+    static const IconData num4g = IconData(0xe900, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons'  4k Icon
-  static const num4k = PixelArtIconData(0xe901);
+    static const IconData num4k = IconData(0xe901, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' k box Icon
-  static const k_box = PixelArtIconData(0xe902);
+    static const IconData k_box = IconData(0xe902, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons'  5g Icon
-  static const num5g = PixelArtIconData(0xe903);
+    static const IconData num5g = IconData(0xe903, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' ab testing Icon
-  static const ab_testing = PixelArtIconData(0xe904);
+    static const IconData ab_testing = IconData(0xe904, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' ac Icon
-  static const ac = PixelArtIconData(0xe905);
+    static const IconData ac = IconData(0xe905, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' add box Icon
-  static const add_box = PixelArtIconData(0xe906);
+    static const IconData add_box = IconData(0xe906, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' add box multiple Icon
-  static const add_box_multiple = PixelArtIconData(0xe907);
+    static const IconData add_box_multiple = IconData(0xe907, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' add col Icon
-  static const add_col = PixelArtIconData(0xe908);
+    static const IconData add_col = IconData(0xe908, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' add grid Icon
-  static const add_grid = PixelArtIconData(0xe909);
+    static const IconData add_grid = IconData(0xe909, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' add row Icon
-  static const add_row = PixelArtIconData(0xe90a);
+    static const IconData add_row = IconData(0xe90a, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' alert Icon
-  static const alert = PixelArtIconData(0xe90b);
+    static const IconData alert = IconData(0xe90b, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' align center Icon
-  static const align_center = PixelArtIconData(0xe90c);
+    static const IconData align_center = IconData(0xe90c, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' align justify Icon
-  static const align_justify = PixelArtIconData(0xe90d);
+    static const IconData align_justify = IconData(0xe90d, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' align left Icon
-  static const align_left = PixelArtIconData(0xe90e);
+    static const IconData align_left = IconData(0xe90e, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' align right Icon
-  static const align_right = PixelArtIconData(0xe90f);
+    static const IconData align_right = IconData(0xe90f, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' analytics Icon
-  static const analytics = PixelArtIconData(0xe910);
+    static const IconData analytics = IconData(0xe910, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' anchor Icon
-  static const anchor = PixelArtIconData(0xe911);
+    static const IconData anchor = IconData(0xe911, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' android Icon
-  static const android = PixelArtIconData(0xe912);
+    static const IconData android = IconData(0xe912, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' animation Icon
-  static const animation = PixelArtIconData(0xe913);
+    static const IconData animation = IconData(0xe913, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' archive Icon
-  static const archive = PixelArtIconData(0xe914);
+    static const IconData archive = IconData(0xe914, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' arrow bar down Icon
-  static const arrow_bar_down = PixelArtIconData(0xe915);
+    static const IconData arrow_bar_down = IconData(0xe915, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' arrow bar left Icon
-  static const arrow_bar_left = PixelArtIconData(0xe916);
+    static const IconData arrow_bar_left = IconData(0xe916, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' arrow bar right Icon
-  static const arrow_bar_right = PixelArtIconData(0xe917);
+    static const IconData arrow_bar_right = IconData(0xe917, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' arrow bar up Icon
-  static const arrow_bar_up = PixelArtIconData(0xe918);
+    static const IconData arrow_bar_up = IconData(0xe918, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' arrow down Icon
-  static const arrow_down = PixelArtIconData(0xe919);
+    static const IconData arrow_down = IconData(0xe919, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' arrow down box Icon
-  static const arrow_down_box = PixelArtIconData(0xe91a);
+    static const IconData arrow_down_box = IconData(0xe91a, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' arrow left Icon
-  static const arrow_left = PixelArtIconData(0xe91b);
+    static const IconData arrow_left = IconData(0xe91b, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' arrow left box Icon
-  static const arrow_left_box = PixelArtIconData(0xe91c);
+    static const IconData arrow_left_box = IconData(0xe91c, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' arrow right Icon
-  static const arrow_right = PixelArtIconData(0xe91d);
+    static const IconData arrow_right = IconData(0xe91d, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' arrow right box Icon
-  static const arrow_right_box = PixelArtIconData(0xe91e);
+    static const IconData arrow_right_box = IconData(0xe91e, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' arrows horizontal Icon
-  static const arrows_horizontal = PixelArtIconData(0xe91f);
+    static const IconData arrows_horizontal = IconData(0xe91f, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' arrows vertical Icon
-  static const arrows_vertical = PixelArtIconData(0xe920);
+    static const IconData arrows_vertical = IconData(0xe920, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' arrow up Icon
-  static const arrow_up = PixelArtIconData(0xe921);
+    static const IconData arrow_up = IconData(0xe921, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' arrow up box Icon
-  static const arrow_up_box = PixelArtIconData(0xe922);
+    static const IconData arrow_up_box = IconData(0xe922, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' article Icon
-  static const article = PixelArtIconData(0xe923);
+    static const IconData article = IconData(0xe923, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' article multiple Icon
-  static const article_multiple = PixelArtIconData(0xe924);
+    static const IconData article_multiple = IconData(0xe924, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' art text Icon
-  static const art_text = PixelArtIconData(0xe925);
+    static const IconData art_text = IconData(0xe925, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' aspect ratio Icon
-  static const aspect_ratio = PixelArtIconData(0xe926);
+    static const IconData aspect_ratio = IconData(0xe926, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' at Icon
-  static const at = PixelArtIconData(0xe927);
+    static const IconData at = IconData(0xe927, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' attachment Icon
-  static const attachment = PixelArtIconData(0xe928);
+    static const IconData attachment = IconData(0xe928, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' audio device Icon
-  static const audio_device = PixelArtIconData(0xe929);
+    static const IconData audio_device = IconData(0xe929, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' avatar Icon
-  static const avatar = PixelArtIconData(0xe92a);
+    static const IconData avatar = IconData(0xe92a, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' backburger Icon
-  static const backburger = PixelArtIconData(0xe92b);
+    static const IconData backburger = IconData(0xe92b, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' battery Icon
-  static const battery = PixelArtIconData(0xe92c);
+    static const IconData battery = IconData(0xe92c, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' battery 1 Icon
-  static const battery_1 = PixelArtIconData(0xe92d);
+    static const IconData battery_1 = IconData(0xe92d, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' battery 2 Icon
-  static const battery_2 = PixelArtIconData(0xe92e);
+    static const IconData battery_2 = IconData(0xe92e, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' battery charging Icon
-  static const battery_charging = PixelArtIconData(0xe92f);
+    static const IconData battery_charging = IconData(0xe92f, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' battery full Icon
-  static const battery_full = PixelArtIconData(0xe930);
+    static const IconData battery_full = IconData(0xe930, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' bed Icon
-  static const bed = PixelArtIconData(0xe931);
+    static const IconData bed = IconData(0xe931, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' bitcoin Icon
-  static const bitcoin = PixelArtIconData(0xe932);
+    static const IconData bitcoin = IconData(0xe932, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' bluetooth Icon
-  static const bluetooth = PixelArtIconData(0xe933);
+    static const IconData bluetooth = IconData(0xe933, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' book Icon
-  static const book = PixelArtIconData(0xe934);
+    static const IconData book = IconData(0xe934, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' bookmark Icon
-  static const bookmark = PixelArtIconData(0xe935);
+    static const IconData bookmark = IconData(0xe935, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' bookmarks Icon
-  static const bookmarks = PixelArtIconData(0xe936);
+    static const IconData bookmarks = IconData(0xe936, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' book open Icon
-  static const book_open = PixelArtIconData(0xe937);
+    static const IconData book_open = IconData(0xe937, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' briefcase Icon
-  static const briefcase = PixelArtIconData(0xe938);
+    static const IconData briefcase = IconData(0xe938, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' briefcase account Icon
-  static const briefcase_account = PixelArtIconData(0xe939);
+    static const IconData briefcase_account = IconData(0xe939, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' briefcase check Icon
-  static const briefcase_check = PixelArtIconData(0xe93a);
+    static const IconData briefcase_check = IconData(0xe93a, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' briefcase delete Icon
-  static const briefcase_delete = PixelArtIconData(0xe93b);
+    static const IconData briefcase_delete = IconData(0xe93b, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' briefcase download Icon
-  static const briefcase_download = PixelArtIconData(0xe93c);
+    static const IconData briefcase_download = IconData(0xe93c, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' briefcase minus Icon
-  static const briefcase_minus = PixelArtIconData(0xe93d);
+    static const IconData briefcase_minus = IconData(0xe93d, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' briefcase plus Icon
-  static const briefcase_plus = PixelArtIconData(0xe93e);
+    static const IconData briefcase_plus = IconData(0xe93e, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' briefcase search Icon
-  static const briefcase_search = PixelArtIconData(0xe93f);
+    static const IconData briefcase_search = IconData(0xe93f, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' briefcase search 1 Icon
-  static const briefcase_search_1 = PixelArtIconData(0xe940);
+    static const IconData briefcase_search_1 = IconData(0xe940, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' briefcase upload Icon
-  static const briefcase_upload = PixelArtIconData(0xe941);
+    static const IconData briefcase_upload = IconData(0xe941, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' bug Icon
-  static const bug = PixelArtIconData(0xe942);
+    static const IconData bug = IconData(0xe942, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' building Icon
-  static const building = PixelArtIconData(0xe943);
+    static const IconData building = IconData(0xe943, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' building community Icon
-  static const building_community = PixelArtIconData(0xe944);
+    static const IconData building_community = IconData(0xe944, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' buildings Icon
-  static const buildings = PixelArtIconData(0xe945);
+    static const IconData buildings = IconData(0xe945, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' building skyscraper Icon
-  static const building_skyscraper = PixelArtIconData(0xe946);
+    static const IconData building_skyscraper = IconData(0xe946, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' bulletlist Icon
-  static const bulletlist = PixelArtIconData(0xe947);
+    static const IconData bulletlist = IconData(0xe947, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' bullseye Icon
-  static const bullseye = PixelArtIconData(0xe948);
+    static const IconData bullseye = IconData(0xe948, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' bullseye arrow Icon
-  static const bullseye_arrow = PixelArtIconData(0xe949);
+    static const IconData bullseye_arrow = IconData(0xe949, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' bus Icon
-  static const bus = PixelArtIconData(0xe94a);
+    static const IconData bus = IconData(0xe94a, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' cake Icon
-  static const cake = PixelArtIconData(0xe94b);
+    static const IconData cake = IconData(0xe94b, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' calculator Icon
-  static const calculator = PixelArtIconData(0xe94c);
+    static const IconData calculator = IconData(0xe94c, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' calendar Icon
-  static const calendar = PixelArtIconData(0xe94d);
+    static const IconData calendar = IconData(0xe94d, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' calendar alert Icon
-  static const calendar_alert = PixelArtIconData(0xe94e);
+    static const IconData calendar_alert = IconData(0xe94e, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' calendar arrow left Icon
-  static const calendar_arrow_left = PixelArtIconData(0xe94f);
+    static const IconData calendar_arrow_left = IconData(0xe94f, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' calendar arrow right Icon
-  static const calendar_arrow_right = PixelArtIconData(0xe950);
+    static const IconData calendar_arrow_right = IconData(0xe950, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' calendar check Icon
-  static const calendar_check = PixelArtIconData(0xe951);
+    static const IconData calendar_check = IconData(0xe951, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' calendar export Icon
-  static const calendar_export = PixelArtIconData(0xe952);
+    static const IconData calendar_export = IconData(0xe952, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' calendar grid Icon
-  static const calendar_grid = PixelArtIconData(0xe953);
+    static const IconData calendar_grid = IconData(0xe953, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' calendar import Icon
-  static const calendar_import = PixelArtIconData(0xe954);
+    static const IconData calendar_import = IconData(0xe954, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' calendar minus Icon
-  static const calendar_minus = PixelArtIconData(0xe955);
+    static const IconData calendar_minus = IconData(0xe955, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' calendar month Icon
-  static const calendar_month = PixelArtIconData(0xe956);
+    static const IconData calendar_month = IconData(0xe956, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' calendar multiple Icon
-  static const calendar_multiple = PixelArtIconData(0xe957);
+    static const IconData calendar_multiple = IconData(0xe957, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' calendar multiple check Icon
-  static const calendar_multiple_check = PixelArtIconData(0xe958);
+    static const IconData calendar_multiple_check = IconData(0xe958, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' calendar plus Icon
-  static const calendar_plus = PixelArtIconData(0xe959);
+    static const IconData calendar_plus = IconData(0xe959, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' calendar range Icon
-  static const calendar_range = PixelArtIconData(0xe95a);
+    static const IconData calendar_range = IconData(0xe95a, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' calendar remove Icon
-  static const calendar_remove = PixelArtIconData(0xe95b);
+    static const IconData calendar_remove = IconData(0xe95b, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' calendar search Icon
-  static const calendar_search = PixelArtIconData(0xe95c);
+    static const IconData calendar_search = IconData(0xe95c, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' calendar sort ascending Icon
-  static const calendar_sort_ascending = PixelArtIconData(0xe95d);
+    static const IconData calendar_sort_ascending = IconData(0xe95d, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' calendar sort descending Icon
-  static const calendar_sort_descending = PixelArtIconData(0xe95e);
+    static const IconData calendar_sort_descending = IconData(0xe95e, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' calendar text Icon
-  static const calendar_text = PixelArtIconData(0xe95f);
+    static const IconData calendar_text = IconData(0xe95f, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' calendar today Icon
-  static const calendar_today = PixelArtIconData(0xe960);
+    static const IconData calendar_today = IconData(0xe960, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' calendar tomorrow Icon
-  static const calendar_tomorrow = PixelArtIconData(0xe961);
+    static const IconData calendar_tomorrow = IconData(0xe961, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' calendar week Icon
-  static const calendar_week = PixelArtIconData(0xe962);
+    static const IconData calendar_week = IconData(0xe962, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' calendar week begin Icon
-  static const calendar_week_begin = PixelArtIconData(0xe963);
+    static const IconData calendar_week_begin = IconData(0xe963, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' calendar weekend Icon
-  static const calendar_weekend = PixelArtIconData(0xe964);
+    static const IconData calendar_weekend = IconData(0xe964, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' camera Icon
-  static const camera = PixelArtIconData(0xe965);
+    static const IconData camera = IconData(0xe965, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' camera add Icon
-  static const camera_add = PixelArtIconData(0xe966);
+    static const IconData camera_add = IconData(0xe966, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' camera alt Icon
-  static const camera_alt = PixelArtIconData(0xe967);
+    static const IconData camera_alt = IconData(0xe967, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' camera face Icon
-  static const camera_face = PixelArtIconData(0xe968);
+    static const IconData camera_face = IconData(0xe968, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' car Icon
-  static const car = PixelArtIconData(0xe969);
+    static const IconData car = IconData(0xe969, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' card Icon
-  static const card = PixelArtIconData(0xe96a);
+    static const IconData card = IconData(0xe96a, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' card id Icon
-  static const card_id = PixelArtIconData(0xe96b);
+    static const IconData card_id = IconData(0xe96b, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' card plus Icon
-  static const card_plus = PixelArtIconData(0xe96c);
+    static const IconData card_plus = IconData(0xe96c, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' card stack Icon
-  static const card_stack = PixelArtIconData(0xe96d);
+    static const IconData card_stack = IconData(0xe96d, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' card text Icon
-  static const card_text = PixelArtIconData(0xe96e);
+    static const IconData card_text = IconData(0xe96e, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' cart Icon
-  static const cart = PixelArtIconData(0xe96f);
+    static const IconData cart = IconData(0xe96f, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' cast Icon
-  static const cast = PixelArtIconData(0xe970);
+    static const IconData cast = IconData(0xe970, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' cellular signal 0 Icon
-  static const cellular_signal_0 = PixelArtIconData(0xe971);
+    static const IconData cellular_signal_0 = IconData(0xe971, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' cellular signal 1 Icon
-  static const cellular_signal_1 = PixelArtIconData(0xe972);
+    static const IconData cellular_signal_1 = IconData(0xe972, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' cellular signal 2 Icon
-  static const cellular_signal_2 = PixelArtIconData(0xe973);
+    static const IconData cellular_signal_2 = IconData(0xe973, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' cellular signal 3 Icon
-  static const cellular_signal_3 = PixelArtIconData(0xe974);
+    static const IconData cellular_signal_3 = IconData(0xe974, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' cellular signal off Icon
-  static const cellular_signal_off = PixelArtIconData(0xe975);
+    static const IconData cellular_signal_off = IconData(0xe975, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' chart Icon
-  static const chart = PixelArtIconData(0xe976);
+    static const IconData chart = IconData(0xe976, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' chart add Icon
-  static const chart_add = PixelArtIconData(0xe977);
+    static const IconData chart_add = IconData(0xe977, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' chart bar Icon
-  static const chart_bar = PixelArtIconData(0xe978);
+    static const IconData chart_bar = IconData(0xe978, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' chart delete Icon
-  static const chart_delete = PixelArtIconData(0xe979);
+    static const IconData chart_delete = IconData(0xe979, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' chart minus Icon
-  static const chart_minus = PixelArtIconData(0xe97a);
+    static const IconData chart_minus = IconData(0xe97a, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' chart multiple Icon
-  static const chart_multiple = PixelArtIconData(0xe97b);
+    static const IconData chart_multiple = IconData(0xe97b, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' chat Icon
-  static const chat = PixelArtIconData(0xe97c);
+    static const IconData chat = IconData(0xe97c, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' check Icon
-  static const check = PixelArtIconData(0xe97d);
+    static const IconData check = IconData(0xe97d, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' checkbox Icon
-  static const checkbox = PixelArtIconData(0xe97e);
+    static const IconData checkbox = IconData(0xe97e, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' checkbox on Icon
-  static const checkbox_on = PixelArtIconData(0xe97f);
+    static const IconData checkbox_on = IconData(0xe97f, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' check double Icon
-  static const check_double = PixelArtIconData(0xe980);
+    static const IconData check_double = IconData(0xe980, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' checklist Icon
-  static const checklist = PixelArtIconData(0xe981);
+    static const IconData checklist = IconData(0xe981, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' chess Icon
-  static const chess = PixelArtIconData(0xe982);
+    static const IconData chess = IconData(0xe982, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' chevron down Icon
-  static const chevron_down = PixelArtIconData(0xe983);
+    static const IconData chevron_down = IconData(0xe983, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' chevron left Icon
-  static const chevron_left = PixelArtIconData(0xe984);
+    static const IconData chevron_left = IconData(0xe984, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' chevron right Icon
-  static const chevron_right = PixelArtIconData(0xe985);
+    static const IconData chevron_right = IconData(0xe985, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' chevrons horizontal Icon
-  static const chevrons_horizontal = PixelArtIconData(0xe986);
+    static const IconData chevrons_horizontal = IconData(0xe986, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' chevrons vertical Icon
-  static const chevrons_vertical = PixelArtIconData(0xe987);
+    static const IconData chevrons_vertical = IconData(0xe987, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' chevron up Icon
-  static const chevron_up = PixelArtIconData(0xe988);
+    static const IconData chevron_up = IconData(0xe988, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' circle Icon
-  static const circle = PixelArtIconData(0xe989);
+    static const IconData circle = IconData(0xe989, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' clipboard Icon
-  static const clipboard = PixelArtIconData(0xe98a);
+    static const IconData clipboard = IconData(0xe98a, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' clock Icon
-  static const clock = PixelArtIconData(0xe98b);
+    static const IconData clock = IconData(0xe98b, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' close Icon
-  static const close = PixelArtIconData(0xe98c);
+    static const IconData close = IconData(0xe98c, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' close box Icon
-  static const close_box = PixelArtIconData(0xe98d);
+    static const IconData close_box = IconData(0xe98d, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' cloud Icon
-  static const cloud = PixelArtIconData(0xe98e);
+    static const IconData cloud = IconData(0xe98e, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' cloud done Icon
-  static const cloud_done = PixelArtIconData(0xe98f);
+    static const IconData cloud_done = IconData(0xe98f, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' cloud download Icon
-  static const cloud_download = PixelArtIconData(0xe990);
+    static const IconData cloud_download = IconData(0xe990, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' cloud moon Icon
-  static const cloud_moon = PixelArtIconData(0xe991);
+    static const IconData cloud_moon = IconData(0xe991, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' cloud sun Icon
-  static const cloud_sun = PixelArtIconData(0xe992);
+    static const IconData cloud_sun = IconData(0xe992, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' cloud upload Icon
-  static const cloud_upload = PixelArtIconData(0xe993);
+    static const IconData cloud_upload = IconData(0xe993, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' cocktail Icon
-  static const cocktail = PixelArtIconData(0xe994);
+    static const IconData cocktail = IconData(0xe994, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' code Icon
-  static const code = PixelArtIconData(0xe995);
+    static const IconData code = IconData(0xe995, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' coffee Icon
-  static const coffee = PixelArtIconData(0xe996);
+    static const IconData coffee = IconData(0xe996, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' coffee alt Icon
-  static const coffee_alt = PixelArtIconData(0xe997);
+    static const IconData coffee_alt = IconData(0xe997, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' coin Icon
-  static const coin = PixelArtIconData(0xe998);
+    static const IconData coin = IconData(0xe998, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' collapse Icon
-  static const collapse = PixelArtIconData(0xe999);
+    static const IconData collapse = IconData(0xe999, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' colors swatch Icon
-  static const colors_swatch = PixelArtIconData(0xe99a);
+    static const IconData colors_swatch = IconData(0xe99a, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' command Icon
-  static const command = PixelArtIconData(0xe99b);
+    static const IconData command = IconData(0xe99b, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' comment Icon
-  static const comment = PixelArtIconData(0xe99c);
+    static const IconData comment = IconData(0xe99c, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' contact Icon
-  static const contact = PixelArtIconData(0xe99d);
+    static const IconData contact = IconData(0xe99d, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' contact delete Icon
-  static const contact_delete = PixelArtIconData(0xe99e);
+    static const IconData contact_delete = IconData(0xe99e, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' contact multiple Icon
-  static const contact_multiple = PixelArtIconData(0xe99f);
+    static const IconData contact_multiple = IconData(0xe99f, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' contact plus Icon
-  static const contact_plus = PixelArtIconData(0xe9a0);
+    static const IconData contact_plus = IconData(0xe9a0, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' copy Icon
-  static const copy = PixelArtIconData(0xe9a1);
+    static const IconData copy = IconData(0xe9a1, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' corner down left Icon
-  static const corner_down_left = PixelArtIconData(0xe9a2);
+    static const IconData corner_down_left = IconData(0xe9a2, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' corner down right Icon
-  static const corner_down_right = PixelArtIconData(0xe9a3);
+    static const IconData corner_down_right = IconData(0xe9a3, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' corner left down Icon
-  static const corner_left_down = PixelArtIconData(0xe9a4);
+    static const IconData corner_left_down = IconData(0xe9a4, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' corner left up Icon
-  static const corner_left_up = PixelArtIconData(0xe9a5);
+    static const IconData corner_left_up = IconData(0xe9a5, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' corner right down Icon
-  static const corner_right_down = PixelArtIconData(0xe9a6);
+    static const IconData corner_right_down = IconData(0xe9a6, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' corner right up Icon
-  static const corner_right_up = PixelArtIconData(0xe9a7);
+    static const IconData corner_right_up = IconData(0xe9a7, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' corner up left Icon
-  static const corner_up_left = PixelArtIconData(0xe9a8);
+    static const IconData corner_up_left = IconData(0xe9a8, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' corner up right Icon
-  static const corner_up_right = PixelArtIconData(0xe9a9);
+    static const IconData corner_up_right = IconData(0xe9a9, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' credit card Icon
-  static const credit_card = PixelArtIconData(0xe9aa);
+    static const IconData credit_card = IconData(0xe9aa, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' credit card delete Icon
-  static const credit_card_delete = PixelArtIconData(0xe9ab);
+    static const IconData credit_card_delete = IconData(0xe9ab, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' credit card minus Icon
-  static const credit_card_minus = PixelArtIconData(0xe9ac);
+    static const IconData credit_card_minus = IconData(0xe9ac, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' credit card multiple Icon
-  static const credit_card_multiple = PixelArtIconData(0xe9ad);
+    static const IconData credit_card_multiple = IconData(0xe9ad, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' credit card plus Icon
-  static const credit_card_plus = PixelArtIconData(0xe9ae);
+    static const IconData credit_card_plus = IconData(0xe9ae, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' credit card settings Icon
-  static const credit_card_settings = PixelArtIconData(0xe9af);
+    static const IconData credit_card_settings = IconData(0xe9af, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' credit card wireless Icon
-  static const credit_card_wireless = PixelArtIconData(0xe9b0);
+    static const IconData credit_card_wireless = IconData(0xe9b0, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' crop Icon
-  static const crop = PixelArtIconData(0xe9b1);
+    static const IconData crop = IconData(0xe9b1, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' cut Icon
-  static const cut = PixelArtIconData(0xe9b2);
+    static const IconData cut = IconData(0xe9b2, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' dashbaord Icon
-  static const dashbaord = PixelArtIconData(0xe9b3);
+    static const IconData dashbaord = IconData(0xe9b3, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' debug Icon
-  static const debug = PixelArtIconData(0xe9b4);
+    static const IconData debug = IconData(0xe9b4, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' debug check Icon
-  static const debug_check = PixelArtIconData(0xe9b5);
+    static const IconData debug_check = IconData(0xe9b5, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' debug off Icon
-  static const debug_off = PixelArtIconData(0xe9b6);
+    static const IconData debug_off = IconData(0xe9b6, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' debug pause Icon
-  static const debug_pause = PixelArtIconData(0xe9b7);
+    static const IconData debug_pause = IconData(0xe9b7, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' debug play Icon
-  static const debug_play = PixelArtIconData(0xe9b8);
+    static const IconData debug_play = IconData(0xe9b8, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' debug stop Icon
-  static const debug_stop = PixelArtIconData(0xe9b9);
+    static const IconData debug_stop = IconData(0xe9b9, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' delete Icon
-  static const delete = PixelArtIconData(0xe9ba);
+    static const IconData delete = IconData(0xe9ba, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' deskphone Icon
-  static const deskphone = PixelArtIconData(0xe9bb);
+    static const IconData deskphone = IconData(0xe9bb, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' device laptop Icon
-  static const device_laptop = PixelArtIconData(0xe9bc);
+    static const IconData device_laptop = IconData(0xe9bc, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' device phone Icon
-  static const device_phone = PixelArtIconData(0xe9bd);
+    static const IconData device_phone = IconData(0xe9bd, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' devices Icon
-  static const devices = PixelArtIconData(0xe9be);
+    static const IconData devices = IconData(0xe9be, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' device tablet Icon
-  static const device_tablet = PixelArtIconData(0xe9bf);
+    static const IconData device_tablet = IconData(0xe9bf, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' device tv Icon
-  static const device_tv = PixelArtIconData(0xe9c0);
+    static const IconData device_tv = IconData(0xe9c0, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' device tv smart Icon
-  static const device_tv_smart = PixelArtIconData(0xe9c1);
+    static const IconData device_tv_smart = IconData(0xe9c1, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' device vibrate Icon
-  static const device_vibrate = PixelArtIconData(0xe9c2);
+    static const IconData device_vibrate = IconData(0xe9c2, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' device watch Icon
-  static const device_watch = PixelArtIconData(0xe9c3);
+    static const IconData device_watch = IconData(0xe9c3, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' dice Icon
-  static const dice = PixelArtIconData(0xe9c4);
+    static const IconData dice = IconData(0xe9c4, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' dollar Icon
-  static const dollar = PixelArtIconData(0xe9c5);
+    static const IconData dollar = IconData(0xe9c5, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' downasaur Icon
-  static const downasaur = PixelArtIconData(0xe9c6);
+    static const IconData downasaur = IconData(0xe9c6, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' download Icon
-  static const download = PixelArtIconData(0xe9c7);
+    static const IconData download = IconData(0xe9c7, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' draft Icon
-  static const draft = PixelArtIconData(0xe9c8);
+    static const IconData draft = IconData(0xe9c8, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' drag and drop Icon
-  static const drag_and_drop = PixelArtIconData(0xe9c9);
+    static const IconData drag_and_drop = IconData(0xe9c9, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' drop Icon
-  static const drop = PixelArtIconData(0xe9ca);
+    static const IconData drop = IconData(0xe9ca, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' drop area Icon
-  static const drop_area = PixelArtIconData(0xe9cb);
+    static const IconData drop_area = IconData(0xe9cb, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' drop full Icon
-  static const drop_full = PixelArtIconData(0xe9cc);
+    static const IconData drop_full = IconData(0xe9cc, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' drop half Icon
-  static const drop_half = PixelArtIconData(0xe9cd);
+    static const IconData drop_half = IconData(0xe9cd, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' duplicate Icon
-  static const duplicate = PixelArtIconData(0xe9ce);
+    static const IconData duplicate = IconData(0xe9ce, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' duplicate alt Icon
-  static const duplicate_alt = PixelArtIconData(0xe9cf);
+    static const IconData duplicate_alt = IconData(0xe9cf, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' edit Icon
-  static const edit = PixelArtIconData(0xe9d0);
+    static const IconData edit = IconData(0xe9d0, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' edit box Icon
-  static const edit_box = PixelArtIconData(0xe9d1);
+    static const IconData edit_box = IconData(0xe9d1, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' euro Icon
-  static const euro = PixelArtIconData(0xe9d2);
+    static const IconData euro = IconData(0xe9d2, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' expand Icon
-  static const expand = PixelArtIconData(0xe9d3);
+    static const IconData expand = IconData(0xe9d3, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' external link Icon
-  static const external_link = PixelArtIconData(0xe9d4);
+    static const IconData external_link = IconData(0xe9d4, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' eye Icon
-  static const eye = PixelArtIconData(0xe9d5);
+    static const IconData eye = IconData(0xe9d5, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' eye closed Icon
-  static const eye_closed = PixelArtIconData(0xe9d6);
+    static const IconData eye_closed = IconData(0xe9d6, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' file Icon
-  static const file = PixelArtIconData(0xe9d7);
+    static const IconData file = IconData(0xe9d7, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' file alt Icon
-  static const file_alt = PixelArtIconData(0xe9d8);
+    static const IconData file_alt = IconData(0xe9d8, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' file delete Icon
-  static const file_delete = PixelArtIconData(0xe9d9);
+    static const IconData file_delete = IconData(0xe9d9, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' file flash Icon
-  static const file_flash = PixelArtIconData(0xe9da);
+    static const IconData file_flash = IconData(0xe9da, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' file minus Icon
-  static const file_minus = PixelArtIconData(0xe9db);
+    static const IconData file_minus = IconData(0xe9db, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' file multiple Icon
-  static const file_multiple = PixelArtIconData(0xe9dc);
+    static const IconData file_multiple = IconData(0xe9dc, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' file off Icon
-  static const file_off = PixelArtIconData(0xe9dd);
+    static const IconData file_off = IconData(0xe9dd, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' file plus Icon
-  static const file_plus = PixelArtIconData(0xe9de);
+    static const IconData file_plus = IconData(0xe9de, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' fill Icon
-  static const fill = PixelArtIconData(0xe9df);
+    static const IconData fill = IconData(0xe9df, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' fill half Icon
-  static const fill_half = PixelArtIconData(0xe9e0);
+    static const IconData fill_half = IconData(0xe9e0, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' flag Icon
-  static const flag = PixelArtIconData(0xe9e1);
+    static const IconData flag = IconData(0xe9e1, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' flatten Icon
-  static const flatten = PixelArtIconData(0xe9e2);
+    static const IconData flatten = IconData(0xe9e2, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' flip to back Icon
-  static const flip_to_back = PixelArtIconData(0xe9e3);
+    static const IconData flip_to_back = IconData(0xe9e3, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' flip to front Icon
-  static const flip_to_front = PixelArtIconData(0xe9e4);
+    static const IconData flip_to_front = IconData(0xe9e4, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' float center Icon
-  static const float_center = PixelArtIconData(0xe9e5);
+    static const IconData float_center = IconData(0xe9e5, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' float left Icon
-  static const float_left = PixelArtIconData(0xe9e6);
+    static const IconData float_left = IconData(0xe9e6, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' float right Icon
-  static const float_right = PixelArtIconData(0xe9e7);
+    static const IconData float_right = IconData(0xe9e7, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' folder Icon
-  static const folder = PixelArtIconData(0xe9e8);
+    static const IconData folder = IconData(0xe9e8, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' folder minus Icon
-  static const folder_minus = PixelArtIconData(0xe9e9);
+    static const IconData folder_minus = IconData(0xe9e9, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' folder plus Icon
-  static const folder_plus = PixelArtIconData(0xe9ea);
+    static const IconData folder_plus = IconData(0xe9ea, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' folder x Icon
-  static const folder_x = PixelArtIconData(0xe9eb);
+    static const IconData folder_x = IconData(0xe9eb, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' forward Icon
-  static const forward = PixelArtIconData(0xe9ec);
+    static const IconData forward = IconData(0xe9ec, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' forwardburger Icon
-  static const forwardburger = PixelArtIconData(0xe9ed);
+    static const IconData forwardburger = IconData(0xe9ed, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' frame Icon
-  static const frame = PixelArtIconData(0xe9ee);
+    static const IconData frame = IconData(0xe9ee, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' frame add Icon
-  static const frame_add = PixelArtIconData(0xe9ef);
+    static const IconData frame_add = IconData(0xe9ef, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' frame check Icon
-  static const frame_check = PixelArtIconData(0xe9f0);
+    static const IconData frame_check = IconData(0xe9f0, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' frame delete Icon
-  static const frame_delete = PixelArtIconData(0xe9f1);
+    static const IconData frame_delete = IconData(0xe9f1, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' frame minus Icon
-  static const frame_minus = PixelArtIconData(0xe9f2);
+    static const IconData frame_minus = IconData(0xe9f2, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' gamepad Icon
-  static const gamepad = PixelArtIconData(0xe9f3);
+    static const IconData gamepad = IconData(0xe9f3, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' gif Icon
-  static const gif = PixelArtIconData(0xe9f4);
+    static const IconData gif = IconData(0xe9f4, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' git branch Icon
-  static const git_branch = PixelArtIconData(0xe9f6);
+    static const IconData git_branch = IconData(0xe9f6, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' git commit Icon
-  static const git_commit = PixelArtIconData(0xe9f7);
+    static const IconData git_commit = IconData(0xe9f7, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' git merge Icon
-  static const git_merge = PixelArtIconData(0xe9f8);
+    static const IconData git_merge = IconData(0xe9f8, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' git pull request Icon
-  static const git_pull_request = PixelArtIconData(0xe9f9);
+    static const IconData git_pull_request = IconData(0xe9f9, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' gps Icon
-  static const gps = PixelArtIconData(0xe9fa);
+    static const IconData gps = IconData(0xe9fa, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' grid Icon
-  static const grid = PixelArtIconData(0xe9fb);
+    static const IconData grid = IconData(0xe9fb, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' group Icon
-  static const group = PixelArtIconData(0xe9fc);
+    static const IconData group = IconData(0xe9fc, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' hd Icon
-  static const hd = PixelArtIconData(0xe9fd);
+    static const IconData hd = IconData(0xe9fd, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' headphone Icon
-  static const headphone = PixelArtIconData(0xe9fe);
+    static const IconData headphone = IconData(0xe9fe, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' headset Icon
-  static const headset = PixelArtIconData(0xe9ff);
+    static const IconData headset = IconData(0xe9ff, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' heart Icon
-  static const heart = PixelArtIconData(0xea00);
+    static const IconData heart = IconData(0xea00, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' hidden Icon
-  static const hidden = PixelArtIconData(0xea01);
+    static const IconData hidden = IconData(0xea01, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' home Icon
-  static const home = PixelArtIconData(0xea02);
+    static const IconData home = IconData(0xea02, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' hourglass Icon
-  static const hourglass = PixelArtIconData(0xea03);
+    static const IconData hourglass = IconData(0xea03, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' hq Icon
-  static const hq = PixelArtIconData(0xea04);
+    static const IconData hq = IconData(0xea04, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' human Icon
-  static const human = PixelArtIconData(0xea05);
+    static const IconData human = IconData(0xea05, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' human handsdown Icon
-  static const human_handsdown = PixelArtIconData(0xea06);
+    static const IconData human_handsdown = IconData(0xea06, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' human handsup Icon
-  static const human_handsup = PixelArtIconData(0xea07);
+    static const IconData human_handsup = IconData(0xea07, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' human height Icon
-  static const human_height = PixelArtIconData(0xea08);
+    static const IconData human_height = IconData(0xea08, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' human height alt Icon
-  static const human_height_alt = PixelArtIconData(0xea09);
+    static const IconData human_height_alt = IconData(0xea09, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' human run Icon
-  static const human_run = PixelArtIconData(0xea0a);
+    static const IconData human_run = IconData(0xea0a, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' image Icon
-  static const image = PixelArtIconData(0xea0b);
+    static const IconData image = IconData(0xea0b, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' image arrow right Icon
-  static const image_arrow_right = PixelArtIconData(0xea0c);
+    static const IconData image_arrow_right = IconData(0xea0c, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' image broken Icon
-  static const image_broken = PixelArtIconData(0xea0d);
+    static const IconData image_broken = IconData(0xea0d, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' image delete Icon
-  static const image_delete = PixelArtIconData(0xea0e);
+    static const IconData image_delete = IconData(0xea0e, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' image flash Icon
-  static const image_flash = PixelArtIconData(0xea0f);
+    static const IconData image_flash = IconData(0xea0f, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' image frame Icon
-  static const image_frame = PixelArtIconData(0xea10);
+    static const IconData image_frame = IconData(0xea10, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' image gallery Icon
-  static const image_gallery = PixelArtIconData(0xea11);
+    static const IconData image_gallery = IconData(0xea11, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' image multiple Icon
-  static const image_multiple = PixelArtIconData(0xea12);
+    static const IconData image_multiple = IconData(0xea12, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' image new Icon
-  static const image_new = PixelArtIconData(0xea13);
+    static const IconData image_new = IconData(0xea13, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' image plus Icon
-  static const image_plus = PixelArtIconData(0xea14);
+    static const IconData image_plus = IconData(0xea14, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' inbox Icon
-  static const inbox = PixelArtIconData(0xea15);
+    static const IconData inbox = IconData(0xea15, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' inbox all Icon
-  static const inbox_all = PixelArtIconData(0xea16);
+    static const IconData inbox_all = IconData(0xea16, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' inbox full Icon
-  static const inbox_full = PixelArtIconData(0xea17);
+    static const IconData inbox_full = IconData(0xea17, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' info box Icon
-  static const info_box = PixelArtIconData(0xea18);
+    static const IconData info_box = IconData(0xea18, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' invert Icon
-  static const invert = PixelArtIconData(0xea19);
+    static const IconData invert = IconData(0xea19, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' iso Icon
-  static const iso = PixelArtIconData(0xea1a);
+    static const IconData iso = IconData(0xea1a, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' kanban Icon
-  static const kanban = PixelArtIconData(0xea1b);
+    static const IconData kanban = IconData(0xea1b, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' keyboard Icon
-  static const keyboard = PixelArtIconData(0xea1c);
+    static const IconData keyboard = IconData(0xea1c, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' label Icon
-  static const label = PixelArtIconData(0xea1d);
+    static const IconData label = IconData(0xea1d, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' label alt Icon
-  static const label_alt = PixelArtIconData(0xea1e);
+    static const IconData label_alt = IconData(0xea1e, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' label alt multiple Icon
-  static const label_alt_multiple = PixelArtIconData(0xea1f);
+    static const IconData label_alt_multiple = IconData(0xea1f, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' label sharp Icon
-  static const label_sharp = PixelArtIconData(0xea20);
+    static const IconData label_sharp = IconData(0xea20, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' layout Icon
-  static const layout = PixelArtIconData(0xea21);
+    static const IconData layout = IconData(0xea21, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' layout align bottom Icon
-  static const layout_align_bottom = PixelArtIconData(0xea22);
+    static const IconData layout_align_bottom = IconData(0xea22, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' layout align left Icon
-  static const layout_align_left = PixelArtIconData(0xea23);
+    static const IconData layout_align_left = IconData(0xea23, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' layout align right Icon
-  static const layout_align_right = PixelArtIconData(0xea24);
+    static const IconData layout_align_right = IconData(0xea24, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' layout align top Icon
-  static const layout_align_top = PixelArtIconData(0xea25);
+    static const IconData layout_align_top = IconData(0xea25, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' layout columns Icon
-  static const layout_columns = PixelArtIconData(0xea26);
+    static const IconData layout_columns = IconData(0xea26, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' layout distribute horizontal Icon
-  static const layout_distribute_horizontal = PixelArtIconData(0xea27);
+    static const IconData layout_distribute_horizontal = IconData(0xea27, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' layout distribute vertical Icon
-  static const layout_distribute_vertical = PixelArtIconData(0xea28);
+    static const IconData layout_distribute_vertical = IconData(0xea28, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' layout footer Icon
-  static const layout_footer = PixelArtIconData(0xea29);
+    static const IconData layout_footer = IconData(0xea29, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' layout header Icon
-  static const layout_header = PixelArtIconData(0xea2a);
+    static const IconData layout_header = IconData(0xea2a, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' layout rows Icon
-  static const layout_rows = PixelArtIconData(0xea2b);
+    static const IconData layout_rows = IconData(0xea2b, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' layout sidebar left Icon
-  static const layout_sidebar_left = PixelArtIconData(0xea2c);
+    static const IconData layout_sidebar_left = IconData(0xea2c, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' layout sidebar right Icon
-  static const layout_sidebar_right = PixelArtIconData(0xea2d);
+    static const IconData layout_sidebar_right = IconData(0xea2d, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' link Icon
-  static const link = PixelArtIconData(0xea2e);
+    static const IconData link = IconData(0xea2e, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' list Icon
-  static const list = PixelArtIconData(0xea2f);
+    static const IconData list = IconData(0xea2f, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' list box Icon
-  static const list_box = PixelArtIconData(0xea30);
+    static const IconData list_box = IconData(0xea30, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' loader Icon
-  static const loader = PixelArtIconData(0xea31);
+    static const IconData loader = IconData(0xea31, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' lock Icon
-  static const lock = PixelArtIconData(0xea32);
+    static const IconData lock = IconData(0xea32, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' lock open Icon
-  static const lock_open = PixelArtIconData(0xea33);
+    static const IconData lock_open = IconData(0xea33, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' login Icon
-  static const login = PixelArtIconData(0xea34);
+    static const IconData login = IconData(0xea34, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' logout Icon
-  static const logout = PixelArtIconData(0xea35);
+    static const IconData logout = IconData(0xea35, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' luggage Icon
-  static const luggage = PixelArtIconData(0xea36);
+    static const IconData luggage = IconData(0xea36, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' mail Icon
-  static const mail = PixelArtIconData(0xea37);
+    static const IconData mail = IconData(0xea37, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' mail arrow right Icon
-  static const mail_arrow_right = PixelArtIconData(0xea38);
+    static const IconData mail_arrow_right = IconData(0xea38, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' mail check Icon
-  static const mail_check = PixelArtIconData(0xea39);
+    static const IconData mail_check = IconData(0xea39, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' mail delete Icon
-  static const mail_delete = PixelArtIconData(0xea3a);
+    static const IconData mail_delete = IconData(0xea3a, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' mail flash Icon
-  static const mail_flash = PixelArtIconData(0xea3b);
+    static const IconData mail_flash = IconData(0xea3b, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' mail multiple Icon
-  static const mail_multiple = PixelArtIconData(0xea3c);
+    static const IconData mail_multiple = IconData(0xea3c, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' mail off Icon
-  static const mail_off = PixelArtIconData(0xea3d);
+    static const IconData mail_off = IconData(0xea3d, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' mail unread Icon
-  static const mail_unread = PixelArtIconData(0xea3e);
+    static const IconData mail_unread = IconData(0xea3e, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' map Icon
-  static const map = PixelArtIconData(0xea3f);
+    static const IconData map = IconData(0xea3f, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' membercard Icon
-  static const membercard = PixelArtIconData(0xea40);
+    static const IconData membercard = IconData(0xea40, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' menu Icon
-  static const menu = PixelArtIconData(0xea41);
+    static const IconData menu = IconData(0xea41, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' message Icon
-  static const message = PixelArtIconData(0xea42);
+    static const IconData message = IconData(0xea42, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' message arrow left Icon
-  static const message_arrow_left = PixelArtIconData(0xea43);
+    static const IconData message_arrow_left = IconData(0xea43, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' message arrow right Icon
-  static const message_arrow_right = PixelArtIconData(0xea44);
+    static const IconData message_arrow_right = IconData(0xea44, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' message bookmark Icon
-  static const message_bookmark = PixelArtIconData(0xea45);
+    static const IconData message_bookmark = IconData(0xea45, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' message clock Icon
-  static const message_clock = PixelArtIconData(0xea46);
+    static const IconData message_clock = IconData(0xea46, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' message delete Icon
-  static const message_delete = PixelArtIconData(0xea47);
+    static const IconData message_delete = IconData(0xea47, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' message flash Icon
-  static const message_flash = PixelArtIconData(0xea48);
+    static const IconData message_flash = IconData(0xea48, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' message image Icon
-  static const message_image = PixelArtIconData(0xea49);
+    static const IconData message_image = IconData(0xea49, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' message minus Icon
-  static const message_minus = PixelArtIconData(0xea4a);
+    static const IconData message_minus = IconData(0xea4a, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' message plus Icon
-  static const message_plus = PixelArtIconData(0xea4b);
+    static const IconData message_plus = IconData(0xea4b, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' message processing Icon
-  static const message_processing = PixelArtIconData(0xea4c);
+    static const IconData message_processing = IconData(0xea4c, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' message reply Icon
-  static const message_reply = PixelArtIconData(0xea4d);
+    static const IconData message_reply = IconData(0xea4d, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' message text Icon
-  static const message_text = PixelArtIconData(0xea4e);
+    static const IconData message_text = IconData(0xea4e, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' minus Icon
-  static const minus = PixelArtIconData(0xea4f);
+    static const IconData minus = IconData(0xea4f, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' missed call Icon
-  static const missed_call = PixelArtIconData(0xea50);
+    static const IconData missed_call = IconData(0xea50, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' modem Icon
-  static const modem = PixelArtIconData(0xea51);
+    static const IconData modem = IconData(0xea51, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' money Icon
-  static const money = PixelArtIconData(0xea52);
+    static const IconData money = IconData(0xea52, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' monitor Icon
-  static const monitor = PixelArtIconData(0xea53);
+    static const IconData monitor = IconData(0xea53, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' mood happy Icon
-  static const mood_happy = PixelArtIconData(0xea54);
+    static const IconData mood_happy = IconData(0xea54, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' mood neutral Icon
-  static const mood_neutral = PixelArtIconData(0xea55);
+    static const IconData mood_neutral = IconData(0xea55, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' mood sad Icon
-  static const mood_sad = PixelArtIconData(0xea56);
+    static const IconData mood_sad = IconData(0xea56, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' moon Icon
-  static const moon = PixelArtIconData(0xea57);
+    static const IconData moon = IconData(0xea57, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' moon star Icon
-  static const moon_star = PixelArtIconData(0xea58);
+    static const IconData moon_star = IconData(0xea58, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' moon stars Icon
-  static const moon_stars = PixelArtIconData(0xea59);
+    static const IconData moon_stars = IconData(0xea59, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' more horizontal Icon
-  static const more_horizontal = PixelArtIconData(0xea5a);
+    static const IconData more_horizontal = IconData(0xea5a, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' more vertical Icon
-  static const more_vertical = PixelArtIconData(0xea5b);
+    static const IconData more_vertical = IconData(0xea5b, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' mouse Icon
-  static const mouse = PixelArtIconData(0xea5c);
+    static const IconData mouse = IconData(0xea5c, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' move Icon
-  static const move = PixelArtIconData(0xea5d);
+    static const IconData move = IconData(0xea5d, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' movie Icon
-  static const movie = PixelArtIconData(0xea5e);
+    static const IconData movie = IconData(0xea5e, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' music Icon
-  static const music = PixelArtIconData(0xea5f);
+    static const IconData music = IconData(0xea5f, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' next Icon
-  static const next = PixelArtIconData(0xea60);
+    static const IconData next = IconData(0xea60, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' note Icon
-  static const note = PixelArtIconData(0xea61);
+    static const IconData note = IconData(0xea61, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' note delete Icon
-  static const note_delete = PixelArtIconData(0xea62);
+    static const IconData note_delete = IconData(0xea62, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' note multiple Icon
-  static const note_multiple = PixelArtIconData(0xea63);
+    static const IconData note_multiple = IconData(0xea63, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' note plus Icon
-  static const note_plus = PixelArtIconData(0xea64);
+    static const IconData note_plus = IconData(0xea64, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' notes Icon
-  static const notes = PixelArtIconData(0xea65);
+    static const IconData notes = IconData(0xea65, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' notes delete Icon
-  static const notes_delete = PixelArtIconData(0xea66);
+    static const IconData notes_delete = IconData(0xea66, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' notes multiple Icon
-  static const notes_multiple = PixelArtIconData(0xea67);
+    static const IconData notes_multiple = IconData(0xea67, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' notes plus Icon
-  static const notes_plus = PixelArtIconData(0xea68);
+    static const IconData notes_plus = IconData(0xea68, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' notification Icon
-  static const notification = PixelArtIconData(0xea69);
+    static const IconData notification = IconData(0xea69, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' notification off Icon
-  static const notification_off = PixelArtIconData(0xea6a);
+    static const IconData notification_off = IconData(0xea6a, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' open Icon
-  static const open = PixelArtIconData(0xea6b);
+    static const IconData open = IconData(0xea6b, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' paint bucket Icon
-  static const paint_bucket = PixelArtIconData(0xea6c);
+    static const IconData paint_bucket = IconData(0xea6c, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' paperclip Icon
-  static const paperclip = PixelArtIconData(0xea6d);
+    static const IconData paperclip = IconData(0xea6d, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' pause Icon
-  static const pause = PixelArtIconData(0xea6e);
+    static const IconData pause = IconData(0xea6e, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' percent Icon
-  static const percent = PixelArtIconData(0xea6f);
+    static const IconData percent = IconData(0xea6f, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' picture in picture Icon
-  static const picture_in_picture = PixelArtIconData(0xea70);
+    static const IconData picture_in_picture = IconData(0xea70, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' picture in picture alt Icon
-  static const picture_in_picture_alt = PixelArtIconData(0xea71);
+    static const IconData picture_in_picture_alt = IconData(0xea71, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' pin Icon
-  static const pin = PixelArtIconData(0xea72);
+    static const IconData pin = IconData(0xea72, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' pixelarticons Icon
-  static const pixelarticons = PixelArtIconData(0xea73);
+    static const IconData pixelarticons = IconData(0xea73, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' play Icon
-  static const play = PixelArtIconData(0xea74);
+    static const IconData play = IconData(0xea74, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' playlist Icon
-  static const playlist = PixelArtIconData(0xea75);
+    static const IconData playlist = IconData(0xea75, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' plus Icon
-  static const plus = PixelArtIconData(0xea76);
+    static const IconData plus = IconData(0xea76, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' power Icon
-  static const power = PixelArtIconData(0xea77);
+    static const IconData power = IconData(0xea77, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' prev Icon
-  static const prev = PixelArtIconData(0xea78);
+    static const IconData prev = IconData(0xea78, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' print Icon
-  static const print = PixelArtIconData(0xea79);
+    static const IconData print = IconData(0xea79, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' radio handheld Icon
-  static const radio_handheld = PixelArtIconData(0xea7a);
+    static const IconData radio_handheld = IconData(0xea7a, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' radio on Icon
-  static const radio_on = PixelArtIconData(0xea7b);
+    static const IconData radio_on = IconData(0xea7b, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' radio signal Icon
-  static const radio_signal = PixelArtIconData(0xea7c);
+    static const IconData radio_signal = IconData(0xea7c, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' radio tower Icon
-  static const radio_tower = PixelArtIconData(0xea7d);
+    static const IconData radio_tower = IconData(0xea7d, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' reciept Icon
-  static const reciept = PixelArtIconData(0xea7e);
+    static const IconData reciept = IconData(0xea7e, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' reciept alt Icon
-  static const reciept_alt = PixelArtIconData(0xea7f);
+    static const IconData reciept_alt = IconData(0xea7f, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' redo Icon
-  static const redo = PixelArtIconData(0xea80);
+    static const IconData redo = IconData(0xea80, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' reload Icon
-  static const reload = PixelArtIconData(0xea81);
+    static const IconData reload = IconData(0xea81, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' remove box Icon
-  static const remove_box = PixelArtIconData(0xea82);
+    static const IconData remove_box = IconData(0xea82, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' remove box multiple Icon
-  static const remove_box_multiple = PixelArtIconData(0xea83);
+    static const IconData remove_box_multiple = IconData(0xea83, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' repeat Icon
-  static const repeat = PixelArtIconData(0xea84);
+    static const IconData repeat = IconData(0xea84, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' reply Icon
-  static const reply = PixelArtIconData(0xea85);
+    static const IconData reply = IconData(0xea85, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' reply all Icon
-  static const reply_all = PixelArtIconData(0xea86);
+    static const IconData reply_all = IconData(0xea86, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' rounded corner Icon
-  static const rounded_corner = PixelArtIconData(0xea87);
+    static const IconData rounded_corner = IconData(0xea87, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' save Icon
-  static const save = PixelArtIconData(0xea88);
+    static const IconData save = IconData(0xea88, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' scale Icon
-  static const scale = PixelArtIconData(0xea89);
+    static const IconData scale = IconData(0xea89, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' script Icon
-  static const script = PixelArtIconData(0xea8a);
+    static const IconData script = IconData(0xea8a, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' script text Icon
-  static const script_text = PixelArtIconData(0xea8b);
+    static const IconData script_text = IconData(0xea8b, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' scroll horizontal Icon
-  static const scroll_horizontal = PixelArtIconData(0xea8c);
+    static const IconData scroll_horizontal = IconData(0xea8c, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' scroll vertical Icon
-  static const scroll_vertical = PixelArtIconData(0xea8d);
+    static const IconData scroll_vertical = IconData(0xea8d, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' sd Icon
-  static const sd = PixelArtIconData(0xea8e);
+    static const IconData sd = IconData(0xea8e, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' search Icon
-  static const search = PixelArtIconData(0xea8f);
+    static const IconData search = IconData(0xea8f, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' section Icon
-  static const section = PixelArtIconData(0xea90);
+    static const IconData section = IconData(0xea90, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' section copy Icon
-  static const section_copy = PixelArtIconData(0xea91);
+    static const IconData section_copy = IconData(0xea91, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' section minus Icon
-  static const section_minus = PixelArtIconData(0xea92);
+    static const IconData section_minus = IconData(0xea92, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' section plus Icon
-  static const section_plus = PixelArtIconData(0xea93);
+    static const IconData section_plus = IconData(0xea93, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' section x Icon
-  static const section_x = PixelArtIconData(0xea94);
+    static const IconData section_x = IconData(0xea94, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' server Icon
-  static const server = PixelArtIconData(0xea95);
+    static const IconData server = IconData(0xea95, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' sharp corner Icon
-  static const sharp_corner = PixelArtIconData(0xea96);
+    static const IconData sharp_corner = IconData(0xea96, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' shield Icon
-  static const shield = PixelArtIconData(0xea97);
+    static const IconData shield = IconData(0xea97, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' shield off Icon
-  static const shield_off = PixelArtIconData(0xea98);
+    static const IconData shield_off = IconData(0xea98, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' ship Icon
-  static const ship = PixelArtIconData(0xea99);
+    static const IconData ship = IconData(0xea99, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' shopping bag Icon
-  static const shopping_bag = PixelArtIconData(0xea9a);
+    static const IconData shopping_bag = IconData(0xea9a, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' shuffle Icon
-  static const shuffle = PixelArtIconData(0xea9b);
+    static const IconData shuffle = IconData(0xea9b, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' sliders Icon
-  static const sliders = PixelArtIconData(0xea9c);
+    static const IconData sliders = IconData(0xea9c, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' sort Icon
-  static const sort = PixelArtIconData(0xea9e);
+    static const IconData sort = IconData(0xea9e, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' sort alpabetic Icon
-  static const sort_alpabetic = PixelArtIconData(0xea9f);
+    static const IconData sort_alpabetic = IconData(0xea9f, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' sort numeric Icon
-  static const sort_numeric = PixelArtIconData(0xeaa0);
+    static const IconData sort_numeric = IconData(0xeaa0, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' speaker Icon
-  static const speaker = PixelArtIconData(0xeaa1);
+    static const IconData speaker = IconData(0xeaa1, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' speed fast Icon
-  static const speed_fast = PixelArtIconData(0xeaa2);
+    static const IconData speed_fast = IconData(0xeaa2, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' speed medium Icon
-  static const speed_medium = PixelArtIconData(0xeaa3);
+    static const IconData speed_medium = IconData(0xeaa3, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' speed slow Icon
-  static const speed_slow = PixelArtIconData(0xeaa4);
+    static const IconData speed_slow = IconData(0xeaa4, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' spotlight Icon
-  static const spotlight = PixelArtIconData(0xeaa5);
+    static const IconData spotlight = IconData(0xeaa5, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' store Icon
-  static const store = PixelArtIconData(0xeaa6);
+    static const IconData store = IconData(0xeaa6, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' subscriptions Icon
-  static const subscriptions = PixelArtIconData(0xeaa7);
+    static const IconData subscriptions = IconData(0xeaa7, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' subtitles Icon
-  static const subtitles = PixelArtIconData(0xeaa8);
+    static const IconData subtitles = IconData(0xeaa8, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' suitcase Icon
-  static const suitcase = PixelArtIconData(0xeaa9);
+    static const IconData suitcase = IconData(0xeaa9, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' sun Icon
-  static const sun = PixelArtIconData(0xeaaa);
+    static const IconData sun = IconData(0xeaaa, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' sun alt Icon
-  static const sun_alt = PixelArtIconData(0xeaab);
+    static const IconData sun_alt = IconData(0xeaab, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons'  switch Icon
-  static const switch_ = PixelArtIconData(0xeaac);
+    static const IconData switch_ = IconData(0xeaac, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' sync Icon
-  static const sync = PixelArtIconData(0xeaad);
+    static const IconData sync = IconData(0xeaad, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' tab Icon
-  static const tab = PixelArtIconData(0xeaae);
+    static const IconData tab = IconData(0xeaae, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' table Icon
-  static const table = PixelArtIconData(0xeaaf);
+    static const IconData table = IconData(0xeaaf, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' tea Icon
-  static const tea = PixelArtIconData(0xeab0);
+    static const IconData tea = IconData(0xeab0, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' teach Icon
-  static const teach = PixelArtIconData(0xeab1);
+    static const IconData teach = IconData(0xeab1, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' text add Icon
-  static const text_add = PixelArtIconData(0xeab2);
+    static const IconData text_add = IconData(0xeab2, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' text colums Icon
-  static const text_colums = PixelArtIconData(0xeab3);
+    static const IconData text_colums = IconData(0xeab3, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' text search Icon
-  static const text_search = PixelArtIconData(0xeab4);
+    static const IconData text_search = IconData(0xeab4, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' text wrap Icon
-  static const text_wrap = PixelArtIconData(0xeab5);
+    static const IconData text_wrap = IconData(0xeab5, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' timeline Icon
-  static const timeline = PixelArtIconData(0xeab6);
+    static const IconData timeline = IconData(0xeab6, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' toggle left Icon
-  static const toggle_left = PixelArtIconData(0xeab7);
+    static const IconData toggle_left = IconData(0xeab7, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' toggle right Icon
-  static const toggle_right = PixelArtIconData(0xeab8);
+    static const IconData toggle_right = IconData(0xeab8, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' tournament Icon
-  static const tournament = PixelArtIconData(0xeab9);
+    static const IconData tournament = IconData(0xeab9, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' track changes Icon
-  static const track_changes = PixelArtIconData(0xeaba);
+    static const IconData track_changes = IconData(0xeaba, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' trash Icon
-  static const trash = PixelArtIconData(0xeabb);
+    static const IconData trash = IconData(0xeabb, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' trash alt Icon
-  static const trash_alt = PixelArtIconData(0xeabc);
+    static const IconData trash_alt = IconData(0xeabc, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' trending Icon
-  static const trending = PixelArtIconData(0xeabd);
+    static const IconData trending = IconData(0xeabd, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' trending down Icon
-  static const trending_down = PixelArtIconData(0xeabe);
+    static const IconData trending_down = IconData(0xeabe, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' trending up Icon
-  static const trending_up = PixelArtIconData(0xeabf);
+    static const IconData trending_up = IconData(0xeabf, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' trophy Icon
-  static const trophy = PixelArtIconData(0xeac0);
+    static const IconData trophy = IconData(0xeac0, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' truck Icon
-  static const truck = PixelArtIconData(0xeac1);
+    static const IconData truck = IconData(0xeac1, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' undo Icon
-  static const undo = PixelArtIconData(0xeac2);
+    static const IconData undo = IconData(0xeac2, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' ungroup Icon
-  static const ungroup = PixelArtIconData(0xeac3);
+    static const IconData ungroup = IconData(0xeac3, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' unlink Icon
-  static const unlink = PixelArtIconData(0xeac4);
+    static const IconData unlink = IconData(0xeac4, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' upload Icon
-  static const upload = PixelArtIconData(0xeac5);
+    static const IconData upload = IconData(0xeac5, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' user Icon
-  static const user = PixelArtIconData(0xeac6);
+    static const IconData user = IconData(0xeac6, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' user minus Icon
-  static const user_minus = PixelArtIconData(0xeac7);
+    static const IconData user_minus = IconData(0xeac7, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' user plus Icon
-  static const user_plus = PixelArtIconData(0xeac8);
+    static const IconData user_plus = IconData(0xeac8, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' users Icon
-  static const users = PixelArtIconData(0xeac9);
+    static const IconData users = IconData(0xeac9, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' user x Icon
-  static const user_x = PixelArtIconData(0xeaca);
+    static const IconData user_x = IconData(0xeaca, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' video Icon
-  static const video = PixelArtIconData(0xeacb);
+    static const IconData video = IconData(0xeacb, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' video off Icon
-  static const video_off = PixelArtIconData(0xeacc);
+    static const IconData video_off = IconData(0xeacc, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' view col Icon
-  static const view_col = PixelArtIconData(0xeacd);
+    static const IconData view_col = IconData(0xeacd, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' view list Icon
-  static const view_list = PixelArtIconData(0xeace);
+    static const IconData view_list = IconData(0xeace, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' viewport narrow Icon
-  static const viewport_narrow = PixelArtIconData(0xeacf);
+    static const IconData viewport_narrow = IconData(0xeacf, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' viewport wide Icon
-  static const viewport_wide = PixelArtIconData(0xead0);
+    static const IconData viewport_wide = IconData(0xead0, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' visible Icon
-  static const visible = PixelArtIconData(0xead1);
+    static const IconData visible = IconData(0xead1, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' volume Icon
-  static const volume = PixelArtIconData(0xead2);
+    static const IconData volume = IconData(0xead2, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' volume 1 Icon
-  static const volume_1 = PixelArtIconData(0xead3);
+    static const IconData volume_1 = IconData(0xead3, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' volume 2 Icon
-  static const volume_2 = PixelArtIconData(0xead4);
+    static const IconData volume_2 = IconData(0xead4, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' volume 3 Icon
-  static const volume_3 = PixelArtIconData(0xead5);
+    static const IconData volume_3 = IconData(0xead5, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' volume minus Icon
-  static const volume_minus = PixelArtIconData(0xead6);
+    static const IconData volume_minus = IconData(0xead6, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' volume plus Icon
-  static const volume_plus = PixelArtIconData(0xead7);
+    static const IconData volume_plus = IconData(0xead7, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' volume vibrate Icon
-  static const volume_vibrate = PixelArtIconData(0xead8);
+    static const IconData volume_vibrate = IconData(0xead8, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' volume x Icon
-  static const volume_x = PixelArtIconData(0xead9);
+    static const IconData volume_x = IconData(0xead9, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' wallet Icon
-  static const wallet = PixelArtIconData(0xeada);
+    static const IconData wallet = IconData(0xeada, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' warning box Icon
-  static const warning_box = PixelArtIconData(0xeadb);
+    static const IconData warning_box = IconData(0xeadb, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' wind Icon
-  static const wind = PixelArtIconData(0xeadc);
+    static const IconData wind = IconData(0xeadc, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' zap Icon
-  static const zap = PixelArtIconData(0xeadd);
+    static const IconData zap = IconData(0xeadd, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' zoom in Icon
-  static const zoom_in = PixelArtIconData(0xeade);
+    static const IconData zoom_in = IconData(0xeade, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 
   /// PixelArtIcons' zoom out Icon
-  static const zoom_out = PixelArtIconData(0xeadf);
+    static const IconData zoom_out = IconData(0xeadf, fontFamily: 'PixelArtIconData', fontPackage: 'icon_plus');
 }

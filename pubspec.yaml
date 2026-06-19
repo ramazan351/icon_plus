@@ -19,9 +19,9 @@ dev_dependencies:
     sdk: flutter
   flutter_lints: ^3.0.1
 
-screenshots:
-  - description: 'Icons Plus Banner'
-    path: icons-plus.svg
+# screenshots:
+#   - description: 'Icons Plus Banner'
+#     path: icon-plus.svg
 
 flutter:
   # Images

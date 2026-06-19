@@ -1,6170 +1,6158 @@
-﻿// ignore_for_file: constant_identifier_names
+// ignore_for_file: constant_identifier_names
 
 import 'package:flutter/widgets.dart';
 
-class BootstrapIconData {
-  final int code;
-
-  const BootstrapIconData(this.code);
-
-  IconData get iconData => IconData(
-        code,
-        fontFamily: 'Bootstrap',
-        fontPackage: 'icon_plus',
-      );
-}
-
 class Bootstrap {
   /// Bootstrap's circle Icon
-  static const circle = BootstrapIconData(0xe900);
+    static const IconData circle = IconData(0xe900, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's circle fill Icon
-  static const circle_fill = BootstrapIconData(0xe901);
+    static const IconData circle_fill = IconData(0xe901, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's square Icon
-  static const square = BootstrapIconData(0xe902);
+    static const IconData square = IconData(0xe902, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's square fill Icon
-  static const square_fill = BootstrapIconData(0xe903);
+    static const IconData square_fill = IconData(0xe903, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 1 in circle Icon
-  static const number_1_circle = BootstrapIconData(0xe904);
+    static const IconData number_1_circle = IconData(0xe904, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 1 in circle fill Icon
-  static const number_1_circle_fill = BootstrapIconData(0xe905);
+    static const IconData number_1_circle_fill = IconData(0xe905, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 1 in square Icon
-  static const number_1_square = BootstrapIconData(0xe906);
+    static const IconData number_1_square = IconData(0xe906, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 1 in square fill Icon
-  static const number_1_square_fill = BootstrapIconData(0xe907);
+    static const IconData number_1_square_fill = IconData(0xe907, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 2 in circle Icon
-  static const number_2_circle = BootstrapIconData(0xe908);
+    static const IconData number_2_circle = IconData(0xe908, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 2 in circle fill Icon
-  static const number_2_circle_fill = BootstrapIconData(0xe909);
+    static const IconData number_2_circle_fill = IconData(0xe909, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 2 in square Icon
-  static const number_2_square = BootstrapIconData(0xe90a);
+    static const IconData number_2_square = IconData(0xe90a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 2 in square fill Icon
-  static const number_2_square_fill = BootstrapIconData(0xe90b);
+    static const IconData number_2_square_fill = IconData(0xe90b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 3 in circle Icon
-  static const number_3_circle = BootstrapIconData(0xe90c);
+    static const IconData number_3_circle = IconData(0xe90c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 3 in circle fill Icon
-  static const number_3_circle_fill = BootstrapIconData(0xe90d);
+    static const IconData number_3_circle_fill = IconData(0xe90d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 3 in square Icon
-  static const number_3_square = BootstrapIconData(0xe90e);
+    static const IconData number_3_square = IconData(0xe90e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 3 in square fill Icon
-  static const number_3_square_fill = BootstrapIconData(0xe90f);
+    static const IconData number_3_square_fill = IconData(0xe90f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 4 in circle Icon
-  static const number_4_circle = BootstrapIconData(0xe910);
+    static const IconData number_4_circle = IconData(0xe910, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 4 in circle fill Icon
-  static const number_4_circle_fill = BootstrapIconData(0xe911);
+    static const IconData number_4_circle_fill = IconData(0xe911, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 4 in square Icon
-  static const number_4_square = BootstrapIconData(0xe912);
+    static const IconData number_4_square = IconData(0xe912, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 4 in square fill Icon
-  static const number_4_square_fill = BootstrapIconData(0xe913);
+    static const IconData number_4_square_fill = IconData(0xe913, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 5 in circle Icon
-  static const number_5_circle = BootstrapIconData(0xe914);
+    static const IconData number_5_circle = IconData(0xe914, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 5 in circle fill Icon
-  static const number_5_circle_fill = BootstrapIconData(0xe915);
+    static const IconData number_5_circle_fill = IconData(0xe915, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 5 in square Icon
-  static const number_5_square = BootstrapIconData(0xe916);
+    static const IconData number_5_square = IconData(0xe916, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 5 in square fill Icon
-  static const number_5_square_fill = BootstrapIconData(0xe917);
+    static const IconData number_5_square_fill = IconData(0xe917, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 6 in circle Icon
-  static const number_6_circle = BootstrapIconData(0xe918);
+    static const IconData number_6_circle = IconData(0xe918, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 6 in circle fill Icon
-  static const number_6_circle_fill = BootstrapIconData(0xe919);
+    static const IconData number_6_circle_fill = IconData(0xe919, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 6 in square Icon
-  static const number_6_square = BootstrapIconData(0xe91a);
+    static const IconData number_6_square = IconData(0xe91a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 6 in square fill Icon
-  static const number_6_square_fill = BootstrapIconData(0xe91b);
+    static const IconData number_6_square_fill = IconData(0xe91b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 7 in circle Icon
-  static const number_7_circle = BootstrapIconData(0xe91c);
+    static const IconData number_7_circle = IconData(0xe91c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 7 in circle fill Icon
-  static const number_7_circle_fill = BootstrapIconData(0xe91d);
+    static const IconData number_7_circle_fill = IconData(0xe91d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 7 in square Icon
-  static const number_7_square = BootstrapIconData(0xe91e);
+    static const IconData number_7_square = IconData(0xe91e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 7 in square fill Icon
-  static const number_7_square_fill = BootstrapIconData(0xe91f);
+    static const IconData number_7_square_fill = IconData(0xe91f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 8 in circle Icon
-  static const number_8_circle = BootstrapIconData(0xe920);
+    static const IconData number_8_circle = IconData(0xe920, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 8 in circle fill Icon
-  static const number_8_circle_fill = BootstrapIconData(0xe921);
+    static const IconData number_8_circle_fill = IconData(0xe921, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 8 in square Icon
-  static const number_8_square = BootstrapIconData(0xe922);
+    static const IconData number_8_square = IconData(0xe922, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 8 in square fill Icon
-  static const number_8_square_fill = BootstrapIconData(0xe923);
+    static const IconData number_8_square_fill = IconData(0xe923, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 9 in circle Icon
-  static const number_9_circle = BootstrapIconData(0xe924);
+    static const IconData number_9_circle = IconData(0xe924, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 9 in circle fill Icon
-  static const number_9_circle_fill = BootstrapIconData(0xe925);
+    static const IconData number_9_circle_fill = IconData(0xe925, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 9 in square Icon
-  static const number_9_square = BootstrapIconData(0xe926);
+    static const IconData number_9_square = IconData(0xe926, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 9 in square fill Icon
-  static const number_9_square_fill = BootstrapIconData(0xe927);
+    static const IconData number_9_square_fill = IconData(0xe927, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's number 123 Icon
-  static const number_123 = BootstrapIconData(0xe928);
+    static const IconData number_123 = IconData(0xe928, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's activity Icon
-  static const activity = BootstrapIconData(0xe929);
+    static const IconData activity = IconData(0xe929, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's airplane Icon
-  static const airplane = BootstrapIconData(0xe92a);
+    static const IconData airplane = IconData(0xe92a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's airplane engines Icon
-  static const airplane_engines = BootstrapIconData(0xe92b);
+    static const IconData airplane_engines = IconData(0xe92b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's airplane engines fill Icon
-  static const airplane_engines_fill = BootstrapIconData(0xe92c);
+    static const IconData airplane_engines_fill = IconData(0xe92c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's airplane fill Icon
-  static const airplane_fill = BootstrapIconData(0xe92d);
+    static const IconData airplane_fill = IconData(0xe92d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's alarm Icon
-  static const alarm = BootstrapIconData(0xe92e);
+    static const IconData alarm = IconData(0xe92e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's alarm fill Icon
-  static const alarm_fill = BootstrapIconData(0xe92f);
+    static const IconData alarm_fill = IconData(0xe92f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's alexa Icon
-  static const alexa = BootstrapIconData(0xe930);
+    static const IconData alexa = IconData(0xe930, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's align bottom Icon
-  static const align_bottom = BootstrapIconData(0xe931);
+    static const IconData align_bottom = IconData(0xe931, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's align center Icon
-  static const align_center = BootstrapIconData(0xe932);
+    static const IconData align_center = IconData(0xe932, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's align end Icon
-  static const align_end = BootstrapIconData(0xe933);
+    static const IconData align_end = IconData(0xe933, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's align middle Icon
-  static const align_middle = BootstrapIconData(0xe934);
+    static const IconData align_middle = IconData(0xe934, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's align start Icon
-  static const align_start = BootstrapIconData(0xe935);
+    static const IconData align_start = IconData(0xe935, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's align top Icon
-  static const align_top = BootstrapIconData(0xe936);
+    static const IconData align_top = IconData(0xe936, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's alipay Icon
-  static const alipay = BootstrapIconData(0xe937);
+    static const IconData alipay = IconData(0xe937, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's alphabet Icon
-  static const alphabet = BootstrapIconData(0xe938);
+    static const IconData alphabet = IconData(0xe938, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's alphabet uppercase Icon
-  static const alphabet_uppercase = BootstrapIconData(0xe939);
+    static const IconData alphabet_uppercase = IconData(0xe939, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's alt Icon
-  static const alt = BootstrapIconData(0xe93a);
+    static const IconData alt = IconData(0xe93a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's amazon Icon
-  static const amazon = BootstrapIconData(0xe93b);
+    static const IconData amazon = IconData(0xe93b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's amd Icon
-  static const amd = BootstrapIconData(0xe93c);
+    static const IconData amd = IconData(0xe93c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's android Icon
-  static const android = BootstrapIconData(0xe93d);
+    static const IconData android = IconData(0xe93d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's android2 Icon
-  static const android2 = BootstrapIconData(0xe93e);
+    static const IconData android2 = IconData(0xe93e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's app Icon
-  static const app = BootstrapIconData(0xe93f);
+    static const IconData app = IconData(0xe93f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's app indicator Icon
-  static const app_indicator = BootstrapIconData(0xe940);
+    static const IconData app_indicator = IconData(0xe940, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's apple Icon
-  static const apple = BootstrapIconData(0xe941);
+    static const IconData apple = IconData(0xe941, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's archive Icon
-  static const archive = BootstrapIconData(0xe942);
+    static const IconData archive = IconData(0xe942, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's archive fill Icon
-  static const archive_fill = BootstrapIconData(0xe943);
+    static const IconData archive_fill = IconData(0xe943, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow 90deg down Icon
-  static const arrow_90deg_down = BootstrapIconData(0xe944);
+    static const IconData arrow_90deg_down = IconData(0xe944, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow 90deg left Icon
-  static const arrow_90deg_left = BootstrapIconData(0xe945);
+    static const IconData arrow_90deg_left = IconData(0xe945, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow 90deg right Icon
-  static const arrow_90deg_right = BootstrapIconData(0xe946);
+    static const IconData arrow_90deg_right = IconData(0xe946, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow 90deg up Icon
-  static const arrow_90deg_up = BootstrapIconData(0xe947);
+    static const IconData arrow_90deg_up = IconData(0xe947, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow bar down Icon
-  static const arrow_bar_down = BootstrapIconData(0xe948);
+    static const IconData arrow_bar_down = IconData(0xe948, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow bar left Icon
-  static const arrow_bar_left = BootstrapIconData(0xe949);
+    static const IconData arrow_bar_left = IconData(0xe949, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow bar right Icon
-  static const arrow_bar_right = BootstrapIconData(0xe94a);
+    static const IconData arrow_bar_right = IconData(0xe94a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow bar up Icon
-  static const arrow_bar_up = BootstrapIconData(0xe94b);
+    static const IconData arrow_bar_up = IconData(0xe94b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow clockwise Icon
-  static const arrow_clockwise = BootstrapIconData(0xe94c);
+    static const IconData arrow_clockwise = IconData(0xe94c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow counterclockwise Icon
-  static const arrow_counterclockwise = BootstrapIconData(0xe94d);
+    static const IconData arrow_counterclockwise = IconData(0xe94d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow down Icon
-  static const arrow_down = BootstrapIconData(0xe94e);
+    static const IconData arrow_down = IconData(0xe94e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow down circle Icon
-  static const arrow_down_circle = BootstrapIconData(0xe94f);
+    static const IconData arrow_down_circle = IconData(0xe94f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow down circle fill Icon
-  static const arrow_down_circle_fill = BootstrapIconData(0xe950);
+    static const IconData arrow_down_circle_fill = IconData(0xe950, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow down left Icon
-  static const arrow_down_left = BootstrapIconData(0xe951);
+    static const IconData arrow_down_left = IconData(0xe951, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow down left circle Icon
-  static const arrow_down_left_circle = BootstrapIconData(0xe952);
+    static const IconData arrow_down_left_circle = IconData(0xe952, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow down left circle fill Icon
-  static const arrow_down_left_circle_fill = BootstrapIconData(0xe953);
+    static const IconData arrow_down_left_circle_fill = IconData(0xe953, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow down left square Icon
-  static const arrow_down_left_square = BootstrapIconData(0xe954);
+    static const IconData arrow_down_left_square = IconData(0xe954, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow down left square fill Icon
-  static const arrow_down_left_square_fill = BootstrapIconData(0xe955);
+    static const IconData arrow_down_left_square_fill = IconData(0xe955, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow down right Icon
-  static const arrow_down_right = BootstrapIconData(0xe956);
+    static const IconData arrow_down_right = IconData(0xe956, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow down right circle Icon
-  static const arrow_down_right_circle = BootstrapIconData(0xe957);
+    static const IconData arrow_down_right_circle = IconData(0xe957, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow down right circle fill Icon
-  static const arrow_down_right_circle_fill = BootstrapIconData(0xe958);
+    static const IconData arrow_down_right_circle_fill = IconData(0xe958, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow down right square Icon
-  static const arrow_down_right_square = BootstrapIconData(0xe959);
+    static const IconData arrow_down_right_square = IconData(0xe959, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow down right square fill Icon
-  static const arrow_down_right_square_fill = BootstrapIconData(0xe95a);
+    static const IconData arrow_down_right_square_fill = IconData(0xe95a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow down short Icon
-  static const arrow_down_short = BootstrapIconData(0xe95b);
+    static const IconData arrow_down_short = IconData(0xe95b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow down square Icon
-  static const arrow_down_square = BootstrapIconData(0xe95c);
+    static const IconData arrow_down_square = IconData(0xe95c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow down square fill Icon
-  static const arrow_down_square_fill = BootstrapIconData(0xe95d);
+    static const IconData arrow_down_square_fill = IconData(0xe95d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow down up Icon
-  static const arrow_down_up = BootstrapIconData(0xe95e);
+    static const IconData arrow_down_up = IconData(0xe95e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow left Icon
-  static const arrow_left = BootstrapIconData(0xe95f);
+    static const IconData arrow_left = IconData(0xe95f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow left circle Icon
-  static const arrow_left_circle = BootstrapIconData(0xe960);
+    static const IconData arrow_left_circle = IconData(0xe960, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow left circle fill Icon
-  static const arrow_left_circle_fill = BootstrapIconData(0xe961);
+    static const IconData arrow_left_circle_fill = IconData(0xe961, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow left right Icon
-  static const arrow_left_right = BootstrapIconData(0xe962);
+    static const IconData arrow_left_right = IconData(0xe962, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow left short Icon
-  static const arrow_left_short = BootstrapIconData(0xe963);
+    static const IconData arrow_left_short = IconData(0xe963, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow left square Icon
-  static const arrow_left_square = BootstrapIconData(0xe964);
+    static const IconData arrow_left_square = IconData(0xe964, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow left square fill Icon
-  static const arrow_left_square_fill = BootstrapIconData(0xe965);
+    static const IconData arrow_left_square_fill = IconData(0xe965, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow repeat Icon
-  static const arrow_repeat = BootstrapIconData(0xe966);
+    static const IconData arrow_repeat = IconData(0xe966, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow return left Icon
-  static const arrow_return_left = BootstrapIconData(0xe967);
+    static const IconData arrow_return_left = IconData(0xe967, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow return right Icon
-  static const arrow_return_right = BootstrapIconData(0xe968);
+    static const IconData arrow_return_right = IconData(0xe968, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow right Icon
-  static const arrow_right = BootstrapIconData(0xe969);
+    static const IconData arrow_right = IconData(0xe969, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow right circle Icon
-  static const arrow_right_circle = BootstrapIconData(0xe96a);
+    static const IconData arrow_right_circle = IconData(0xe96a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow right circle fill Icon
-  static const arrow_right_circle_fill = BootstrapIconData(0xe96b);
+    static const IconData arrow_right_circle_fill = IconData(0xe96b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow right short Icon
-  static const arrow_right_short = BootstrapIconData(0xe96c);
+    static const IconData arrow_right_short = IconData(0xe96c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow right square Icon
-  static const arrow_right_square = BootstrapIconData(0xe96d);
+    static const IconData arrow_right_square = IconData(0xe96d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow right square fill Icon
-  static const arrow_right_square_fill = BootstrapIconData(0xe96e);
+    static const IconData arrow_right_square_fill = IconData(0xe96e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrows Icon
-  static const arrows = BootstrapIconData(0xe96f);
+    static const IconData arrows = IconData(0xe96f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrows angle contract Icon
-  static const arrows_angle_contract = BootstrapIconData(0xe970);
+    static const IconData arrows_angle_contract = IconData(0xe970, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrows angle expand Icon
-  static const arrows_angle_expand = BootstrapIconData(0xe971);
+    static const IconData arrows_angle_expand = IconData(0xe971, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrows collapse Icon
-  static const arrows_collapse = BootstrapIconData(0xe972);
+    static const IconData arrows_collapse = IconData(0xe972, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrows collapse vertical Icon
-  static const arrows_collapse_vertical = BootstrapIconData(0xe973);
+    static const IconData arrows_collapse_vertical = IconData(0xe973, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrows expand Icon
-  static const arrows_expand = BootstrapIconData(0xe974);
+    static const IconData arrows_expand = IconData(0xe974, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrows expand vertical Icon
-  static const arrows_expand_vertical = BootstrapIconData(0xe975);
+    static const IconData arrows_expand_vertical = IconData(0xe975, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrows fullscreen Icon
-  static const arrows_fullscreen = BootstrapIconData(0xe976);
+    static const IconData arrows_fullscreen = IconData(0xe976, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrows move Icon
-  static const arrows_move = BootstrapIconData(0xe977);
+    static const IconData arrows_move = IconData(0xe977, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrows vertical Icon
-  static const arrows_vertical = BootstrapIconData(0xe978);
+    static const IconData arrows_vertical = IconData(0xe978, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow through heart Icon
-  static const arrow_through_heart = BootstrapIconData(0xe979);
+    static const IconData arrow_through_heart = IconData(0xe979, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow through heart fill Icon
-  static const arrow_through_heart_fill = BootstrapIconData(0xe97a);
+    static const IconData arrow_through_heart_fill = IconData(0xe97a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow up Icon
-  static const arrow_up = BootstrapIconData(0xe97b);
+    static const IconData arrow_up = IconData(0xe97b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow up circle Icon
-  static const arrow_up_circle = BootstrapIconData(0xe97c);
+    static const IconData arrow_up_circle = IconData(0xe97c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow up circle fill Icon
-  static const arrow_up_circle_fill = BootstrapIconData(0xe97d);
+    static const IconData arrow_up_circle_fill = IconData(0xe97d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow up left Icon
-  static const arrow_up_left = BootstrapIconData(0xe97e);
+    static const IconData arrow_up_left = IconData(0xe97e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow up left circle Icon
-  static const arrow_up_left_circle = BootstrapIconData(0xe97f);
+    static const IconData arrow_up_left_circle = IconData(0xe97f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow up left circle fill Icon
-  static const arrow_up_left_circle_fill = BootstrapIconData(0xe980);
+    static const IconData arrow_up_left_circle_fill = IconData(0xe980, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow up left square Icon
-  static const arrow_up_left_square = BootstrapIconData(0xe981);
+    static const IconData arrow_up_left_square = IconData(0xe981, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow up left square fill Icon
-  static const arrow_up_left_square_fill = BootstrapIconData(0xe982);
+    static const IconData arrow_up_left_square_fill = IconData(0xe982, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow up right Icon
-  static const arrow_up_right = BootstrapIconData(0xe983);
+    static const IconData arrow_up_right = IconData(0xe983, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow up right circle Icon
-  static const arrow_up_right_circle = BootstrapIconData(0xe984);
+    static const IconData arrow_up_right_circle = IconData(0xe984, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow up right circle fill Icon
-  static const arrow_up_right_circle_fill = BootstrapIconData(0xe985);
+    static const IconData arrow_up_right_circle_fill = IconData(0xe985, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow up right square Icon
-  static const arrow_up_right_square = BootstrapIconData(0xe986);
+    static const IconData arrow_up_right_square = IconData(0xe986, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow up right square fill Icon
-  static const arrow_up_right_square_fill = BootstrapIconData(0xe987);
+    static const IconData arrow_up_right_square_fill = IconData(0xe987, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow up short Icon
-  static const arrow_up_short = BootstrapIconData(0xe988);
+    static const IconData arrow_up_short = IconData(0xe988, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow up square Icon
-  static const arrow_up_square = BootstrapIconData(0xe989);
+    static const IconData arrow_up_square = IconData(0xe989, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's arrow up square fill Icon
-  static const arrow_up_square_fill = BootstrapIconData(0xe98a);
+    static const IconData arrow_up_square_fill = IconData(0xe98a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's aspect ratio Icon
-  static const aspect_ratio = BootstrapIconData(0xe98b);
+    static const IconData aspect_ratio = IconData(0xe98b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's aspect ratio fill Icon
-  static const aspect_ratio_fill = BootstrapIconData(0xe98c);
+    static const IconData aspect_ratio_fill = IconData(0xe98c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's asterisk Icon
-  static const asterisk = BootstrapIconData(0xe98d);
+    static const IconData asterisk = IconData(0xe98d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's at Icon
-  static const at = BootstrapIconData(0xe98e);
+    static const IconData at = IconData(0xe98e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's award Icon
-  static const award = BootstrapIconData(0xe98f);
+    static const IconData award = IconData(0xe98f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's award fill Icon
-  static const award_fill = BootstrapIconData(0xe990);
+    static const IconData award_fill = IconData(0xe990, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's back Icon
-  static const back = BootstrapIconData(0xe991);
+    static const IconData back = IconData(0xe991, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's backpack Icon
-  static const backpack = BootstrapIconData(0xe992);
+    static const IconData backpack = IconData(0xe992, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's backpack2 Icon
-  static const backpack2 = BootstrapIconData(0xe993);
+    static const IconData backpack2 = IconData(0xe993, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's backpack2 fill Icon
-  static const backpack2_fill = BootstrapIconData(0xe994);
+    static const IconData backpack2_fill = IconData(0xe994, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's backpack3 Icon
-  static const backpack3 = BootstrapIconData(0xe995);
+    static const IconData backpack3 = IconData(0xe995, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's backpack3 fill Icon
-  static const backpack3_fill = BootstrapIconData(0xe996);
+    static const IconData backpack3_fill = IconData(0xe996, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's backpack4 Icon
-  static const backpack4 = BootstrapIconData(0xe997);
+    static const IconData backpack4 = IconData(0xe997, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's backpack4 fill Icon
-  static const backpack4_fill = BootstrapIconData(0xe998);
+    static const IconData backpack4_fill = IconData(0xe998, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's backpack fill Icon
-  static const backpack_fill = BootstrapIconData(0xe999);
+    static const IconData backpack_fill = IconData(0xe999, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's backspace Icon
-  static const backspace = BootstrapIconData(0xe99a);
+    static const IconData backspace = IconData(0xe99a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's backspace fill Icon
-  static const backspace_fill = BootstrapIconData(0xe99b);
+    static const IconData backspace_fill = IconData(0xe99b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's backspace reverse Icon
-  static const backspace_reverse = BootstrapIconData(0xe99c);
+    static const IconData backspace_reverse = IconData(0xe99c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's backspace reverse fill Icon
-  static const backspace_reverse_fill = BootstrapIconData(0xe99d);
+    static const IconData backspace_reverse_fill = IconData(0xe99d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's badge 3d Icon
-  static const badge_3d = BootstrapIconData(0xe99e);
+    static const IconData badge_3d = IconData(0xe99e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's badge 3d fill Icon
-  static const badge_3d_fill = BootstrapIconData(0xe99f);
+    static const IconData badge_3d_fill = IconData(0xe99f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's badge 4k Icon
-  static const badge_4k = BootstrapIconData(0xe9a0);
+    static const IconData badge_4k = IconData(0xe9a0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's badge 4k fill Icon
-  static const badge_4k_fill = BootstrapIconData(0xe9a1);
+    static const IconData badge_4k_fill = IconData(0xe9a1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's badge 8k Icon
-  static const badge_8k = BootstrapIconData(0xe9a2);
+    static const IconData badge_8k = IconData(0xe9a2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's badge 8k fill Icon
-  static const badge_8k_fill = BootstrapIconData(0xe9a3);
+    static const IconData badge_8k_fill = IconData(0xe9a3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's badge ad Icon
-  static const badge_ad = BootstrapIconData(0xe9a4);
+    static const IconData badge_ad = IconData(0xe9a4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's badge ad fill Icon
-  static const badge_ad_fill = BootstrapIconData(0xe9a5);
+    static const IconData badge_ad_fill = IconData(0xe9a5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's badge ar Icon
-  static const badge_ar = BootstrapIconData(0xe9a6);
+    static const IconData badge_ar = IconData(0xe9a6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's badge ar fill Icon
-  static const badge_ar_fill = BootstrapIconData(0xe9a7);
+    static const IconData badge_ar_fill = IconData(0xe9a7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's badge cc Icon
-  static const badge_cc = BootstrapIconData(0xe9a8);
+    static const IconData badge_cc = IconData(0xe9a8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's badge cc fill Icon
-  static const badge_cc_fill = BootstrapIconData(0xe9a9);
+    static const IconData badge_cc_fill = IconData(0xe9a9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's badge hd Icon
-  static const badge_hd = BootstrapIconData(0xe9aa);
+    static const IconData badge_hd = IconData(0xe9aa, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's badge hd fill Icon
-  static const badge_hd_fill = BootstrapIconData(0xe9ab);
+    static const IconData badge_hd_fill = IconData(0xe9ab, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's badge sd Icon
-  static const badge_sd = BootstrapIconData(0xe9ac);
+    static const IconData badge_sd = IconData(0xe9ac, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's badge sd fill Icon
-  static const badge_sd_fill = BootstrapIconData(0xe9ad);
+    static const IconData badge_sd_fill = IconData(0xe9ad, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's badge tm Icon
-  static const badge_tm = BootstrapIconData(0xe9ae);
+    static const IconData badge_tm = IconData(0xe9ae, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's badge tm fill Icon
-  static const badge_tm_fill = BootstrapIconData(0xe9af);
+    static const IconData badge_tm_fill = IconData(0xe9af, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's badge vo Icon
-  static const badge_vo = BootstrapIconData(0xe9b0);
+    static const IconData badge_vo = IconData(0xe9b0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's badge vo fill Icon
-  static const badge_vo_fill = BootstrapIconData(0xe9b1);
+    static const IconData badge_vo_fill = IconData(0xe9b1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's badge vr Icon
-  static const badge_vr = BootstrapIconData(0xe9b2);
+    static const IconData badge_vr = IconData(0xe9b2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's badge vr fill Icon
-  static const badge_vr_fill = BootstrapIconData(0xe9b3);
+    static const IconData badge_vr_fill = IconData(0xe9b3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's badge wc Icon
-  static const badge_wc = BootstrapIconData(0xe9b4);
+    static const IconData badge_wc = IconData(0xe9b4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's badge wc fill Icon
-  static const badge_wc_fill = BootstrapIconData(0xe9b5);
+    static const IconData badge_wc_fill = IconData(0xe9b5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bag Icon
-  static const bag = BootstrapIconData(0xe9b6);
+    static const IconData bag = IconData(0xe9b6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bag check Icon
-  static const bag_check = BootstrapIconData(0xe9b7);
+    static const IconData bag_check = IconData(0xe9b7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bag check fill Icon
-  static const bag_check_fill = BootstrapIconData(0xe9b8);
+    static const IconData bag_check_fill = IconData(0xe9b8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bag dash Icon
-  static const bag_dash = BootstrapIconData(0xe9b9);
+    static const IconData bag_dash = IconData(0xe9b9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bag dash fill Icon
-  static const bag_dash_fill = BootstrapIconData(0xe9ba);
+    static const IconData bag_dash_fill = IconData(0xe9ba, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bag fill Icon
-  static const bag_fill = BootstrapIconData(0xe9bb);
+    static const IconData bag_fill = IconData(0xe9bb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bag heart Icon
-  static const bag_heart = BootstrapIconData(0xe9bc);
+    static const IconData bag_heart = IconData(0xe9bc, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bag heart fill Icon
-  static const bag_heart_fill = BootstrapIconData(0xe9bd);
+    static const IconData bag_heart_fill = IconData(0xe9bd, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bag plus Icon
-  static const bag_plus = BootstrapIconData(0xe9be);
+    static const IconData bag_plus = IconData(0xe9be, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bag plus fill Icon
-  static const bag_plus_fill = BootstrapIconData(0xe9bf);
+    static const IconData bag_plus_fill = IconData(0xe9bf, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bag x Icon
-  static const bag_x = BootstrapIconData(0xe9c0);
+    static const IconData bag_x = IconData(0xe9c0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bag x fill Icon
-  static const bag_x_fill = BootstrapIconData(0xe9c1);
+    static const IconData bag_x_fill = IconData(0xe9c1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's balloon Icon
-  static const balloon = BootstrapIconData(0xe9c2);
+    static const IconData balloon = IconData(0xe9c2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's balloon fill Icon
-  static const balloon_fill = BootstrapIconData(0xe9c3);
+    static const IconData balloon_fill = IconData(0xe9c3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's balloon heart Icon
-  static const balloon_heart = BootstrapIconData(0xe9c4);
+    static const IconData balloon_heart = IconData(0xe9c4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's balloon heart fill Icon
-  static const balloon_heart_fill = BootstrapIconData(0xe9c5);
+    static const IconData balloon_heart_fill = IconData(0xe9c5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's ban Icon
-  static const ban = BootstrapIconData(0xe9c6);
+    static const IconData ban = IconData(0xe9c6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bandaid Icon
-  static const bandaid = BootstrapIconData(0xe9c7);
+    static const IconData bandaid = IconData(0xe9c7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bandaid fill Icon
-  static const bandaid_fill = BootstrapIconData(0xe9c8);
+    static const IconData bandaid_fill = IconData(0xe9c8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's ban fill Icon
-  static const ban_fill = BootstrapIconData(0xe9c9);
+    static const IconData ban_fill = IconData(0xe9c9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bank Icon
-  static const bank = BootstrapIconData(0xe9ca);
+    static const IconData bank = IconData(0xe9ca, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bank2 Icon
-  static const bank2 = BootstrapIconData(0xe9cb);
+    static const IconData bank2 = IconData(0xe9cb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bar chart Icon
-  static const bar_chart = BootstrapIconData(0xe9cc);
+    static const IconData bar_chart = IconData(0xe9cc, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bar chart fill Icon
-  static const bar_chart_fill = BootstrapIconData(0xe9cd);
+    static const IconData bar_chart_fill = IconData(0xe9cd, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bar chart line Icon
-  static const bar_chart_line = BootstrapIconData(0xe9ce);
+    static const IconData bar_chart_line = IconData(0xe9ce, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bar chart line fill Icon
-  static const bar_chart_line_fill = BootstrapIconData(0xe9cf);
+    static const IconData bar_chart_line_fill = IconData(0xe9cf, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bar chart steps Icon
-  static const bar_chart_steps = BootstrapIconData(0xe9d0);
+    static const IconData bar_chart_steps = IconData(0xe9d0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's basket Icon
-  static const basket = BootstrapIconData(0xe9d1);
+    static const IconData basket = IconData(0xe9d1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's basket2 Icon
-  static const basket2 = BootstrapIconData(0xe9d2);
+    static const IconData basket2 = IconData(0xe9d2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's basket2 fill Icon
-  static const basket2_fill = BootstrapIconData(0xe9d3);
+    static const IconData basket2_fill = IconData(0xe9d3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's basket3 Icon
-  static const basket3 = BootstrapIconData(0xe9d4);
+    static const IconData basket3 = IconData(0xe9d4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's basket3 fill Icon
-  static const basket3_fill = BootstrapIconData(0xe9d5);
+    static const IconData basket3_fill = IconData(0xe9d5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's basket fill Icon
-  static const basket_fill = BootstrapIconData(0xe9d6);
+    static const IconData basket_fill = IconData(0xe9d6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's battery Icon
-  static const battery = BootstrapIconData(0xe9d7);
+    static const IconData battery = IconData(0xe9d7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's battery charging Icon
-  static const battery_charging = BootstrapIconData(0xe9d8);
+    static const IconData battery_charging = IconData(0xe9d8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's battery full Icon
-  static const battery_full = BootstrapIconData(0xe9d9);
+    static const IconData battery_full = IconData(0xe9d9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's battery half Icon
-  static const battery_half = BootstrapIconData(0xe9da);
+    static const IconData battery_half = IconData(0xe9da, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's behance Icon
-  static const behance = BootstrapIconData(0xe9db);
+    static const IconData behance = IconData(0xe9db, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bell Icon
-  static const bell = BootstrapIconData(0xe9dc);
+    static const IconData bell = IconData(0xe9dc, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bell fill Icon
-  static const bell_fill = BootstrapIconData(0xe9dd);
+    static const IconData bell_fill = IconData(0xe9dd, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bell slash Icon
-  static const bell_slash = BootstrapIconData(0xe9de);
+    static const IconData bell_slash = IconData(0xe9de, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bell slash fill Icon
-  static const bell_slash_fill = BootstrapIconData(0xe9df);
+    static const IconData bell_slash_fill = IconData(0xe9df, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bezier Icon
-  static const bezier = BootstrapIconData(0xe9e0);
+    static const IconData bezier = IconData(0xe9e0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bezier2 Icon
-  static const bezier2 = BootstrapIconData(0xe9e1);
+    static const IconData bezier2 = IconData(0xe9e1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bicycle Icon
-  static const bicycle = BootstrapIconData(0xe9e2);
+    static const IconData bicycle = IconData(0xe9e2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bing Icon
-  static const bing = BootstrapIconData(0xe9e3);
+    static const IconData bing = IconData(0xe9e3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's binoculars Icon
-  static const binoculars = BootstrapIconData(0xe9e4);
+    static const IconData binoculars = IconData(0xe9e4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's binoculars fill Icon
-  static const binoculars_fill = BootstrapIconData(0xe9e5);
+    static const IconData binoculars_fill = IconData(0xe9e5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's blockquote left Icon
-  static const blockquote_left = BootstrapIconData(0xe9e6);
+    static const IconData blockquote_left = IconData(0xe9e6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's blockquote right Icon
-  static const blockquote_right = BootstrapIconData(0xe9e7);
+    static const IconData blockquote_right = IconData(0xe9e7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bluetooth Icon
-  static const bluetooth = BootstrapIconData(0xe9e8);
+    static const IconData bluetooth = IconData(0xe9e8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's body text Icon
-  static const body_text = BootstrapIconData(0xe9e9);
+    static const IconData body_text = IconData(0xe9e9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's book Icon
-  static const book = BootstrapIconData(0xe9ea);
+    static const IconData book = IconData(0xe9ea, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's book fill Icon
-  static const book_fill = BootstrapIconData(0xe9eb);
+    static const IconData book_fill = IconData(0xe9eb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's book half Icon
-  static const book_half = BootstrapIconData(0xe9ec);
+    static const IconData book_half = IconData(0xe9ec, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bookmark Icon
-  static const bookmark = BootstrapIconData(0xe9ed);
+    static const IconData bookmark = IconData(0xe9ed, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bookmark check Icon
-  static const bookmark_check = BootstrapIconData(0xe9ee);
+    static const IconData bookmark_check = IconData(0xe9ee, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bookmark check fill Icon
-  static const bookmark_check_fill = BootstrapIconData(0xe9ef);
+    static const IconData bookmark_check_fill = IconData(0xe9ef, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bookmark dash Icon
-  static const bookmark_dash = BootstrapIconData(0xe9f0);
+    static const IconData bookmark_dash = IconData(0xe9f0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bookmark dash fill Icon
-  static const bookmark_dash_fill = BootstrapIconData(0xe9f1);
+    static const IconData bookmark_dash_fill = IconData(0xe9f1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bookmark fill Icon
-  static const bookmark_fill = BootstrapIconData(0xe9f2);
+    static const IconData bookmark_fill = IconData(0xe9f2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bookmark heart Icon
-  static const bookmark_heart = BootstrapIconData(0xe9f3);
+    static const IconData bookmark_heart = IconData(0xe9f3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bookmark heart fill Icon
-  static const bookmark_heart_fill = BootstrapIconData(0xe9f4);
+    static const IconData bookmark_heart_fill = IconData(0xe9f4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bookmark plus Icon
-  static const bookmark_plus = BootstrapIconData(0xe9f5);
+    static const IconData bookmark_plus = IconData(0xe9f5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bookmark plus fill Icon
-  static const bookmark_plus_fill = BootstrapIconData(0xe9f6);
+    static const IconData bookmark_plus_fill = IconData(0xe9f6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bookmarks Icon
-  static const bookmarks = BootstrapIconData(0xe9f7);
+    static const IconData bookmarks = IconData(0xe9f7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bookmarks fill Icon
-  static const bookmarks_fill = BootstrapIconData(0xe9f8);
+    static const IconData bookmarks_fill = IconData(0xe9f8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bookmark star Icon
-  static const bookmark_star = BootstrapIconData(0xe9f9);
+    static const IconData bookmark_star = IconData(0xe9f9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bookmark star fill Icon
-  static const bookmark_star_fill = BootstrapIconData(0xe9fa);
+    static const IconData bookmark_star_fill = IconData(0xe9fa, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bookmark x Icon
-  static const bookmark_x = BootstrapIconData(0xe9fb);
+    static const IconData bookmark_x = IconData(0xe9fb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bookmark x fill Icon
-  static const bookmark_x_fill = BootstrapIconData(0xe9fc);
+    static const IconData bookmark_x_fill = IconData(0xe9fc, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bookshelf Icon
-  static const bookshelf = BootstrapIconData(0xe9fd);
+    static const IconData bookshelf = IconData(0xe9fd, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's boombox Icon
-  static const boombox = BootstrapIconData(0xe9fe);
+    static const IconData boombox = IconData(0xe9fe, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's boombox fill Icon
-  static const boombox_fill = BootstrapIconData(0xe9ff);
+    static const IconData boombox_fill = IconData(0xe9ff, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bootstrap Icon
-  static const bootstrap = BootstrapIconData(0xea00);
+    static const IconData bootstrap = IconData(0xea00, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bootstrap fill Icon
-  static const bootstrap_fill = BootstrapIconData(0xea01);
+    static const IconData bootstrap_fill = IconData(0xea01, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bootstrap icons Icon
-  static const bootstrap_icons = BootstrapIconData(0xea02);
+    static const IconData bootstrap_icons = IconData(0xea02, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bootstrap reboot Icon
-  static const bootstrap_reboot = BootstrapIconData(0xea03);
+    static const IconData bootstrap_reboot = IconData(0xea03, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's border Icon
-  static const border = BootstrapIconData(0xea04);
+    static const IconData border = IconData(0xea04, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's border all Icon
-  static const border_all = BootstrapIconData(0xea05);
+    static const IconData border_all = IconData(0xea05, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's border bottom Icon
-  static const border_bottom = BootstrapIconData(0xea06);
+    static const IconData border_bottom = IconData(0xea06, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's border center Icon
-  static const border_center = BootstrapIconData(0xea07);
+    static const IconData border_center = IconData(0xea07, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's border inner Icon
-  static const border_inner = BootstrapIconData(0xea08);
+    static const IconData border_inner = IconData(0xea08, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's border left Icon
-  static const border_left = BootstrapIconData(0xea09);
+    static const IconData border_left = IconData(0xea09, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's border middle Icon
-  static const border_middle = BootstrapIconData(0xea0a);
+    static const IconData border_middle = IconData(0xea0a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's border outer Icon
-  static const border_outer = BootstrapIconData(0xea0b);
+    static const IconData border_outer = IconData(0xea0b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's border right Icon
-  static const border_right = BootstrapIconData(0xea0c);
+    static const IconData border_right = IconData(0xea0c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's border style Icon
-  static const border_style = BootstrapIconData(0xea0d);
+    static const IconData border_style = IconData(0xea0d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's border top Icon
-  static const border_top = BootstrapIconData(0xea0e);
+    static const IconData border_top = IconData(0xea0e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's border width Icon
-  static const border_width = BootstrapIconData(0xea0f);
+    static const IconData border_width = IconData(0xea0f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bounding box Icon
-  static const bounding_box = BootstrapIconData(0xea10);
+    static const IconData bounding_box = IconData(0xea10, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bounding box circles Icon
-  static const bounding_box_circles = BootstrapIconData(0xea11);
+    static const IconData bounding_box_circles = IconData(0xea11, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's box Icon
-  static const box = BootstrapIconData(0xea12);
+    static const IconData box = IconData(0xea12, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's box2 Icon
-  static const box2 = BootstrapIconData(0xea13);
+    static const IconData box2 = IconData(0xea13, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's box2 fill Icon
-  static const box2_fill = BootstrapIconData(0xea14);
+    static const IconData box2_fill = IconData(0xea14, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's box2 heart Icon
-  static const box2_heart = BootstrapIconData(0xea15);
+    static const IconData box2_heart = IconData(0xea15, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's box2 heart fill Icon
-  static const box2_heart_fill = BootstrapIconData(0xea16);
+    static const IconData box2_heart_fill = IconData(0xea16, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's box arrow down Icon
-  static const box_arrow_down = BootstrapIconData(0xea17);
+    static const IconData box_arrow_down = IconData(0xea17, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's box arrow down left Icon
-  static const box_arrow_down_left = BootstrapIconData(0xea18);
+    static const IconData box_arrow_down_left = IconData(0xea18, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's box arrow down right Icon
-  static const box_arrow_down_right = BootstrapIconData(0xea19);
+    static const IconData box_arrow_down_right = IconData(0xea19, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's box arrow in down Icon
-  static const box_arrow_in_down = BootstrapIconData(0xea1a);
+    static const IconData box_arrow_in_down = IconData(0xea1a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's box arrow in down left Icon
-  static const box_arrow_in_down_left = BootstrapIconData(0xea1b);
+    static const IconData box_arrow_in_down_left = IconData(0xea1b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's box arrow in down right Icon
-  static const box_arrow_in_down_right = BootstrapIconData(0xea1c);
+    static const IconData box_arrow_in_down_right = IconData(0xea1c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's box arrow in left Icon
-  static const box_arrow_in_left = BootstrapIconData(0xea1d);
+    static const IconData box_arrow_in_left = IconData(0xea1d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's box arrow in right Icon
-  static const box_arrow_in_right = BootstrapIconData(0xea1e);
+    static const IconData box_arrow_in_right = IconData(0xea1e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's box arrow in up Icon
-  static const box_arrow_in_up = BootstrapIconData(0xea1f);
+    static const IconData box_arrow_in_up = IconData(0xea1f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's box arrow in up left Icon
-  static const box_arrow_in_up_left = BootstrapIconData(0xea20);
+    static const IconData box_arrow_in_up_left = IconData(0xea20, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's box arrow in up right Icon
-  static const box_arrow_in_up_right = BootstrapIconData(0xea21);
+    static const IconData box_arrow_in_up_right = IconData(0xea21, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's box arrow left Icon
-  static const box_arrow_left = BootstrapIconData(0xea22);
+    static const IconData box_arrow_left = IconData(0xea22, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's box arrow right Icon
-  static const box_arrow_right = BootstrapIconData(0xea23);
+    static const IconData box_arrow_right = IconData(0xea23, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's box arrow up Icon
-  static const box_arrow_up = BootstrapIconData(0xea24);
+    static const IconData box_arrow_up = IconData(0xea24, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's box arrow up left Icon
-  static const box_arrow_up_left = BootstrapIconData(0xea25);
+    static const IconData box_arrow_up_left = IconData(0xea25, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's box arrow up right Icon
-  static const box_arrow_up_right = BootstrapIconData(0xea26);
+    static const IconData box_arrow_up_right = IconData(0xea26, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's boxes Icon
-  static const boxes = BootstrapIconData(0xea27);
+    static const IconData boxes = IconData(0xea27, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's box fill Icon
-  static const box_fill = BootstrapIconData(0xea28);
+    static const IconData box_fill = IconData(0xea28, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's box seam Icon
-  static const box_seam = BootstrapIconData(0xea29);
+    static const IconData box_seam = IconData(0xea29, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's box seam fill Icon
-  static const box_seam_fill = BootstrapIconData(0xea2a);
+    static const IconData box_seam_fill = IconData(0xea2a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's braces Icon
-  static const braces = BootstrapIconData(0xea2b);
+    static const IconData braces = IconData(0xea2b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's braces asterisk Icon
-  static const braces_asterisk = BootstrapIconData(0xea2c);
+    static const IconData braces_asterisk = IconData(0xea2c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bricks Icon
-  static const bricks = BootstrapIconData(0xea2d);
+    static const IconData bricks = IconData(0xea2d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's briefcase Icon
-  static const briefcase = BootstrapIconData(0xea2e);
+    static const IconData briefcase = IconData(0xea2e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's briefcase fill Icon
-  static const briefcase_fill = BootstrapIconData(0xea2f);
+    static const IconData briefcase_fill = IconData(0xea2f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's brightness alt high Icon
-  static const brightness_alt_high = BootstrapIconData(0xea30);
+    static const IconData brightness_alt_high = IconData(0xea30, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's brightness alt high fill Icon
-  static const brightness_alt_high_fill = BootstrapIconData(0xea31);
+    static const IconData brightness_alt_high_fill = IconData(0xea31, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's brightness alt low Icon
-  static const brightness_alt_low = BootstrapIconData(0xea32);
+    static const IconData brightness_alt_low = IconData(0xea32, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's brightness alt low fill Icon
-  static const brightness_alt_low_fill = BootstrapIconData(0xea33);
+    static const IconData brightness_alt_low_fill = IconData(0xea33, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's brightness high Icon
-  static const brightness_high = BootstrapIconData(0xea34);
+    static const IconData brightness_high = IconData(0xea34, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's brightness high fill Icon
-  static const brightness_high_fill = BootstrapIconData(0xea35);
+    static const IconData brightness_high_fill = IconData(0xea35, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's brightness low Icon
-  static const brightness_low = BootstrapIconData(0xea36);
+    static const IconData brightness_low = IconData(0xea36, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's brightness low fill Icon
-  static const brightness_low_fill = BootstrapIconData(0xea37);
+    static const IconData brightness_low_fill = IconData(0xea37, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's brilliance Icon
-  static const brilliance = BootstrapIconData(0xea38);
+    static const IconData brilliance = IconData(0xea38, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's broadcast Icon
-  static const broadcast = BootstrapIconData(0xea39);
+    static const IconData broadcast = IconData(0xea39, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's broadcast pin Icon
-  static const broadcast_pin = BootstrapIconData(0xea3a);
+    static const IconData broadcast_pin = IconData(0xea3a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's browser chrome Icon
-  static const browser_chrome = BootstrapIconData(0xea3b);
+    static const IconData browser_chrome = IconData(0xea3b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's browser edge Icon
-  static const browser_edge = BootstrapIconData(0xea3c);
+    static const IconData browser_edge = IconData(0xea3c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's browser firefox Icon
-  static const browser_firefox = BootstrapIconData(0xea3d);
+    static const IconData browser_firefox = IconData(0xea3d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's browser safari Icon
-  static const browser_safari = BootstrapIconData(0xea3e);
+    static const IconData browser_safari = IconData(0xea3e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's brush Icon
-  static const brush = BootstrapIconData(0xea3f);
+    static const IconData brush = IconData(0xea3f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's brush fill Icon
-  static const brush_fill = BootstrapIconData(0xea40);
+    static const IconData brush_fill = IconData(0xea40, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bucket Icon
-  static const bucket = BootstrapIconData(0xea41);
+    static const IconData bucket = IconData(0xea41, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bucket fill Icon
-  static const bucket_fill = BootstrapIconData(0xea42);
+    static const IconData bucket_fill = IconData(0xea42, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bug Icon
-  static const bug = BootstrapIconData(0xea43);
+    static const IconData bug = IconData(0xea43, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bug fill Icon
-  static const bug_fill = BootstrapIconData(0xea44);
+    static const IconData bug_fill = IconData(0xea44, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's building Icon
-  static const building = BootstrapIconData(0xea45);
+    static const IconData building = IconData(0xea45, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's building add Icon
-  static const building_add = BootstrapIconData(0xea46);
+    static const IconData building_add = IconData(0xea46, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's building check Icon
-  static const building_check = BootstrapIconData(0xea47);
+    static const IconData building_check = IconData(0xea47, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's building dash Icon
-  static const building_dash = BootstrapIconData(0xea48);
+    static const IconData building_dash = IconData(0xea48, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's building down Icon
-  static const building_down = BootstrapIconData(0xea49);
+    static const IconData building_down = IconData(0xea49, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's building exclamation Icon
-  static const building_exclamation = BootstrapIconData(0xea4a);
+    static const IconData building_exclamation = IconData(0xea4a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's building fill Icon
-  static const building_fill = BootstrapIconData(0xea4b);
+    static const IconData building_fill = IconData(0xea4b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's building fill add Icon
-  static const building_fill_add = BootstrapIconData(0xea4c);
+    static const IconData building_fill_add = IconData(0xea4c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's building fill check Icon
-  static const building_fill_check = BootstrapIconData(0xea4d);
+    static const IconData building_fill_check = IconData(0xea4d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's building fill dash Icon
-  static const building_fill_dash = BootstrapIconData(0xea4e);
+    static const IconData building_fill_dash = IconData(0xea4e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's building fill down Icon
-  static const building_fill_down = BootstrapIconData(0xea4f);
+    static const IconData building_fill_down = IconData(0xea4f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's building fill exclamation Icon
-  static const building_fill_exclamation = BootstrapIconData(0xea50);
+    static const IconData building_fill_exclamation = IconData(0xea50, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's building fill gear Icon
-  static const building_fill_gear = BootstrapIconData(0xea51);
+    static const IconData building_fill_gear = IconData(0xea51, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's building fill lock Icon
-  static const building_fill_lock = BootstrapIconData(0xea52);
+    static const IconData building_fill_lock = IconData(0xea52, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's building fill slash Icon
-  static const building_fill_slash = BootstrapIconData(0xea53);
+    static const IconData building_fill_slash = IconData(0xea53, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's building fill up Icon
-  static const building_fill_up = BootstrapIconData(0xea54);
+    static const IconData building_fill_up = IconData(0xea54, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's building fill x Icon
-  static const building_fill_x = BootstrapIconData(0xea55);
+    static const IconData building_fill_x = IconData(0xea55, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's building gear Icon
-  static const building_gear = BootstrapIconData(0xea56);
+    static const IconData building_gear = IconData(0xea56, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's building lock Icon
-  static const building_lock = BootstrapIconData(0xea57);
+    static const IconData building_lock = IconData(0xea57, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's buildings Icon
-  static const buildings = BootstrapIconData(0xea58);
+    static const IconData buildings = IconData(0xea58, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's buildings fill Icon
-  static const buildings_fill = BootstrapIconData(0xea59);
+    static const IconData buildings_fill = IconData(0xea59, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's building slash Icon
-  static const building_slash = BootstrapIconData(0xea5a);
+    static const IconData building_slash = IconData(0xea5a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's building up Icon
-  static const building_up = BootstrapIconData(0xea5b);
+    static const IconData building_up = IconData(0xea5b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's building x Icon
-  static const building_x = BootstrapIconData(0xea5c);
+    static const IconData building_x = IconData(0xea5c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bullseye Icon
-  static const bullseye = BootstrapIconData(0xea5d);
+    static const IconData bullseye = IconData(0xea5d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bus front Icon
-  static const bus_front = BootstrapIconData(0xea5e);
+    static const IconData bus_front = IconData(0xea5e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's bus front fill Icon
-  static const bus_front_fill = BootstrapIconData(0xea5f);
+    static const IconData bus_front_fill = IconData(0xea5f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cake Icon
-  static const cake = BootstrapIconData(0xea60);
+    static const IconData cake = IconData(0xea60, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cake2 Icon
-  static const cake2 = BootstrapIconData(0xea61);
+    static const IconData cake2 = IconData(0xea61, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cake2 fill Icon
-  static const cake2_fill = BootstrapIconData(0xea62);
+    static const IconData cake2_fill = IconData(0xea62, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cake fill Icon
-  static const cake_fill = BootstrapIconData(0xea63);
+    static const IconData cake_fill = IconData(0xea63, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calculator Icon
-  static const calculator = BootstrapIconData(0xea64);
+    static const IconData calculator = IconData(0xea64, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calculator fill Icon
-  static const calculator_fill = BootstrapIconData(0xea65);
+    static const IconData calculator_fill = IconData(0xea65, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar Icon
-  static const calendar = BootstrapIconData(0xea66);
+    static const IconData calendar = IconData(0xea66, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar2 Icon
-  static const calendar2 = BootstrapIconData(0xea67);
+    static const IconData calendar2 = IconData(0xea67, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar2 check Icon
-  static const calendar2_check = BootstrapIconData(0xea68);
+    static const IconData calendar2_check = IconData(0xea68, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar2 check fill Icon
-  static const calendar2_check_fill = BootstrapIconData(0xea69);
+    static const IconData calendar2_check_fill = IconData(0xea69, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar2 date Icon
-  static const calendar2_date = BootstrapIconData(0xea6a);
+    static const IconData calendar2_date = IconData(0xea6a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar2 date fill Icon
-  static const calendar2_date_fill = BootstrapIconData(0xea6b);
+    static const IconData calendar2_date_fill = IconData(0xea6b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar2 day Icon
-  static const calendar2_day = BootstrapIconData(0xea6c);
+    static const IconData calendar2_day = IconData(0xea6c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar2 day fill Icon
-  static const calendar2_day_fill = BootstrapIconData(0xea6d);
+    static const IconData calendar2_day_fill = IconData(0xea6d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar2 event Icon
-  static const calendar2_event = BootstrapIconData(0xea6e);
+    static const IconData calendar2_event = IconData(0xea6e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar2 event fill Icon
-  static const calendar2_event_fill = BootstrapIconData(0xea6f);
+    static const IconData calendar2_event_fill = IconData(0xea6f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar2 fill Icon
-  static const calendar2_fill = BootstrapIconData(0xea70);
+    static const IconData calendar2_fill = IconData(0xea70, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar2 heart Icon
-  static const calendar2_heart = BootstrapIconData(0xea71);
+    static const IconData calendar2_heart = IconData(0xea71, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar2 heart fill Icon
-  static const calendar2_heart_fill = BootstrapIconData(0xea72);
+    static const IconData calendar2_heart_fill = IconData(0xea72, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar2 minus Icon
-  static const calendar2_minus = BootstrapIconData(0xea73);
+    static const IconData calendar2_minus = IconData(0xea73, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar2 minus fill Icon
-  static const calendar2_minus_fill = BootstrapIconData(0xea74);
+    static const IconData calendar2_minus_fill = IconData(0xea74, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar2 month Icon
-  static const calendar2_month = BootstrapIconData(0xea75);
+    static const IconData calendar2_month = IconData(0xea75, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar2 month fill Icon
-  static const calendar2_month_fill = BootstrapIconData(0xea76);
+    static const IconData calendar2_month_fill = IconData(0xea76, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar2 plus Icon
-  static const calendar2_plus = BootstrapIconData(0xea77);
+    static const IconData calendar2_plus = IconData(0xea77, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar2 plus fill Icon
-  static const calendar2_plus_fill = BootstrapIconData(0xea78);
+    static const IconData calendar2_plus_fill = IconData(0xea78, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar2 range Icon
-  static const calendar2_range = BootstrapIconData(0xea79);
+    static const IconData calendar2_range = IconData(0xea79, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar2 range fill Icon
-  static const calendar2_range_fill = BootstrapIconData(0xea7a);
+    static const IconData calendar2_range_fill = IconData(0xea7a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar2 week Icon
-  static const calendar2_week = BootstrapIconData(0xea7b);
+    static const IconData calendar2_week = IconData(0xea7b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar2 week fill Icon
-  static const calendar2_week_fill = BootstrapIconData(0xea7c);
+    static const IconData calendar2_week_fill = IconData(0xea7c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar2 x Icon
-  static const calendar2_x = BootstrapIconData(0xea7d);
+    static const IconData calendar2_x = IconData(0xea7d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar2 x fill Icon
-  static const calendar2_x_fill = BootstrapIconData(0xea7e);
+    static const IconData calendar2_x_fill = IconData(0xea7e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar3 Icon
-  static const calendar3 = BootstrapIconData(0xea7f);
+    static const IconData calendar3 = IconData(0xea7f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar3 event Icon
-  static const calendar3_event = BootstrapIconData(0xea80);
+    static const IconData calendar3_event = IconData(0xea80, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar3 event fill Icon
-  static const calendar3_event_fill = BootstrapIconData(0xea81);
+    static const IconData calendar3_event_fill = IconData(0xea81, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar3 fill Icon
-  static const calendar3_fill = BootstrapIconData(0xea82);
+    static const IconData calendar3_fill = IconData(0xea82, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar3 range Icon
-  static const calendar3_range = BootstrapIconData(0xea83);
+    static const IconData calendar3_range = IconData(0xea83, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar3 range fill Icon
-  static const calendar3_range_fill = BootstrapIconData(0xea84);
+    static const IconData calendar3_range_fill = IconData(0xea84, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar3 week Icon
-  static const calendar3_week = BootstrapIconData(0xea85);
+    static const IconData calendar3_week = IconData(0xea85, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar3 week fill Icon
-  static const calendar3_week_fill = BootstrapIconData(0xea86);
+    static const IconData calendar3_week_fill = IconData(0xea86, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar4 Icon
-  static const calendar4 = BootstrapIconData(0xea87);
+    static const IconData calendar4 = IconData(0xea87, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar4 event Icon
-  static const calendar4_event = BootstrapIconData(0xea88);
+    static const IconData calendar4_event = IconData(0xea88, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar4 range Icon
-  static const calendar4_range = BootstrapIconData(0xea89);
+    static const IconData calendar4_range = IconData(0xea89, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar4 week Icon
-  static const calendar4_week = BootstrapIconData(0xea8a);
+    static const IconData calendar4_week = IconData(0xea8a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar check Icon
-  static const calendar_check = BootstrapIconData(0xea8b);
+    static const IconData calendar_check = IconData(0xea8b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar check fill Icon
-  static const calendar_check_fill = BootstrapIconData(0xea8c);
+    static const IconData calendar_check_fill = IconData(0xea8c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar date Icon
-  static const calendar_date = BootstrapIconData(0xea8d);
+    static const IconData calendar_date = IconData(0xea8d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar date fill Icon
-  static const calendar_date_fill = BootstrapIconData(0xea8e);
+    static const IconData calendar_date_fill = IconData(0xea8e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar day Icon
-  static const calendar_day = BootstrapIconData(0xea8f);
+    static const IconData calendar_day = IconData(0xea8f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar day fill Icon
-  static const calendar_day_fill = BootstrapIconData(0xea90);
+    static const IconData calendar_day_fill = IconData(0xea90, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar event Icon
-  static const calendar_event = BootstrapIconData(0xea91);
+    static const IconData calendar_event = IconData(0xea91, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar event fill Icon
-  static const calendar_event_fill = BootstrapIconData(0xea92);
+    static const IconData calendar_event_fill = IconData(0xea92, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar fill Icon
-  static const calendar_fill = BootstrapIconData(0xea93);
+    static const IconData calendar_fill = IconData(0xea93, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar heart Icon
-  static const calendar_heart = BootstrapIconData(0xea94);
+    static const IconData calendar_heart = IconData(0xea94, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar heart fill Icon
-  static const calendar_heart_fill = BootstrapIconData(0xea95);
+    static const IconData calendar_heart_fill = IconData(0xea95, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar minus Icon
-  static const calendar_minus = BootstrapIconData(0xea96);
+    static const IconData calendar_minus = IconData(0xea96, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar minus fill Icon
-  static const calendar_minus_fill = BootstrapIconData(0xea97);
+    static const IconData calendar_minus_fill = IconData(0xea97, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar month Icon
-  static const calendar_month = BootstrapIconData(0xea98);
+    static const IconData calendar_month = IconData(0xea98, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar month fill Icon
-  static const calendar_month_fill = BootstrapIconData(0xea99);
+    static const IconData calendar_month_fill = IconData(0xea99, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar plus Icon
-  static const calendar_plus = BootstrapIconData(0xea9a);
+    static const IconData calendar_plus = IconData(0xea9a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar plus fill Icon
-  static const calendar_plus_fill = BootstrapIconData(0xea9b);
+    static const IconData calendar_plus_fill = IconData(0xea9b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar range Icon
-  static const calendar_range = BootstrapIconData(0xea9c);
+    static const IconData calendar_range = IconData(0xea9c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar range fill Icon
-  static const calendar_range_fill = BootstrapIconData(0xea9d);
+    static const IconData calendar_range_fill = IconData(0xea9d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar week Icon
-  static const calendar_week = BootstrapIconData(0xea9e);
+    static const IconData calendar_week = IconData(0xea9e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar week fill Icon
-  static const calendar_week_fill = BootstrapIconData(0xea9f);
+    static const IconData calendar_week_fill = IconData(0xea9f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar x Icon
-  static const calendar_x = BootstrapIconData(0xeaa0);
+    static const IconData calendar_x = IconData(0xeaa0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's calendar x fill Icon
-  static const calendar_x_fill = BootstrapIconData(0xeaa1);
+    static const IconData calendar_x_fill = IconData(0xeaa1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's camera Icon
-  static const camera = BootstrapIconData(0xeaa2);
+    static const IconData camera = IconData(0xeaa2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's camera2 Icon
-  static const camera2 = BootstrapIconData(0xeaa3);
+    static const IconData camera2 = IconData(0xeaa3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's camera fill Icon
-  static const camera_fill = BootstrapIconData(0xeaa4);
+    static const IconData camera_fill = IconData(0xeaa4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's camera reels Icon
-  static const camera_reels = BootstrapIconData(0xeaa5);
+    static const IconData camera_reels = IconData(0xeaa5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's camera reels fill Icon
-  static const camera_reels_fill = BootstrapIconData(0xeaa6);
+    static const IconData camera_reels_fill = IconData(0xeaa6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's camera video Icon
-  static const camera_video = BootstrapIconData(0xeaa7);
+    static const IconData camera_video = IconData(0xeaa7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's camera video fill Icon
-  static const camera_video_fill = BootstrapIconData(0xeaa8);
+    static const IconData camera_video_fill = IconData(0xeaa8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's camera video off Icon
-  static const camera_video_off = BootstrapIconData(0xeaa9);
+    static const IconData camera_video_off = IconData(0xeaa9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's camera video off fill Icon
-  static const camera_video_off_fill = BootstrapIconData(0xeaaa);
+    static const IconData camera_video_off_fill = IconData(0xeaaa, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's capslock Icon
-  static const capslock = BootstrapIconData(0xeaab);
+    static const IconData capslock = IconData(0xeaab, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's capslock fill Icon
-  static const capslock_fill = BootstrapIconData(0xeaac);
+    static const IconData capslock_fill = IconData(0xeaac, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's capsule Icon
-  static const capsule = BootstrapIconData(0xeaad);
+    static const IconData capsule = IconData(0xeaad, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's capsule pill Icon
-  static const capsule_pill = BootstrapIconData(0xeaae);
+    static const IconData capsule_pill = IconData(0xeaae, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's card checklist Icon
-  static const card_checklist = BootstrapIconData(0xeaaf);
+    static const IconData card_checklist = IconData(0xeaaf, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's card heading Icon
-  static const card_heading = BootstrapIconData(0xeab0);
+    static const IconData card_heading = IconData(0xeab0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's card image Icon
-  static const card_image = BootstrapIconData(0xeab1);
+    static const IconData card_image = IconData(0xeab1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's card list Icon
-  static const card_list = BootstrapIconData(0xeab2);
+    static const IconData card_list = IconData(0xeab2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's card text Icon
-  static const card_text = BootstrapIconData(0xeab3);
+    static const IconData card_text = IconData(0xeab3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's caret down Icon
-  static const caret_down = BootstrapIconData(0xeab4);
+    static const IconData caret_down = IconData(0xeab4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's caret down fill Icon
-  static const caret_down_fill = BootstrapIconData(0xeab5);
+    static const IconData caret_down_fill = IconData(0xeab5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's caret down square Icon
-  static const caret_down_square = BootstrapIconData(0xeab6);
+    static const IconData caret_down_square = IconData(0xeab6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's caret down square fill Icon
-  static const caret_down_square_fill = BootstrapIconData(0xeab7);
+    static const IconData caret_down_square_fill = IconData(0xeab7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's caret left Icon
-  static const caret_left = BootstrapIconData(0xeab8);
+    static const IconData caret_left = IconData(0xeab8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's caret left fill Icon
-  static const caret_left_fill = BootstrapIconData(0xeab9);
+    static const IconData caret_left_fill = IconData(0xeab9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's caret left square Icon
-  static const caret_left_square = BootstrapIconData(0xeaba);
+    static const IconData caret_left_square = IconData(0xeaba, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's caret left square fill Icon
-  static const caret_left_square_fill = BootstrapIconData(0xeabb);
+    static const IconData caret_left_square_fill = IconData(0xeabb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's caret right Icon
-  static const caret_right = BootstrapIconData(0xeabc);
+    static const IconData caret_right = IconData(0xeabc, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's caret right fill Icon
-  static const caret_right_fill = BootstrapIconData(0xeabd);
+    static const IconData caret_right_fill = IconData(0xeabd, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's caret right square Icon
-  static const caret_right_square = BootstrapIconData(0xeabe);
+    static const IconData caret_right_square = IconData(0xeabe, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's caret right square fill Icon
-  static const caret_right_square_fill = BootstrapIconData(0xeabf);
+    static const IconData caret_right_square_fill = IconData(0xeabf, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's caret up Icon
-  static const caret_up = BootstrapIconData(0xeac0);
+    static const IconData caret_up = IconData(0xeac0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's caret up fill Icon
-  static const caret_up_fill = BootstrapIconData(0xeac1);
+    static const IconData caret_up_fill = IconData(0xeac1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's caret up square Icon
-  static const caret_up_square = BootstrapIconData(0xeac2);
+    static const IconData caret_up_square = IconData(0xeac2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's caret up square fill Icon
-  static const caret_up_square_fill = BootstrapIconData(0xeac3);
+    static const IconData caret_up_square_fill = IconData(0xeac3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's car front Icon
-  static const car_front = BootstrapIconData(0xeac4);
+    static const IconData car_front = IconData(0xeac4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's car front fill Icon
-  static const car_front_fill = BootstrapIconData(0xeac5);
+    static const IconData car_front_fill = IconData(0xeac5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cart Icon
-  static const cart = BootstrapIconData(0xeac6);
+    static const IconData cart = IconData(0xeac6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cart2 Icon
-  static const cart2 = BootstrapIconData(0xeac7);
+    static const IconData cart2 = IconData(0xeac7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cart3 Icon
-  static const cart3 = BootstrapIconData(0xeac8);
+    static const IconData cart3 = IconData(0xeac8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cart4 Icon
-  static const cart4 = BootstrapIconData(0xeac9);
+    static const IconData cart4 = IconData(0xeac9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cart check Icon
-  static const cart_check = BootstrapIconData(0xeaca);
+    static const IconData cart_check = IconData(0xeaca, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cart check fill Icon
-  static const cart_check_fill = BootstrapIconData(0xeacb);
+    static const IconData cart_check_fill = IconData(0xeacb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cart dash Icon
-  static const cart_dash = BootstrapIconData(0xeacc);
+    static const IconData cart_dash = IconData(0xeacc, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cart dash fill Icon
-  static const cart_dash_fill = BootstrapIconData(0xeacd);
+    static const IconData cart_dash_fill = IconData(0xeacd, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cart fill Icon
-  static const cart_fill = BootstrapIconData(0xeace);
+    static const IconData cart_fill = IconData(0xeace, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cart plus Icon
-  static const cart_plus = BootstrapIconData(0xeacf);
+    static const IconData cart_plus = IconData(0xeacf, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cart plus fill Icon
-  static const cart_plus_fill = BootstrapIconData(0xead0);
+    static const IconData cart_plus_fill = IconData(0xead0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cart x Icon
-  static const cart_x = BootstrapIconData(0xead1);
+    static const IconData cart_x = IconData(0xead1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cart x fill Icon
-  static const cart_x_fill = BootstrapIconData(0xead2);
+    static const IconData cart_x_fill = IconData(0xead2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cash Icon
-  static const cash = BootstrapIconData(0xead3);
+    static const IconData cash = IconData(0xead3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cash coin Icon
-  static const cash_coin = BootstrapIconData(0xead4);
+    static const IconData cash_coin = IconData(0xead4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cash stack Icon
-  static const cash_stack = BootstrapIconData(0xead5);
+    static const IconData cash_stack = IconData(0xead5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cassette Icon
-  static const cassette = BootstrapIconData(0xead6);
+    static const IconData cassette = IconData(0xead6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cassette fill Icon
-  static const cassette_fill = BootstrapIconData(0xead7);
+    static const IconData cassette_fill = IconData(0xead7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cast Icon
-  static const cast = BootstrapIconData(0xead8);
+    static const IconData cast = IconData(0xead8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cc circle Icon
-  static const cc_circle = BootstrapIconData(0xead9);
+    static const IconData cc_circle = IconData(0xead9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cc circle fill Icon
-  static const cc_circle_fill = BootstrapIconData(0xeada);
+    static const IconData cc_circle_fill = IconData(0xeada, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's c circle Icon
-  static const c_circle = BootstrapIconData(0xeadb);
+    static const IconData c_circle = IconData(0xeadb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's c circle fill Icon
-  static const c_circle_fill = BootstrapIconData(0xeadc);
+    static const IconData c_circle_fill = IconData(0xeadc, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cc square Icon
-  static const cc_square = BootstrapIconData(0xeadd);
+    static const IconData cc_square = IconData(0xeadd, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cc square fill Icon
-  static const cc_square_fill = BootstrapIconData(0xeade);
+    static const IconData cc_square_fill = IconData(0xeade, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat Icon
-  static const chat = BootstrapIconData(0xeadf);
+    static const IconData chat = IconData(0xeadf, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat dots Icon
-  static const chat_dots = BootstrapIconData(0xeae0);
+    static const IconData chat_dots = IconData(0xeae0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat dots fill Icon
-  static const chat_dots_fill = BootstrapIconData(0xeae1);
+    static const IconData chat_dots_fill = IconData(0xeae1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat fill Icon
-  static const chat_fill = BootstrapIconData(0xeae2);
+    static const IconData chat_fill = IconData(0xeae2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat heart Icon
-  static const chat_heart = BootstrapIconData(0xeae3);
+    static const IconData chat_heart = IconData(0xeae3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat heart fill Icon
-  static const chat_heart_fill = BootstrapIconData(0xeae4);
+    static const IconData chat_heart_fill = IconData(0xeae4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat left Icon
-  static const chat_left = BootstrapIconData(0xeae5);
+    static const IconData chat_left = IconData(0xeae5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat left dots Icon
-  static const chat_left_dots = BootstrapIconData(0xeae6);
+    static const IconData chat_left_dots = IconData(0xeae6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat left dots fill Icon
-  static const chat_left_dots_fill = BootstrapIconData(0xeae7);
+    static const IconData chat_left_dots_fill = IconData(0xeae7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat left fill Icon
-  static const chat_left_fill = BootstrapIconData(0xeae8);
+    static const IconData chat_left_fill = IconData(0xeae8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat left heart Icon
-  static const chat_left_heart = BootstrapIconData(0xeae9);
+    static const IconData chat_left_heart = IconData(0xeae9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat left heart fill Icon
-  static const chat_left_heart_fill = BootstrapIconData(0xeaea);
+    static const IconData chat_left_heart_fill = IconData(0xeaea, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat left quote Icon
-  static const chat_left_quote = BootstrapIconData(0xeaeb);
+    static const IconData chat_left_quote = IconData(0xeaeb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat left quote fill Icon
-  static const chat_left_quote_fill = BootstrapIconData(0xeaec);
+    static const IconData chat_left_quote_fill = IconData(0xeaec, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat left text Icon
-  static const chat_left_text = BootstrapIconData(0xeaed);
+    static const IconData chat_left_text = IconData(0xeaed, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat left text fill Icon
-  static const chat_left_text_fill = BootstrapIconData(0xeaee);
+    static const IconData chat_left_text_fill = IconData(0xeaee, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat quote Icon
-  static const chat_quote = BootstrapIconData(0xeaef);
+    static const IconData chat_quote = IconData(0xeaef, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat quote fill Icon
-  static const chat_quote_fill = BootstrapIconData(0xeaf0);
+    static const IconData chat_quote_fill = IconData(0xeaf0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat right Icon
-  static const chat_right = BootstrapIconData(0xeaf1);
+    static const IconData chat_right = IconData(0xeaf1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat right dots Icon
-  static const chat_right_dots = BootstrapIconData(0xeaf2);
+    static const IconData chat_right_dots = IconData(0xeaf2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat right dots fill Icon
-  static const chat_right_dots_fill = BootstrapIconData(0xeaf3);
+    static const IconData chat_right_dots_fill = IconData(0xeaf3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat right fill Icon
-  static const chat_right_fill = BootstrapIconData(0xeaf4);
+    static const IconData chat_right_fill = IconData(0xeaf4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat right heart Icon
-  static const chat_right_heart = BootstrapIconData(0xeaf5);
+    static const IconData chat_right_heart = IconData(0xeaf5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat right heart fill Icon
-  static const chat_right_heart_fill = BootstrapIconData(0xeaf6);
+    static const IconData chat_right_heart_fill = IconData(0xeaf6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat right quote Icon
-  static const chat_right_quote = BootstrapIconData(0xeaf7);
+    static const IconData chat_right_quote = IconData(0xeaf7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat right quote fill Icon
-  static const chat_right_quote_fill = BootstrapIconData(0xeaf8);
+    static const IconData chat_right_quote_fill = IconData(0xeaf8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat right text Icon
-  static const chat_right_text = BootstrapIconData(0xeaf9);
+    static const IconData chat_right_text = IconData(0xeaf9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat right text fill Icon
-  static const chat_right_text_fill = BootstrapIconData(0xeafa);
+    static const IconData chat_right_text_fill = IconData(0xeafa, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat square Icon
-  static const chat_square = BootstrapIconData(0xeafb);
+    static const IconData chat_square = IconData(0xeafb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat square dots Icon
-  static const chat_square_dots = BootstrapIconData(0xeafc);
+    static const IconData chat_square_dots = IconData(0xeafc, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat square dots fill Icon
-  static const chat_square_dots_fill = BootstrapIconData(0xeafd);
+    static const IconData chat_square_dots_fill = IconData(0xeafd, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat square fill Icon
-  static const chat_square_fill = BootstrapIconData(0xeafe);
+    static const IconData chat_square_fill = IconData(0xeafe, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat square heart Icon
-  static const chat_square_heart = BootstrapIconData(0xeaff);
+    static const IconData chat_square_heart = IconData(0xeaff, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat square heart fill Icon
-  static const chat_square_heart_fill = BootstrapIconData(0xeb00);
+    static const IconData chat_square_heart_fill = IconData(0xeb00, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat square quote Icon
-  static const chat_square_quote = BootstrapIconData(0xeb01);
+    static const IconData chat_square_quote = IconData(0xeb01, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat square quote fill Icon
-  static const chat_square_quote_fill = BootstrapIconData(0xeb02);
+    static const IconData chat_square_quote_fill = IconData(0xeb02, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat square text Icon
-  static const chat_square_text = BootstrapIconData(0xeb03);
+    static const IconData chat_square_text = IconData(0xeb03, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat square text fill Icon
-  static const chat_square_text_fill = BootstrapIconData(0xeb04);
+    static const IconData chat_square_text_fill = IconData(0xeb04, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat text Icon
-  static const chat_text = BootstrapIconData(0xeb05);
+    static const IconData chat_text = IconData(0xeb05, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chat text fill Icon
-  static const chat_text_fill = BootstrapIconData(0xeb06);
+    static const IconData chat_text_fill = IconData(0xeb06, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's check Icon
-  static const check = BootstrapIconData(0xeb07);
+    static const IconData check = IconData(0xeb07, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's check2 Icon
-  static const check2 = BootstrapIconData(0xeb08);
+    static const IconData check2 = IconData(0xeb08, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's check2 all Icon
-  static const check2_all = BootstrapIconData(0xeb09);
+    static const IconData check2_all = IconData(0xeb09, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's check2 circle Icon
-  static const check2_circle = BootstrapIconData(0xeb0a);
+    static const IconData check2_circle = IconData(0xeb0a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's check2 square Icon
-  static const check2_square = BootstrapIconData(0xeb0b);
+    static const IconData check2_square = IconData(0xeb0b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's check all Icon
-  static const check_all = BootstrapIconData(0xeb0c);
+    static const IconData check_all = IconData(0xeb0c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's check circle Icon
-  static const check_circle = BootstrapIconData(0xeb0d);
+    static const IconData check_circle = IconData(0xeb0d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's check circle fill Icon
-  static const check_circle_fill = BootstrapIconData(0xeb0e);
+    static const IconData check_circle_fill = IconData(0xeb0e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's check lg Icon
-  static const check_lg = BootstrapIconData(0xeb0f);
+    static const IconData check_lg = IconData(0xeb0f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's check square Icon
-  static const check_square = BootstrapIconData(0xeb10);
+    static const IconData check_square = IconData(0xeb10, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's check square fill Icon
-  static const check_square_fill = BootstrapIconData(0xeb11);
+    static const IconData check_square_fill = IconData(0xeb11, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chevron bar contract Icon
-  static const chevron_bar_contract = BootstrapIconData(0xeb12);
+    static const IconData chevron_bar_contract = IconData(0xeb12, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chevron bar down Icon
-  static const chevron_bar_down = BootstrapIconData(0xeb13);
+    static const IconData chevron_bar_down = IconData(0xeb13, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chevron bar expand Icon
-  static const chevron_bar_expand = BootstrapIconData(0xeb14);
+    static const IconData chevron_bar_expand = IconData(0xeb14, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chevron bar left Icon
-  static const chevron_bar_left = BootstrapIconData(0xeb15);
+    static const IconData chevron_bar_left = IconData(0xeb15, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chevron bar right Icon
-  static const chevron_bar_right = BootstrapIconData(0xeb16);
+    static const IconData chevron_bar_right = IconData(0xeb16, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chevron bar up Icon
-  static const chevron_bar_up = BootstrapIconData(0xeb17);
+    static const IconData chevron_bar_up = IconData(0xeb17, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chevron compact down Icon
-  static const chevron_compact_down = BootstrapIconData(0xeb18);
+    static const IconData chevron_compact_down = IconData(0xeb18, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chevron compact left Icon
-  static const chevron_compact_left = BootstrapIconData(0xeb19);
+    static const IconData chevron_compact_left = IconData(0xeb19, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chevron compact right Icon
-  static const chevron_compact_right = BootstrapIconData(0xeb1a);
+    static const IconData chevron_compact_right = IconData(0xeb1a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chevron compact up Icon
-  static const chevron_compact_up = BootstrapIconData(0xeb1b);
+    static const IconData chevron_compact_up = IconData(0xeb1b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chevron contract Icon
-  static const chevron_contract = BootstrapIconData(0xeb1c);
+    static const IconData chevron_contract = IconData(0xeb1c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chevron double down Icon
-  static const chevron_double_down = BootstrapIconData(0xeb1d);
+    static const IconData chevron_double_down = IconData(0xeb1d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chevron double left Icon
-  static const chevron_double_left = BootstrapIconData(0xeb1e);
+    static const IconData chevron_double_left = IconData(0xeb1e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chevron double right Icon
-  static const chevron_double_right = BootstrapIconData(0xeb1f);
+    static const IconData chevron_double_right = IconData(0xeb1f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chevron double up Icon
-  static const chevron_double_up = BootstrapIconData(0xeb20);
+    static const IconData chevron_double_up = IconData(0xeb20, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chevron down Icon
-  static const chevron_down = BootstrapIconData(0xeb21);
+    static const IconData chevron_down = IconData(0xeb21, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chevron expand Icon
-  static const chevron_expand = BootstrapIconData(0xeb22);
+    static const IconData chevron_expand = IconData(0xeb22, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chevron left Icon
-  static const chevron_left = BootstrapIconData(0xeb23);
+    static const IconData chevron_left = IconData(0xeb23, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chevron right Icon
-  static const chevron_right = BootstrapIconData(0xeb24);
+    static const IconData chevron_right = IconData(0xeb24, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's chevron up Icon
-  static const chevron_up = BootstrapIconData(0xeb25);
+    static const IconData chevron_up = IconData(0xeb25, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's circle10 Icon
-  static const circle10 = BootstrapIconData(0xeb26);
+    static const IconData circle10 = IconData(0xeb26, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's circle fill10 Icon
-  static const circle_fill10 = BootstrapIconData(0xeb27);
+    static const IconData circle_fill10 = IconData(0xeb27, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's circle half Icon
-  static const circle_half = BootstrapIconData(0xeb28);
+    static const IconData circle_half = IconData(0xeb28, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's circle square Icon
-  static const circle_square = BootstrapIconData(0xeb29);
+    static const IconData circle_square = IconData(0xeb29, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's clipboard Icon
-  static const clipboard = BootstrapIconData(0xeb2a);
+    static const IconData clipboard = IconData(0xeb2a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's clipboard2 Icon
-  static const clipboard2 = BootstrapIconData(0xeb2b);
+    static const IconData clipboard2 = IconData(0xeb2b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's clipboard2 check Icon
-  static const clipboard2_check = BootstrapIconData(0xeb2c);
+    static const IconData clipboard2_check = IconData(0xeb2c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's clipboard2 check fill Icon
-  static const clipboard2_check_fill = BootstrapIconData(0xeb2d);
+    static const IconData clipboard2_check_fill = IconData(0xeb2d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's clipboard2 data Icon
-  static const clipboard2_data = BootstrapIconData(0xeb2e);
+    static const IconData clipboard2_data = IconData(0xeb2e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's clipboard2 data fill Icon
-  static const clipboard2_data_fill = BootstrapIconData(0xeb2f);
+    static const IconData clipboard2_data_fill = IconData(0xeb2f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's clipboard2 fill Icon
-  static const clipboard2_fill = BootstrapIconData(0xeb30);
+    static const IconData clipboard2_fill = IconData(0xeb30, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's clipboard2 heart Icon
-  static const clipboard2_heart = BootstrapIconData(0xeb31);
+    static const IconData clipboard2_heart = IconData(0xeb31, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's clipboard2 heart fill Icon
-  static const clipboard2_heart_fill = BootstrapIconData(0xeb32);
+    static const IconData clipboard2_heart_fill = IconData(0xeb32, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's clipboard2 minus Icon
-  static const clipboard2_minus = BootstrapIconData(0xeb33);
+    static const IconData clipboard2_minus = IconData(0xeb33, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's clipboard2 minus fill Icon
-  static const clipboard2_minus_fill = BootstrapIconData(0xeb34);
+    static const IconData clipboard2_minus_fill = IconData(0xeb34, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's clipboard2 plus Icon
-  static const clipboard2_plus = BootstrapIconData(0xeb35);
+    static const IconData clipboard2_plus = IconData(0xeb35, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's clipboard2 plus fill Icon
-  static const clipboard2_plus_fill = BootstrapIconData(0xeb36);
+    static const IconData clipboard2_plus_fill = IconData(0xeb36, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's clipboard2 pulse Icon
-  static const clipboard2_pulse = BootstrapIconData(0xeb37);
+    static const IconData clipboard2_pulse = IconData(0xeb37, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's clipboard2 pulse fill Icon
-  static const clipboard2_pulse_fill = BootstrapIconData(0xeb38);
+    static const IconData clipboard2_pulse_fill = IconData(0xeb38, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's clipboard2 x Icon
-  static const clipboard2_x = BootstrapIconData(0xeb39);
+    static const IconData clipboard2_x = IconData(0xeb39, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's clipboard2 x fill Icon
-  static const clipboard2_x_fill = BootstrapIconData(0xeb3a);
+    static const IconData clipboard2_x_fill = IconData(0xeb3a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's clipboard check Icon
-  static const clipboard_check = BootstrapIconData(0xeb3b);
+    static const IconData clipboard_check = IconData(0xeb3b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's clipboard check fill Icon
-  static const clipboard_check_fill = BootstrapIconData(0xeb3c);
+    static const IconData clipboard_check_fill = IconData(0xeb3c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's clipboard data Icon
-  static const clipboard_data = BootstrapIconData(0xeb3d);
+    static const IconData clipboard_data = IconData(0xeb3d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's clipboard data fill Icon
-  static const clipboard_data_fill = BootstrapIconData(0xeb3e);
+    static const IconData clipboard_data_fill = IconData(0xeb3e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's clipboard fill Icon
-  static const clipboard_fill = BootstrapIconData(0xeb3f);
+    static const IconData clipboard_fill = IconData(0xeb3f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's clipboard heart Icon
-  static const clipboard_heart = BootstrapIconData(0xeb40);
+    static const IconData clipboard_heart = IconData(0xeb40, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's clipboard heart fill Icon
-  static const clipboard_heart_fill = BootstrapIconData(0xeb41);
+    static const IconData clipboard_heart_fill = IconData(0xeb41, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's clipboard minus Icon
-  static const clipboard_minus = BootstrapIconData(0xeb42);
+    static const IconData clipboard_minus = IconData(0xeb42, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's clipboard minus fill Icon
-  static const clipboard_minus_fill = BootstrapIconData(0xeb43);
+    static const IconData clipboard_minus_fill = IconData(0xeb43, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's clipboard plus Icon
-  static const clipboard_plus = BootstrapIconData(0xeb44);
+    static const IconData clipboard_plus = IconData(0xeb44, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's clipboard plus fill Icon
-  static const clipboard_plus_fill = BootstrapIconData(0xeb45);
+    static const IconData clipboard_plus_fill = IconData(0xeb45, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's clipboard pulse Icon
-  static const clipboard_pulse = BootstrapIconData(0xeb46);
+    static const IconData clipboard_pulse = IconData(0xeb46, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's clipboard x Icon
-  static const clipboard_x = BootstrapIconData(0xeb47);
+    static const IconData clipboard_x = IconData(0xeb47, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's clipboard x fill Icon
-  static const clipboard_x_fill = BootstrapIconData(0xeb48);
+    static const IconData clipboard_x_fill = IconData(0xeb48, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's clock Icon
-  static const clock = BootstrapIconData(0xeb49);
+    static const IconData clock = IconData(0xeb49, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's clock fill Icon
-  static const clock_fill = BootstrapIconData(0xeb4a);
+    static const IconData clock_fill = IconData(0xeb4a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's clock history Icon
-  static const clock_history = BootstrapIconData(0xeb4b);
+    static const IconData clock_history = IconData(0xeb4b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud Icon
-  static const cloud = BootstrapIconData(0xeb4c);
+    static const IconData cloud = IconData(0xeb4c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud arrow down Icon
-  static const cloud_arrow_down = BootstrapIconData(0xeb4d);
+    static const IconData cloud_arrow_down = IconData(0xeb4d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud arrow down fill Icon
-  static const cloud_arrow_down_fill = BootstrapIconData(0xeb4e);
+    static const IconData cloud_arrow_down_fill = IconData(0xeb4e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud arrow up Icon
-  static const cloud_arrow_up = BootstrapIconData(0xeb4f);
+    static const IconData cloud_arrow_up = IconData(0xeb4f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud arrow up fill Icon
-  static const cloud_arrow_up_fill = BootstrapIconData(0xeb50);
+    static const IconData cloud_arrow_up_fill = IconData(0xeb50, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud check Icon
-  static const cloud_check = BootstrapIconData(0xeb51);
+    static const IconData cloud_check = IconData(0xeb51, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud check fill Icon
-  static const cloud_check_fill = BootstrapIconData(0xeb52);
+    static const IconData cloud_check_fill = IconData(0xeb52, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud download Icon
-  static const cloud_download = BootstrapIconData(0xeb53);
+    static const IconData cloud_download = IconData(0xeb53, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud download fill Icon
-  static const cloud_download_fill = BootstrapIconData(0xeb54);
+    static const IconData cloud_download_fill = IconData(0xeb54, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud drizzle Icon
-  static const cloud_drizzle = BootstrapIconData(0xeb55);
+    static const IconData cloud_drizzle = IconData(0xeb55, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud drizzle fill Icon
-  static const cloud_drizzle_fill = BootstrapIconData(0xeb56);
+    static const IconData cloud_drizzle_fill = IconData(0xeb56, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud fill Icon
-  static const cloud_fill = BootstrapIconData(0xeb57);
+    static const IconData cloud_fill = IconData(0xeb57, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud fog Icon
-  static const cloud_fog = BootstrapIconData(0xeb58);
+    static const IconData cloud_fog = IconData(0xeb58, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud fog2 Icon
-  static const cloud_fog2 = BootstrapIconData(0xeb59);
+    static const IconData cloud_fog2 = IconData(0xeb59, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud fog2 fill Icon
-  static const cloud_fog2_fill = BootstrapIconData(0xeb5a);
+    static const IconData cloud_fog2_fill = IconData(0xeb5a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud fog fill Icon
-  static const cloud_fog_fill = BootstrapIconData(0xeb5b);
+    static const IconData cloud_fog_fill = IconData(0xeb5b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud hail Icon
-  static const cloud_hail = BootstrapIconData(0xeb5c);
+    static const IconData cloud_hail = IconData(0xeb5c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud hail fill Icon
-  static const cloud_hail_fill = BootstrapIconData(0xeb5d);
+    static const IconData cloud_hail_fill = IconData(0xeb5d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud haze Icon
-  static const cloud_haze = BootstrapIconData(0xeb5e);
+    static const IconData cloud_haze = IconData(0xeb5e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud haze2 Icon
-  static const cloud_haze2 = BootstrapIconData(0xeb5f);
+    static const IconData cloud_haze2 = IconData(0xeb5f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud haze2 fill Icon
-  static const cloud_haze2_fill = BootstrapIconData(0xeb60);
+    static const IconData cloud_haze2_fill = IconData(0xeb60, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud haze fill Icon
-  static const cloud_haze_fill = BootstrapIconData(0xeb61);
+    static const IconData cloud_haze_fill = IconData(0xeb61, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud lightning Icon
-  static const cloud_lightning = BootstrapIconData(0xeb62);
+    static const IconData cloud_lightning = IconData(0xeb62, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud lightning fill Icon
-  static const cloud_lightning_fill = BootstrapIconData(0xeb63);
+    static const IconData cloud_lightning_fill = IconData(0xeb63, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud lightning rain Icon
-  static const cloud_lightning_rain = BootstrapIconData(0xeb64);
+    static const IconData cloud_lightning_rain = IconData(0xeb64, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud lightning rain fill Icon
-  static const cloud_lightning_rain_fill = BootstrapIconData(0xeb65);
+    static const IconData cloud_lightning_rain_fill = IconData(0xeb65, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud minus Icon
-  static const cloud_minus = BootstrapIconData(0xeb66);
+    static const IconData cloud_minus = IconData(0xeb66, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud minus fill Icon
-  static const cloud_minus_fill = BootstrapIconData(0xeb67);
+    static const IconData cloud_minus_fill = IconData(0xeb67, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud moon Icon
-  static const cloud_moon = BootstrapIconData(0xeb68);
+    static const IconData cloud_moon = IconData(0xeb68, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud moon fill Icon
-  static const cloud_moon_fill = BootstrapIconData(0xeb69);
+    static const IconData cloud_moon_fill = IconData(0xeb69, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud plus Icon
-  static const cloud_plus = BootstrapIconData(0xeb6a);
+    static const IconData cloud_plus = IconData(0xeb6a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud plus fill Icon
-  static const cloud_plus_fill = BootstrapIconData(0xeb6b);
+    static const IconData cloud_plus_fill = IconData(0xeb6b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud rain Icon
-  static const cloud_rain = BootstrapIconData(0xeb6c);
+    static const IconData cloud_rain = IconData(0xeb6c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud rain fill Icon
-  static const cloud_rain_fill = BootstrapIconData(0xeb6d);
+    static const IconData cloud_rain_fill = IconData(0xeb6d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud rain heavy Icon
-  static const cloud_rain_heavy = BootstrapIconData(0xeb6e);
+    static const IconData cloud_rain_heavy = IconData(0xeb6e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud rain heavy fill Icon
-  static const cloud_rain_heavy_fill = BootstrapIconData(0xeb6f);
+    static const IconData cloud_rain_heavy_fill = IconData(0xeb6f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's clouds Icon
-  static const clouds = BootstrapIconData(0xeb70);
+    static const IconData clouds = IconData(0xeb70, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's clouds fill Icon
-  static const clouds_fill = BootstrapIconData(0xeb71);
+    static const IconData clouds_fill = IconData(0xeb71, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud slash Icon
-  static const cloud_slash = BootstrapIconData(0xeb72);
+    static const IconData cloud_slash = IconData(0xeb72, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud slash fill Icon
-  static const cloud_slash_fill = BootstrapIconData(0xeb73);
+    static const IconData cloud_slash_fill = IconData(0xeb73, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud sleet Icon
-  static const cloud_sleet = BootstrapIconData(0xeb74);
+    static const IconData cloud_sleet = IconData(0xeb74, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud sleet fill Icon
-  static const cloud_sleet_fill = BootstrapIconData(0xeb75);
+    static const IconData cloud_sleet_fill = IconData(0xeb75, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud snow Icon
-  static const cloud_snow = BootstrapIconData(0xeb76);
+    static const IconData cloud_snow = IconData(0xeb76, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud snow fill Icon
-  static const cloud_snow_fill = BootstrapIconData(0xeb77);
+    static const IconData cloud_snow_fill = IconData(0xeb77, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud sun Icon
-  static const cloud_sun = BootstrapIconData(0xeb78);
+    static const IconData cloud_sun = IconData(0xeb78, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud sun fill Icon
-  static const cloud_sun_fill = BootstrapIconData(0xeb79);
+    static const IconData cloud_sun_fill = IconData(0xeb79, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud upload Icon
-  static const cloud_upload = BootstrapIconData(0xeb7a);
+    static const IconData cloud_upload = IconData(0xeb7a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloud upload fill Icon
-  static const cloud_upload_fill = BootstrapIconData(0xeb7b);
+    static const IconData cloud_upload_fill = IconData(0xeb7b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloudy Icon
-  static const cloudy = BootstrapIconData(0xeb7c);
+    static const IconData cloudy = IconData(0xeb7c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cloudy fill Icon
-  static const cloudy_fill = BootstrapIconData(0xeb7d);
+    static const IconData cloudy_fill = IconData(0xeb7d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's code Icon
-  static const code = BootstrapIconData(0xeb7e);
+    static const IconData code = IconData(0xeb7e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's code slash Icon
-  static const code_slash = BootstrapIconData(0xeb7f);
+    static const IconData code_slash = IconData(0xeb7f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's code square Icon
-  static const code_square = BootstrapIconData(0xeb80);
+    static const IconData code_square = IconData(0xeb80, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's coin Icon
-  static const coin = BootstrapIconData(0xeb81);
+    static const IconData coin = IconData(0xeb81, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's collection Icon
-  static const collection = BootstrapIconData(0xeb82);
+    static const IconData collection = IconData(0xeb82, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's collection fill Icon
-  static const collection_fill = BootstrapIconData(0xeb83);
+    static const IconData collection_fill = IconData(0xeb83, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's collection play Icon
-  static const collection_play = BootstrapIconData(0xeb84);
+    static const IconData collection_play = IconData(0xeb84, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's collection play fill Icon
-  static const collection_play_fill = BootstrapIconData(0xeb85);
+    static const IconData collection_play_fill = IconData(0xeb85, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's columns Icon
-  static const columns = BootstrapIconData(0xeb86);
+    static const IconData columns = IconData(0xeb86, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's columns gap Icon
-  static const columns_gap = BootstrapIconData(0xeb87);
+    static const IconData columns_gap = IconData(0xeb87, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's command Icon
-  static const command = BootstrapIconData(0xeb88);
+    static const IconData command = IconData(0xeb88, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's compass Icon
-  static const compass = BootstrapIconData(0xeb89);
+    static const IconData compass = IconData(0xeb89, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's compass fill Icon
-  static const compass_fill = BootstrapIconData(0xeb8a);
+    static const IconData compass_fill = IconData(0xeb8a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cone Icon
-  static const cone = BootstrapIconData(0xeb8b);
+    static const IconData cone = IconData(0xeb8b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cone striped Icon
-  static const cone_striped = BootstrapIconData(0xeb8c);
+    static const IconData cone_striped = IconData(0xeb8c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's controller Icon
-  static const controller = BootstrapIconData(0xeb8d);
+    static const IconData controller = IconData(0xeb8d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cookie Icon
-  static const cookie = BootstrapIconData(0xeb8e);
+    static const IconData cookie = IconData(0xeb8e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's copy Icon
-  static const copy = BootstrapIconData(0xeb8f);
+    static const IconData copy = IconData(0xeb8f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cpu Icon
-  static const cpu = BootstrapIconData(0xeb90);
+    static const IconData cpu = IconData(0xeb90, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cpu fill Icon
-  static const cpu_fill = BootstrapIconData(0xeb91);
+    static const IconData cpu_fill = IconData(0xeb91, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's credit card Icon
-  static const credit_card = BootstrapIconData(0xeb92);
+    static const IconData credit_card = IconData(0xeb92, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's credit card 2 back Icon
-  static const credit_card_2_back = BootstrapIconData(0xeb93);
+    static const IconData credit_card_2_back = IconData(0xeb93, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's credit card 2 back fill Icon
-  static const credit_card_2_back_fill = BootstrapIconData(0xeb94);
+    static const IconData credit_card_2_back_fill = IconData(0xeb94, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's credit card 2 front Icon
-  static const credit_card_2_front = BootstrapIconData(0xeb95);
+    static const IconData credit_card_2_front = IconData(0xeb95, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's credit card 2 front fill Icon
-  static const credit_card_2_front_fill = BootstrapIconData(0xeb96);
+    static const IconData credit_card_2_front_fill = IconData(0xeb96, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's credit card fill Icon
-  static const credit_card_fill = BootstrapIconData(0xeb97);
+    static const IconData credit_card_fill = IconData(0xeb97, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's crop Icon
-  static const crop = BootstrapIconData(0xeb98);
+    static const IconData crop = IconData(0xeb98, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's crosshair Icon
-  static const crosshair = BootstrapIconData(0xeb99);
+    static const IconData crosshair = IconData(0xeb99, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's crosshair2 Icon
-  static const crosshair2 = BootstrapIconData(0xeb9a);
+    static const IconData crosshair2 = IconData(0xeb9a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's c square Icon
-  static const c_square = BootstrapIconData(0xeb9b);
+    static const IconData c_square = IconData(0xeb9b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's c square fill Icon
-  static const c_square_fill = BootstrapIconData(0xeb9c);
+    static const IconData c_square_fill = IconData(0xeb9c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cup Icon
-  static const cup = BootstrapIconData(0xeb9d);
+    static const IconData cup = IconData(0xeb9d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cup fill Icon
-  static const cup_fill = BootstrapIconData(0xeb9e);
+    static const IconData cup_fill = IconData(0xeb9e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cup hot Icon
-  static const cup_hot = BootstrapIconData(0xeb9f);
+    static const IconData cup_hot = IconData(0xeb9f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cup hot fill Icon
-  static const cup_hot_fill = BootstrapIconData(0xeba0);
+    static const IconData cup_hot_fill = IconData(0xeba0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cup straw Icon
-  static const cup_straw = BootstrapIconData(0xeba1);
+    static const IconData cup_straw = IconData(0xeba1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's currency bitcoin Icon
-  static const currency_bitcoin = BootstrapIconData(0xeba2);
+    static const IconData currency_bitcoin = IconData(0xeba2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's currency dollar Icon
-  static const currency_dollar = BootstrapIconData(0xeba3);
+    static const IconData currency_dollar = IconData(0xeba3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's currency euro Icon
-  static const currency_euro = BootstrapIconData(0xeba4);
+    static const IconData currency_euro = IconData(0xeba4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's currency exchange Icon
-  static const currency_exchange = BootstrapIconData(0xeba5);
+    static const IconData currency_exchange = IconData(0xeba5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's currency pound Icon
-  static const currency_pound = BootstrapIconData(0xeba6);
+    static const IconData currency_pound = IconData(0xeba6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's currency rupee Icon
-  static const currency_rupee = BootstrapIconData(0xeba7);
+    static const IconData currency_rupee = IconData(0xeba7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's currency yen Icon
-  static const currency_yen = BootstrapIconData(0xeba8);
+    static const IconData currency_yen = IconData(0xeba8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cursor Icon
-  static const cursor = BootstrapIconData(0xeba9);
+    static const IconData cursor = IconData(0xeba9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cursor fill Icon
-  static const cursor_fill = BootstrapIconData(0xebaa);
+    static const IconData cursor_fill = IconData(0xebaa, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's cursor text Icon
-  static const cursor_text = BootstrapIconData(0xebab);
+    static const IconData cursor_text = IconData(0xebab, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's dash Icon
-  static const dash = BootstrapIconData(0xebac);
+    static const IconData dash = IconData(0xebac, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's dash circle Icon
-  static const dash_circle = BootstrapIconData(0xebad);
+    static const IconData dash_circle = IconData(0xebad, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's dash circle dotted Icon
-  static const dash_circle_dotted = BootstrapIconData(0xebae);
+    static const IconData dash_circle_dotted = IconData(0xebae, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's dash circle fill Icon
-  static const dash_circle_fill = BootstrapIconData(0xebaf);
+    static const IconData dash_circle_fill = IconData(0xebaf, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's dash lg Icon
-  static const dash_lg = BootstrapIconData(0xebb0);
+    static const IconData dash_lg = IconData(0xebb0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's dash square Icon
-  static const dash_square = BootstrapIconData(0xebb1);
+    static const IconData dash_square = IconData(0xebb1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's dash square dotted Icon
-  static const dash_square_dotted = BootstrapIconData(0xebb2);
+    static const IconData dash_square_dotted = IconData(0xebb2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's dash square fill Icon
-  static const dash_square_fill = BootstrapIconData(0xebb3);
+    static const IconData dash_square_fill = IconData(0xebb3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's database Icon
-  static const database = BootstrapIconData(0xebb4);
+    static const IconData database = IconData(0xebb4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's database add Icon
-  static const database_add = BootstrapIconData(0xebb5);
+    static const IconData database_add = IconData(0xebb5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's database check Icon
-  static const database_check = BootstrapIconData(0xebb6);
+    static const IconData database_check = IconData(0xebb6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's database dash Icon
-  static const database_dash = BootstrapIconData(0xebb7);
+    static const IconData database_dash = IconData(0xebb7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's database down Icon
-  static const database_down = BootstrapIconData(0xebb8);
+    static const IconData database_down = IconData(0xebb8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's database exclamation Icon
-  static const database_exclamation = BootstrapIconData(0xebb9);
+    static const IconData database_exclamation = IconData(0xebb9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's database fill Icon
-  static const database_fill = BootstrapIconData(0xebba);
+    static const IconData database_fill = IconData(0xebba, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's database fill add Icon
-  static const database_fill_add = BootstrapIconData(0xebbb);
+    static const IconData database_fill_add = IconData(0xebbb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's database fill check Icon
-  static const database_fill_check = BootstrapIconData(0xebbc);
+    static const IconData database_fill_check = IconData(0xebbc, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's database fill dash Icon
-  static const database_fill_dash = BootstrapIconData(0xebbd);
+    static const IconData database_fill_dash = IconData(0xebbd, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's database fill down Icon
-  static const database_fill_down = BootstrapIconData(0xebbe);
+    static const IconData database_fill_down = IconData(0xebbe, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's database fill exclamation Icon
-  static const database_fill_exclamation = BootstrapIconData(0xebbf);
+    static const IconData database_fill_exclamation = IconData(0xebbf, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's database fill gear Icon
-  static const database_fill_gear = BootstrapIconData(0xebc0);
+    static const IconData database_fill_gear = IconData(0xebc0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's database fill lock Icon
-  static const database_fill_lock = BootstrapIconData(0xebc1);
+    static const IconData database_fill_lock = IconData(0xebc1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's database fill slash Icon
-  static const database_fill_slash = BootstrapIconData(0xebc2);
+    static const IconData database_fill_slash = IconData(0xebc2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's database fill up Icon
-  static const database_fill_up = BootstrapIconData(0xebc3);
+    static const IconData database_fill_up = IconData(0xebc3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's database fill x Icon
-  static const database_fill_x = BootstrapIconData(0xebc4);
+    static const IconData database_fill_x = IconData(0xebc4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's database gear Icon
-  static const database_gear = BootstrapIconData(0xebc5);
+    static const IconData database_gear = IconData(0xebc5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's database lock Icon
-  static const database_lock = BootstrapIconData(0xebc6);
+    static const IconData database_lock = IconData(0xebc6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's database slash Icon
-  static const database_slash = BootstrapIconData(0xebc7);
+    static const IconData database_slash = IconData(0xebc7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's database up Icon
-  static const database_up = BootstrapIconData(0xebc8);
+    static const IconData database_up = IconData(0xebc8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's database x Icon
-  static const database_x = BootstrapIconData(0xebc9);
+    static const IconData database_x = IconData(0xebc9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's device hdd Icon
-  static const device_hdd = BootstrapIconData(0xebca);
+    static const IconData device_hdd = IconData(0xebca, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's device hdd fill Icon
-  static const device_hdd_fill = BootstrapIconData(0xebcb);
+    static const IconData device_hdd_fill = IconData(0xebcb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's device ssd Icon
-  static const device_ssd = BootstrapIconData(0xebcc);
+    static const IconData device_ssd = IconData(0xebcc, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's device ssd fill Icon
-  static const device_ssd_fill = BootstrapIconData(0xebcd);
+    static const IconData device_ssd_fill = IconData(0xebcd, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's diagram 2 Icon
-  static const diagram_2 = BootstrapIconData(0xebce);
+    static const IconData diagram_2 = IconData(0xebce, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's diagram 2 fill Icon
-  static const diagram_2_fill = BootstrapIconData(0xebcf);
+    static const IconData diagram_2_fill = IconData(0xebcf, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's diagram 3 Icon
-  static const diagram_3 = BootstrapIconData(0xebd0);
+    static const IconData diagram_3 = IconData(0xebd0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's diagram 3 fill Icon
-  static const diagram_3_fill = BootstrapIconData(0xebd1);
+    static const IconData diagram_3_fill = IconData(0xebd1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's diamond Icon
-  static const diamond = BootstrapIconData(0xebd2);
+    static const IconData diamond = IconData(0xebd2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's diamond fill Icon
-  static const diamond_fill = BootstrapIconData(0xebd3);
+    static const IconData diamond_fill = IconData(0xebd3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's diamond half Icon
-  static const diamond_half = BootstrapIconData(0xebd4);
+    static const IconData diamond_half = IconData(0xebd4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's dice 1 Icon
-  static const dice_1 = BootstrapIconData(0xebd5);
+    static const IconData dice_1 = IconData(0xebd5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's dice 1 fill Icon
-  static const dice_1_fill = BootstrapIconData(0xebd6);
+    static const IconData dice_1_fill = IconData(0xebd6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's dice 2 Icon
-  static const dice_2 = BootstrapIconData(0xebd7);
+    static const IconData dice_2 = IconData(0xebd7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's dice 2 fill Icon
-  static const dice_2_fill = BootstrapIconData(0xebd8);
+    static const IconData dice_2_fill = IconData(0xebd8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's dice 3 Icon
-  static const dice_3 = BootstrapIconData(0xebd9);
+    static const IconData dice_3 = IconData(0xebd9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's dice 3 fill Icon
-  static const dice_3_fill = BootstrapIconData(0xebda);
+    static const IconData dice_3_fill = IconData(0xebda, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's dice 4 Icon
-  static const dice_4 = BootstrapIconData(0xebdb);
+    static const IconData dice_4 = IconData(0xebdb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's dice 4 fill Icon
-  static const dice_4_fill = BootstrapIconData(0xebdc);
+    static const IconData dice_4_fill = IconData(0xebdc, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's dice 5 Icon
-  static const dice_5 = BootstrapIconData(0xebdd);
+    static const IconData dice_5 = IconData(0xebdd, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's dice 5 fill Icon
-  static const dice_5_fill = BootstrapIconData(0xebde);
+    static const IconData dice_5_fill = IconData(0xebde, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's dice 6 Icon
-  static const dice_6 = BootstrapIconData(0xebdf);
+    static const IconData dice_6 = IconData(0xebdf, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's dice 6 fill Icon
-  static const dice_6_fill = BootstrapIconData(0xebe0);
+    static const IconData dice_6_fill = IconData(0xebe0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's disc Icon
-  static const disc = BootstrapIconData(0xebe1);
+    static const IconData disc = IconData(0xebe1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's disc fill Icon
-  static const disc_fill = BootstrapIconData(0xebe2);
+    static const IconData disc_fill = IconData(0xebe2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's discord Icon
-  static const discord = BootstrapIconData(0xebe3);
+    static const IconData discord = IconData(0xebe3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's display Icon
-  static const display = BootstrapIconData(0xebe4);
+    static const IconData display = IconData(0xebe4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's display fill Icon
-  static const display_fill = BootstrapIconData(0xebe5);
+    static const IconData display_fill = IconData(0xebe5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's displayport Icon
-  static const displayport = BootstrapIconData(0xebe6);
+    static const IconData displayport = IconData(0xebe6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's displayport fill Icon
-  static const displayport_fill = BootstrapIconData(0xebe7);
+    static const IconData displayport_fill = IconData(0xebe7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's distribute horizontal Icon
-  static const distribute_horizontal = BootstrapIconData(0xebe8);
+    static const IconData distribute_horizontal = IconData(0xebe8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's distribute vertical Icon
-  static const distribute_vertical = BootstrapIconData(0xebe9);
+    static const IconData distribute_vertical = IconData(0xebe9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's door closed Icon
-  static const door_closed = BootstrapIconData(0xebea);
+    static const IconData door_closed = IconData(0xebea, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's door closed fill Icon
-  static const door_closed_fill = BootstrapIconData(0xebeb);
+    static const IconData door_closed_fill = IconData(0xebeb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's door open Icon
-  static const door_open = BootstrapIconData(0xebec);
+    static const IconData door_open = IconData(0xebec, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's door open fill Icon
-  static const door_open_fill = BootstrapIconData(0xebed);
+    static const IconData door_open_fill = IconData(0xebed, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's dot Icon
-  static const dot = BootstrapIconData(0xebee);
+    static const IconData dot = IconData(0xebee, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's download Icon
-  static const download = BootstrapIconData(0xebef);
+    static const IconData download = IconData(0xebef, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's dpad Icon
-  static const dpad = BootstrapIconData(0xebf0);
+    static const IconData dpad = IconData(0xebf0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's dpad fill Icon
-  static const dpad_fill = BootstrapIconData(0xebf1);
+    static const IconData dpad_fill = IconData(0xebf1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's dribbble Icon
-  static const dribbble = BootstrapIconData(0xebf2);
+    static const IconData dribbble = IconData(0xebf2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's dropbox Icon
-  static const dropbox = BootstrapIconData(0xebf3);
+    static const IconData dropbox = IconData(0xebf3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's droplet Icon
-  static const droplet = BootstrapIconData(0xebf4);
+    static const IconData droplet = IconData(0xebf4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's droplet fill Icon
-  static const droplet_fill = BootstrapIconData(0xebf5);
+    static const IconData droplet_fill = IconData(0xebf5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's droplet half Icon
-  static const droplet_half = BootstrapIconData(0xebf6);
+    static const IconData droplet_half = IconData(0xebf6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's duffle Icon
-  static const duffle = BootstrapIconData(0xebf7);
+    static const IconData duffle = IconData(0xebf7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's duffle fill Icon
-  static const duffle_fill = BootstrapIconData(0xebf8);
+    static const IconData duffle_fill = IconData(0xebf8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's ear Icon
-  static const ear = BootstrapIconData(0xebf9);
+    static const IconData ear = IconData(0xebf9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's earbuds Icon
-  static const earbuds = BootstrapIconData(0xebfa);
+    static const IconData earbuds = IconData(0xebfa, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's ear fill Icon
-  static const ear_fill = BootstrapIconData(0xebfb);
+    static const IconData ear_fill = IconData(0xebfb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's easel Icon
-  static const easel = BootstrapIconData(0xebfc);
+    static const IconData easel = IconData(0xebfc, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's easel2 Icon
-  static const easel2 = BootstrapIconData(0xebfd);
+    static const IconData easel2 = IconData(0xebfd, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's easel2 fill Icon
-  static const easel2_fill = BootstrapIconData(0xebfe);
+    static const IconData easel2_fill = IconData(0xebfe, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's easel3 Icon
-  static const easel3 = BootstrapIconData(0xebff);
+    static const IconData easel3 = IconData(0xebff, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's easel3 fill Icon
-  static const easel3_fill = BootstrapIconData(0xec00);
+    static const IconData easel3_fill = IconData(0xec00, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's easel fill Icon
-  static const easel_fill = BootstrapIconData(0xec01);
+    static const IconData easel_fill = IconData(0xec01, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's egg Icon
-  static const egg = BootstrapIconData(0xec02);
+    static const IconData egg = IconData(0xec02, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's egg fill Icon
-  static const egg_fill = BootstrapIconData(0xec03);
+    static const IconData egg_fill = IconData(0xec03, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's egg fried Icon
-  static const egg_fried = BootstrapIconData(0xec04);
+    static const IconData egg_fried = IconData(0xec04, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's eject Icon
-  static const eject = BootstrapIconData(0xec05);
+    static const IconData eject = IconData(0xec05, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's eject fill Icon
-  static const eject_fill = BootstrapIconData(0xec06);
+    static const IconData eject_fill = IconData(0xec06, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's emoji angry Icon
-  static const emoji_angry = BootstrapIconData(0xec07);
+    static const IconData emoji_angry = IconData(0xec07, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's emoji angry fill Icon
-  static const emoji_angry_fill = BootstrapIconData(0xec08);
+    static const IconData emoji_angry_fill = IconData(0xec08, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's emoji astonished Icon
-  static const emoji_astonished = BootstrapIconData(0xec09);
+    static const IconData emoji_astonished = IconData(0xec09, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's emoji astonished fill Icon
-  static const emoji_astonished_fill = BootstrapIconData(0xec0a);
+    static const IconData emoji_astonished_fill = IconData(0xec0a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's emoji dizzy Icon
-  static const emoji_dizzy = BootstrapIconData(0xec0b);
+    static const IconData emoji_dizzy = IconData(0xec0b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's emoji dizzy fill Icon
-  static const emoji_dizzy_fill = BootstrapIconData(0xec0c);
+    static const IconData emoji_dizzy_fill = IconData(0xec0c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's emoji expressionless Icon
-  static const emoji_expressionless = BootstrapIconData(0xec0d);
+    static const IconData emoji_expressionless = IconData(0xec0d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's emoji expressionless fill Icon
-  static const emoji_expressionless_fill = BootstrapIconData(0xec0e);
+    static const IconData emoji_expressionless_fill = IconData(0xec0e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's emoji frown Icon
-  static const emoji_frown = BootstrapIconData(0xec0f);
+    static const IconData emoji_frown = IconData(0xec0f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's emoji frown fill Icon
-  static const emoji_frown_fill = BootstrapIconData(0xec10);
+    static const IconData emoji_frown_fill = IconData(0xec10, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's emoji grimace Icon
-  static const emoji_grimace = BootstrapIconData(0xec11);
+    static const IconData emoji_grimace = IconData(0xec11, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's emoji grimace fill Icon
-  static const emoji_grimace_fill = BootstrapIconData(0xec12);
+    static const IconData emoji_grimace_fill = IconData(0xec12, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's emoji grin Icon
-  static const emoji_grin = BootstrapIconData(0xec13);
+    static const IconData emoji_grin = IconData(0xec13, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's emoji grin fill Icon
-  static const emoji_grin_fill = BootstrapIconData(0xec14);
+    static const IconData emoji_grin_fill = IconData(0xec14, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's emoji heart eyes Icon
-  static const emoji_heart_eyes = BootstrapIconData(0xec15);
+    static const IconData emoji_heart_eyes = IconData(0xec15, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's emoji heart eyes fill Icon
-  static const emoji_heart_eyes_fill = BootstrapIconData(0xec16);
+    static const IconData emoji_heart_eyes_fill = IconData(0xec16, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's emoji kiss Icon
-  static const emoji_kiss = BootstrapIconData(0xec17);
+    static const IconData emoji_kiss = IconData(0xec17, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's emoji kiss fill Icon
-  static const emoji_kiss_fill = BootstrapIconData(0xec18);
+    static const IconData emoji_kiss_fill = IconData(0xec18, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's emoji laughing Icon
-  static const emoji_laughing = BootstrapIconData(0xec19);
+    static const IconData emoji_laughing = IconData(0xec19, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's emoji laughing fill Icon
-  static const emoji_laughing_fill = BootstrapIconData(0xec1a);
+    static const IconData emoji_laughing_fill = IconData(0xec1a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's emoji neutral Icon
-  static const emoji_neutral = BootstrapIconData(0xec1b);
+    static const IconData emoji_neutral = IconData(0xec1b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's emoji neutral fill Icon
-  static const emoji_neutral_fill = BootstrapIconData(0xec1c);
+    static const IconData emoji_neutral_fill = IconData(0xec1c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's emoji smile Icon
-  static const emoji_smile = BootstrapIconData(0xec1d);
+    static const IconData emoji_smile = IconData(0xec1d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's emoji smile fill Icon
-  static const emoji_smile_fill = BootstrapIconData(0xec1e);
+    static const IconData emoji_smile_fill = IconData(0xec1e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's emoji smile upside down Icon
-  static const emoji_smile_upside_down = BootstrapIconData(0xec1f);
+    static const IconData emoji_smile_upside_down = IconData(0xec1f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's emoji smile upside down fill Icon
-  static const emoji_smile_upside_down_fill = BootstrapIconData(0xec20);
+    static const IconData emoji_smile_upside_down_fill = IconData(0xec20, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's emoji sunglasses Icon
-  static const emoji_sunglasses = BootstrapIconData(0xec21);
+    static const IconData emoji_sunglasses = IconData(0xec21, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's emoji sunglasses fill Icon
-  static const emoji_sunglasses_fill = BootstrapIconData(0xec22);
+    static const IconData emoji_sunglasses_fill = IconData(0xec22, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's emoji surprise Icon
-  static const emoji_surprise = BootstrapIconData(0xec23);
+    static const IconData emoji_surprise = IconData(0xec23, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's emoji surprise fill Icon
-  static const emoji_surprise_fill = BootstrapIconData(0xec24);
+    static const IconData emoji_surprise_fill = IconData(0xec24, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's emoji tear Icon
-  static const emoji_tear = BootstrapIconData(0xec25);
+    static const IconData emoji_tear = IconData(0xec25, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's emoji tear fill Icon
-  static const emoji_tear_fill = BootstrapIconData(0xec26);
+    static const IconData emoji_tear_fill = IconData(0xec26, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's emoji wink Icon
-  static const emoji_wink = BootstrapIconData(0xec27);
+    static const IconData emoji_wink = IconData(0xec27, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's emoji wink fill Icon
-  static const emoji_wink_fill = BootstrapIconData(0xec28);
+    static const IconData emoji_wink_fill = IconData(0xec28, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's envelope Icon
-  static const envelope = BootstrapIconData(0xec29);
+    static const IconData envelope = IconData(0xec29, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's envelope arrow down Icon
-  static const envelope_arrow_down = BootstrapIconData(0xec2a);
+    static const IconData envelope_arrow_down = IconData(0xec2a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's envelope arrow down fill Icon
-  static const envelope_arrow_down_fill = BootstrapIconData(0xec2b);
+    static const IconData envelope_arrow_down_fill = IconData(0xec2b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's envelope arrow up Icon
-  static const envelope_arrow_up = BootstrapIconData(0xec2c);
+    static const IconData envelope_arrow_up = IconData(0xec2c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's envelope arrow up fill Icon
-  static const envelope_arrow_up_fill = BootstrapIconData(0xec2d);
+    static const IconData envelope_arrow_up_fill = IconData(0xec2d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's envelope at Icon
-  static const envelope_at = BootstrapIconData(0xec2e);
+    static const IconData envelope_at = IconData(0xec2e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's envelope at fill Icon
-  static const envelope_at_fill = BootstrapIconData(0xec2f);
+    static const IconData envelope_at_fill = IconData(0xec2f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's envelope check Icon
-  static const envelope_check = BootstrapIconData(0xec30);
+    static const IconData envelope_check = IconData(0xec30, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's envelope check fill Icon
-  static const envelope_check_fill = BootstrapIconData(0xec31);
+    static const IconData envelope_check_fill = IconData(0xec31, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's envelope dash Icon
-  static const envelope_dash = BootstrapIconData(0xec32);
+    static const IconData envelope_dash = IconData(0xec32, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's envelope dash fill Icon
-  static const envelope_dash_fill = BootstrapIconData(0xec33);
+    static const IconData envelope_dash_fill = IconData(0xec33, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's envelope exclamation Icon
-  static const envelope_exclamation = BootstrapIconData(0xec34);
+    static const IconData envelope_exclamation = IconData(0xec34, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's envelope exclamation fill Icon
-  static const envelope_exclamation_fill = BootstrapIconData(0xec35);
+    static const IconData envelope_exclamation_fill = IconData(0xec35, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's envelope fill Icon
-  static const envelope_fill = BootstrapIconData(0xec36);
+    static const IconData envelope_fill = IconData(0xec36, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's envelope heart Icon
-  static const envelope_heart = BootstrapIconData(0xec37);
+    static const IconData envelope_heart = IconData(0xec37, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's envelope heart fill Icon
-  static const envelope_heart_fill = BootstrapIconData(0xec38);
+    static const IconData envelope_heart_fill = IconData(0xec38, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's envelope open Icon
-  static const envelope_open = BootstrapIconData(0xec39);
+    static const IconData envelope_open = IconData(0xec39, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's envelope open fill Icon
-  static const envelope_open_fill = BootstrapIconData(0xec3a);
+    static const IconData envelope_open_fill = IconData(0xec3a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's envelope open heart Icon
-  static const envelope_open_heart = BootstrapIconData(0xec3b);
+    static const IconData envelope_open_heart = IconData(0xec3b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's envelope open heart fill Icon
-  static const envelope_open_heart_fill = BootstrapIconData(0xec3c);
+    static const IconData envelope_open_heart_fill = IconData(0xec3c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's envelope paper Icon
-  static const envelope_paper = BootstrapIconData(0xec3d);
+    static const IconData envelope_paper = IconData(0xec3d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's envelope paper fill Icon
-  static const envelope_paper_fill = BootstrapIconData(0xec3e);
+    static const IconData envelope_paper_fill = IconData(0xec3e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's envelope paper heart Icon
-  static const envelope_paper_heart = BootstrapIconData(0xec3f);
+    static const IconData envelope_paper_heart = IconData(0xec3f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's envelope paper heart fill Icon
-  static const envelope_paper_heart_fill = BootstrapIconData(0xec40);
+    static const IconData envelope_paper_heart_fill = IconData(0xec40, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's envelope plus Icon
-  static const envelope_plus = BootstrapIconData(0xec41);
+    static const IconData envelope_plus = IconData(0xec41, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's envelope plus fill Icon
-  static const envelope_plus_fill = BootstrapIconData(0xec42);
+    static const IconData envelope_plus_fill = IconData(0xec42, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's envelope slash Icon
-  static const envelope_slash = BootstrapIconData(0xec43);
+    static const IconData envelope_slash = IconData(0xec43, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's envelope slash fill Icon
-  static const envelope_slash_fill = BootstrapIconData(0xec44);
+    static const IconData envelope_slash_fill = IconData(0xec44, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's envelope x Icon
-  static const envelope_x = BootstrapIconData(0xec45);
+    static const IconData envelope_x = IconData(0xec45, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's envelope x fill Icon
-  static const envelope_x_fill = BootstrapIconData(0xec46);
+    static const IconData envelope_x_fill = IconData(0xec46, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's eraser Icon
-  static const eraser = BootstrapIconData(0xec47);
+    static const IconData eraser = IconData(0xec47, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's eraser fill Icon
-  static const eraser_fill = BootstrapIconData(0xec48);
+    static const IconData eraser_fill = IconData(0xec48, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's escape Icon
-  static const escape = BootstrapIconData(0xec49);
+    static const IconData escape = IconData(0xec49, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's ethernet Icon
-  static const ethernet = BootstrapIconData(0xec4a);
+    static const IconData ethernet = IconData(0xec4a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's ev front Icon
-  static const ev_front = BootstrapIconData(0xec4b);
+    static const IconData ev_front = IconData(0xec4b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's ev front fill Icon
-  static const ev_front_fill = BootstrapIconData(0xec4c);
+    static const IconData ev_front_fill = IconData(0xec4c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's ev station Icon
-  static const ev_station = BootstrapIconData(0xec4d);
+    static const IconData ev_station = IconData(0xec4d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's ev station fill Icon
-  static const ev_station_fill = BootstrapIconData(0xec4e);
+    static const IconData ev_station_fill = IconData(0xec4e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's exclamation Icon
-  static const exclamation = BootstrapIconData(0xec4f);
+    static const IconData exclamation = IconData(0xec4f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's exclamation circle Icon
-  static const exclamation_circle = BootstrapIconData(0xec50);
+    static const IconData exclamation_circle = IconData(0xec50, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's exclamation circle fill Icon
-  static const exclamation_circle_fill = BootstrapIconData(0xec51);
+    static const IconData exclamation_circle_fill = IconData(0xec51, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's exclamation diamond Icon
-  static const exclamation_diamond = BootstrapIconData(0xec52);
+    static const IconData exclamation_diamond = IconData(0xec52, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's exclamation diamond fill Icon
-  static const exclamation_diamond_fill = BootstrapIconData(0xec53);
+    static const IconData exclamation_diamond_fill = IconData(0xec53, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's exclamation lg Icon
-  static const exclamation_lg = BootstrapIconData(0xec54);
+    static const IconData exclamation_lg = IconData(0xec54, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's exclamation octagon Icon
-  static const exclamation_octagon = BootstrapIconData(0xec55);
+    static const IconData exclamation_octagon = IconData(0xec55, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's exclamation octagon fill Icon
-  static const exclamation_octagon_fill = BootstrapIconData(0xec56);
+    static const IconData exclamation_octagon_fill = IconData(0xec56, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's exclamation square Icon
-  static const exclamation_square = BootstrapIconData(0xec57);
+    static const IconData exclamation_square = IconData(0xec57, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's exclamation square fill Icon
-  static const exclamation_square_fill = BootstrapIconData(0xec58);
+    static const IconData exclamation_square_fill = IconData(0xec58, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's exclamation triangle Icon
-  static const exclamation_triangle = BootstrapIconData(0xec59);
+    static const IconData exclamation_triangle = IconData(0xec59, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's exclamation triangle fill Icon
-  static const exclamation_triangle_fill = BootstrapIconData(0xec5a);
+    static const IconData exclamation_triangle_fill = IconData(0xec5a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's exclude Icon
-  static const exclude = BootstrapIconData(0xec5b);
+    static const IconData exclude = IconData(0xec5b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's explicit Icon
-  static const explicit = BootstrapIconData(0xec5c);
+    static const IconData explicit = IconData(0xec5c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's explicit fill Icon
-  static const explicit_fill = BootstrapIconData(0xec5d);
+    static const IconData explicit_fill = IconData(0xec5d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's exposure Icon
-  static const exposure = BootstrapIconData(0xec5e);
+    static const IconData exposure = IconData(0xec5e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's eye Icon
-  static const eye = BootstrapIconData(0xec5f);
+    static const IconData eye = IconData(0xec5f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's eyedropper Icon
-  static const eyedropper = BootstrapIconData(0xec60);
+    static const IconData eyedropper = IconData(0xec60, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's eye fill Icon
-  static const eye_fill = BootstrapIconData(0xec61);
+    static const IconData eye_fill = IconData(0xec61, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's eyeglasses Icon
-  static const eyeglasses = BootstrapIconData(0xec62);
+    static const IconData eyeglasses = IconData(0xec62, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's eye slash Icon
-  static const eye_slash = BootstrapIconData(0xec63);
+    static const IconData eye_slash = IconData(0xec63, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's eye slash fill Icon
-  static const eye_slash_fill = BootstrapIconData(0xec64);
+    static const IconData eye_slash_fill = IconData(0xec64, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's facebook Icon
-  static const facebook = BootstrapIconData(0xec65);
+    static const IconData facebook = IconData(0xec65, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's fan Icon
-  static const fan = BootstrapIconData(0xec66);
+    static const IconData fan = IconData(0xec66, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's fast forward Icon
-  static const fast_forward = BootstrapIconData(0xec67);
+    static const IconData fast_forward = IconData(0xec67, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's fast forward btn Icon
-  static const fast_forward_btn = BootstrapIconData(0xec68);
+    static const IconData fast_forward_btn = IconData(0xec68, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's fast forward btn fill Icon
-  static const fast_forward_btn_fill = BootstrapIconData(0xec69);
+    static const IconData fast_forward_btn_fill = IconData(0xec69, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's fast forward circle Icon
-  static const fast_forward_circle = BootstrapIconData(0xec6a);
+    static const IconData fast_forward_circle = IconData(0xec6a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's fast forward circle fill Icon
-  static const fast_forward_circle_fill = BootstrapIconData(0xec6b);
+    static const IconData fast_forward_circle_fill = IconData(0xec6b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's fast forward fill Icon
-  static const fast_forward_fill = BootstrapIconData(0xec6c);
+    static const IconData fast_forward_fill = IconData(0xec6c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's feather Icon
-  static const feather = BootstrapIconData(0xec6d);
+    static const IconData feather = IconData(0xec6d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's feather2 Icon
-  static const feather2 = BootstrapIconData(0xec6e);
+    static const IconData feather2 = IconData(0xec6e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file Icon
-  static const file = BootstrapIconData(0xec6f);
+    static const IconData file = IconData(0xec6f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file arrow down Icon
-  static const file_arrow_down = BootstrapIconData(0xec70);
+    static const IconData file_arrow_down = IconData(0xec70, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file arrow down fill Icon
-  static const file_arrow_down_fill = BootstrapIconData(0xec71);
+    static const IconData file_arrow_down_fill = IconData(0xec71, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file arrow up Icon
-  static const file_arrow_up = BootstrapIconData(0xec72);
+    static const IconData file_arrow_up = IconData(0xec72, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file arrow up fill Icon
-  static const file_arrow_up_fill = BootstrapIconData(0xec73);
+    static const IconData file_arrow_up_fill = IconData(0xec73, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file bar graph Icon
-  static const file_bar_graph = BootstrapIconData(0xec74);
+    static const IconData file_bar_graph = IconData(0xec74, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file bar graph fill Icon
-  static const file_bar_graph_fill = BootstrapIconData(0xec75);
+    static const IconData file_bar_graph_fill = IconData(0xec75, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file binary Icon
-  static const file_binary = BootstrapIconData(0xec76);
+    static const IconData file_binary = IconData(0xec76, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file binary fill Icon
-  static const file_binary_fill = BootstrapIconData(0xec77);
+    static const IconData file_binary_fill = IconData(0xec77, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file break Icon
-  static const file_break = BootstrapIconData(0xec78);
+    static const IconData file_break = IconData(0xec78, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file break fill Icon
-  static const file_break_fill = BootstrapIconData(0xec79);
+    static const IconData file_break_fill = IconData(0xec79, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file check Icon
-  static const file_check = BootstrapIconData(0xec7a);
+    static const IconData file_check = IconData(0xec7a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file check fill Icon
-  static const file_check_fill = BootstrapIconData(0xec7b);
+    static const IconData file_check_fill = IconData(0xec7b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file code Icon
-  static const file_code = BootstrapIconData(0xec7c);
+    static const IconData file_code = IconData(0xec7c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file code fill Icon
-  static const file_code_fill = BootstrapIconData(0xec7d);
+    static const IconData file_code_fill = IconData(0xec7d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file diff Icon
-  static const file_diff = BootstrapIconData(0xec7e);
+    static const IconData file_diff = IconData(0xec7e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file diff fill Icon
-  static const file_diff_fill = BootstrapIconData(0xec7f);
+    static const IconData file_diff_fill = IconData(0xec7f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark Icon
-  static const file_earmark = BootstrapIconData(0xec80);
+    static const IconData file_earmark = IconData(0xec80, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark arrow down Icon
-  static const file_earmark_arrow_down = BootstrapIconData(0xec81);
+    static const IconData file_earmark_arrow_down = IconData(0xec81, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark arrow down fill Icon
-  static const file_earmark_arrow_down_fill = BootstrapIconData(0xec82);
+    static const IconData file_earmark_arrow_down_fill = IconData(0xec82, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark arrow up Icon
-  static const file_earmark_arrow_up = BootstrapIconData(0xec83);
+    static const IconData file_earmark_arrow_up = IconData(0xec83, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark arrow up fill Icon
-  static const file_earmark_arrow_up_fill = BootstrapIconData(0xec84);
+    static const IconData file_earmark_arrow_up_fill = IconData(0xec84, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark bar graph Icon
-  static const file_earmark_bar_graph = BootstrapIconData(0xec85);
+    static const IconData file_earmark_bar_graph = IconData(0xec85, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark bar graph fill Icon
-  static const file_earmark_bar_graph_fill = BootstrapIconData(0xec86);
+    static const IconData file_earmark_bar_graph_fill = IconData(0xec86, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark binary Icon
-  static const file_earmark_binary = BootstrapIconData(0xec87);
+    static const IconData file_earmark_binary = IconData(0xec87, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark binary fill Icon
-  static const file_earmark_binary_fill = BootstrapIconData(0xec88);
+    static const IconData file_earmark_binary_fill = IconData(0xec88, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark break Icon
-  static const file_earmark_break = BootstrapIconData(0xec89);
+    static const IconData file_earmark_break = IconData(0xec89, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark break fill Icon
-  static const file_earmark_break_fill = BootstrapIconData(0xec8a);
+    static const IconData file_earmark_break_fill = IconData(0xec8a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark check Icon
-  static const file_earmark_check = BootstrapIconData(0xec8b);
+    static const IconData file_earmark_check = IconData(0xec8b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark check fill Icon
-  static const file_earmark_check_fill = BootstrapIconData(0xec8c);
+    static const IconData file_earmark_check_fill = IconData(0xec8c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark code Icon
-  static const file_earmark_code = BootstrapIconData(0xec8d);
+    static const IconData file_earmark_code = IconData(0xec8d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark code fill Icon
-  static const file_earmark_code_fill = BootstrapIconData(0xec8e);
+    static const IconData file_earmark_code_fill = IconData(0xec8e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark diff Icon
-  static const file_earmark_diff = BootstrapIconData(0xec8f);
+    static const IconData file_earmark_diff = IconData(0xec8f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark diff fill Icon
-  static const file_earmark_diff_fill = BootstrapIconData(0xec90);
+    static const IconData file_earmark_diff_fill = IconData(0xec90, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark easel Icon
-  static const file_earmark_easel = BootstrapIconData(0xec91);
+    static const IconData file_earmark_easel = IconData(0xec91, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark easel fill Icon
-  static const file_earmark_easel_fill = BootstrapIconData(0xec92);
+    static const IconData file_earmark_easel_fill = IconData(0xec92, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark excel Icon
-  static const file_earmark_excel = BootstrapIconData(0xec93);
+    static const IconData file_earmark_excel = IconData(0xec93, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark excel fill Icon
-  static const file_earmark_excel_fill = BootstrapIconData(0xec94);
+    static const IconData file_earmark_excel_fill = IconData(0xec94, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark fill Icon
-  static const file_earmark_fill = BootstrapIconData(0xec95);
+    static const IconData file_earmark_fill = IconData(0xec95, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark font Icon
-  static const file_earmark_font = BootstrapIconData(0xec96);
+    static const IconData file_earmark_font = IconData(0xec96, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark font fill Icon
-  static const file_earmark_font_fill = BootstrapIconData(0xec97);
+    static const IconData file_earmark_font_fill = IconData(0xec97, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark image Icon
-  static const file_earmark_image = BootstrapIconData(0xec98);
+    static const IconData file_earmark_image = IconData(0xec98, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark image fill Icon
-  static const file_earmark_image_fill = BootstrapIconData(0xec99);
+    static const IconData file_earmark_image_fill = IconData(0xec99, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark lock Icon
-  static const file_earmark_lock = BootstrapIconData(0xec9a);
+    static const IconData file_earmark_lock = IconData(0xec9a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark lock2 Icon
-  static const file_earmark_lock2 = BootstrapIconData(0xec9b);
+    static const IconData file_earmark_lock2 = IconData(0xec9b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark lock2 fill Icon
-  static const file_earmark_lock2_fill = BootstrapIconData(0xec9c);
+    static const IconData file_earmark_lock2_fill = IconData(0xec9c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark lock fill Icon
-  static const file_earmark_lock_fill = BootstrapIconData(0xec9d);
+    static const IconData file_earmark_lock_fill = IconData(0xec9d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark medical Icon
-  static const file_earmark_medical = BootstrapIconData(0xec9e);
+    static const IconData file_earmark_medical = IconData(0xec9e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark medical fill Icon
-  static const file_earmark_medical_fill = BootstrapIconData(0xec9f);
+    static const IconData file_earmark_medical_fill = IconData(0xec9f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark minus Icon
-  static const file_earmark_minus = BootstrapIconData(0xeca0);
+    static const IconData file_earmark_minus = IconData(0xeca0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark minus fill Icon
-  static const file_earmark_minus_fill = BootstrapIconData(0xeca1);
+    static const IconData file_earmark_minus_fill = IconData(0xeca1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark music Icon
-  static const file_earmark_music = BootstrapIconData(0xeca2);
+    static const IconData file_earmark_music = IconData(0xeca2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark music fill Icon
-  static const file_earmark_music_fill = BootstrapIconData(0xeca3);
+    static const IconData file_earmark_music_fill = IconData(0xeca3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark pdf Icon
-  static const file_earmark_pdf = BootstrapIconData(0xeca4);
+    static const IconData file_earmark_pdf = IconData(0xeca4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark pdf fill Icon
-  static const file_earmark_pdf_fill = BootstrapIconData(0xeca5);
+    static const IconData file_earmark_pdf_fill = IconData(0xeca5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark person Icon
-  static const file_earmark_person = BootstrapIconData(0xeca6);
+    static const IconData file_earmark_person = IconData(0xeca6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark person fill Icon
-  static const file_earmark_person_fill = BootstrapIconData(0xeca7);
+    static const IconData file_earmark_person_fill = IconData(0xeca7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark play Icon
-  static const file_earmark_play = BootstrapIconData(0xeca8);
+    static const IconData file_earmark_play = IconData(0xeca8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark play fill Icon
-  static const file_earmark_play_fill = BootstrapIconData(0xeca9);
+    static const IconData file_earmark_play_fill = IconData(0xeca9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark plus Icon
-  static const file_earmark_plus = BootstrapIconData(0xecaa);
+    static const IconData file_earmark_plus = IconData(0xecaa, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark plus fill Icon
-  static const file_earmark_plus_fill = BootstrapIconData(0xecab);
+    static const IconData file_earmark_plus_fill = IconData(0xecab, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark post Icon
-  static const file_earmark_post = BootstrapIconData(0xecac);
+    static const IconData file_earmark_post = IconData(0xecac, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark post fill Icon
-  static const file_earmark_post_fill = BootstrapIconData(0xecad);
+    static const IconData file_earmark_post_fill = IconData(0xecad, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark ppt Icon
-  static const file_earmark_ppt = BootstrapIconData(0xecae);
+    static const IconData file_earmark_ppt = IconData(0xecae, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark ppt fill Icon
-  static const file_earmark_ppt_fill = BootstrapIconData(0xecaf);
+    static const IconData file_earmark_ppt_fill = IconData(0xecaf, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark richtext Icon
-  static const file_earmark_richtext = BootstrapIconData(0xecb0);
+    static const IconData file_earmark_richtext = IconData(0xecb0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark richtext fill Icon
-  static const file_earmark_richtext_fill = BootstrapIconData(0xecb1);
+    static const IconData file_earmark_richtext_fill = IconData(0xecb1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark ruled Icon
-  static const file_earmark_ruled = BootstrapIconData(0xecb2);
+    static const IconData file_earmark_ruled = IconData(0xecb2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark ruled fill Icon
-  static const file_earmark_ruled_fill = BootstrapIconData(0xecb3);
+    static const IconData file_earmark_ruled_fill = IconData(0xecb3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark slides Icon
-  static const file_earmark_slides = BootstrapIconData(0xecb4);
+    static const IconData file_earmark_slides = IconData(0xecb4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark slides fill Icon
-  static const file_earmark_slides_fill = BootstrapIconData(0xecb5);
+    static const IconData file_earmark_slides_fill = IconData(0xecb5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark spreadsheet Icon
-  static const file_earmark_spreadsheet = BootstrapIconData(0xecb6);
+    static const IconData file_earmark_spreadsheet = IconData(0xecb6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark spreadsheet fill Icon
-  static const file_earmark_spreadsheet_fill = BootstrapIconData(0xecb7);
+    static const IconData file_earmark_spreadsheet_fill = IconData(0xecb7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark text Icon
-  static const file_earmark_text = BootstrapIconData(0xecb8);
+    static const IconData file_earmark_text = IconData(0xecb8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark text fill Icon
-  static const file_earmark_text_fill = BootstrapIconData(0xecb9);
+    static const IconData file_earmark_text_fill = IconData(0xecb9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark word Icon
-  static const file_earmark_word = BootstrapIconData(0xecba);
+    static const IconData file_earmark_word = IconData(0xecba, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark word fill Icon
-  static const file_earmark_word_fill = BootstrapIconData(0xecbb);
+    static const IconData file_earmark_word_fill = IconData(0xecbb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark x Icon
-  static const file_earmark_x = BootstrapIconData(0xecbc);
+    static const IconData file_earmark_x = IconData(0xecbc, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark x fill Icon
-  static const file_earmark_x_fill = BootstrapIconData(0xecbd);
+    static const IconData file_earmark_x_fill = IconData(0xecbd, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark zip Icon
-  static const file_earmark_zip = BootstrapIconData(0xecbe);
+    static const IconData file_earmark_zip = IconData(0xecbe, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file earmark zip fill Icon
-  static const file_earmark_zip_fill = BootstrapIconData(0xecbf);
+    static const IconData file_earmark_zip_fill = IconData(0xecbf, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file easel Icon
-  static const file_easel = BootstrapIconData(0xecc0);
+    static const IconData file_easel = IconData(0xecc0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file easel fill Icon
-  static const file_easel_fill = BootstrapIconData(0xecc1);
+    static const IconData file_easel_fill = IconData(0xecc1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file excel Icon
-  static const file_excel = BootstrapIconData(0xecc2);
+    static const IconData file_excel = IconData(0xecc2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file excel fill Icon
-  static const file_excel_fill = BootstrapIconData(0xecc3);
+    static const IconData file_excel_fill = IconData(0xecc3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file fill Icon
-  static const file_fill = BootstrapIconData(0xecc4);
+    static const IconData file_fill = IconData(0xecc4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file font Icon
-  static const file_font = BootstrapIconData(0xecc5);
+    static const IconData file_font = IconData(0xecc5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file font fill Icon
-  static const file_font_fill = BootstrapIconData(0xecc6);
+    static const IconData file_font_fill = IconData(0xecc6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file image Icon
-  static const file_image = BootstrapIconData(0xecc7);
+    static const IconData file_image = IconData(0xecc7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file image fill Icon
-  static const file_image_fill = BootstrapIconData(0xecc8);
+    static const IconData file_image_fill = IconData(0xecc8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file lock Icon
-  static const file_lock = BootstrapIconData(0xecc9);
+    static const IconData file_lock = IconData(0xecc9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file lock2 Icon
-  static const file_lock2 = BootstrapIconData(0xecca);
+    static const IconData file_lock2 = IconData(0xecca, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file lock2 fill Icon
-  static const file_lock2_fill = BootstrapIconData(0xeccb);
+    static const IconData file_lock2_fill = IconData(0xeccb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file lock fill Icon
-  static const file_lock_fill = BootstrapIconData(0xeccc);
+    static const IconData file_lock_fill = IconData(0xeccc, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file medical Icon
-  static const file_medical = BootstrapIconData(0xeccd);
+    static const IconData file_medical = IconData(0xeccd, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file medical fill Icon
-  static const file_medical_fill = BootstrapIconData(0xecce);
+    static const IconData file_medical_fill = IconData(0xecce, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file minus Icon
-  static const file_minus = BootstrapIconData(0xeccf);
+    static const IconData file_minus = IconData(0xeccf, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file minus fill Icon
-  static const file_minus_fill = BootstrapIconData(0xecd0);
+    static const IconData file_minus_fill = IconData(0xecd0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file music Icon
-  static const file_music = BootstrapIconData(0xecd1);
+    static const IconData file_music = IconData(0xecd1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file music fill Icon
-  static const file_music_fill = BootstrapIconData(0xecd2);
+    static const IconData file_music_fill = IconData(0xecd2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file pdf Icon
-  static const file_pdf = BootstrapIconData(0xecd3);
+    static const IconData file_pdf = IconData(0xecd3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file pdf fill Icon
-  static const file_pdf_fill = BootstrapIconData(0xecd4);
+    static const IconData file_pdf_fill = IconData(0xecd4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file person Icon
-  static const file_person = BootstrapIconData(0xecd5);
+    static const IconData file_person = IconData(0xecd5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file person fill Icon
-  static const file_person_fill = BootstrapIconData(0xecd6);
+    static const IconData file_person_fill = IconData(0xecd6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file play Icon
-  static const file_play = BootstrapIconData(0xecd7);
+    static const IconData file_play = IconData(0xecd7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file play fill Icon
-  static const file_play_fill = BootstrapIconData(0xecd8);
+    static const IconData file_play_fill = IconData(0xecd8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file plus Icon
-  static const file_plus = BootstrapIconData(0xecd9);
+    static const IconData file_plus = IconData(0xecd9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file plus fill Icon
-  static const file_plus_fill = BootstrapIconData(0xecda);
+    static const IconData file_plus_fill = IconData(0xecda, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file post Icon
-  static const file_post = BootstrapIconData(0xecdb);
+    static const IconData file_post = IconData(0xecdb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file post fill Icon
-  static const file_post_fill = BootstrapIconData(0xecdc);
+    static const IconData file_post_fill = IconData(0xecdc, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file ppt Icon
-  static const file_ppt = BootstrapIconData(0xecdd);
+    static const IconData file_ppt = IconData(0xecdd, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file ppt fill Icon
-  static const file_ppt_fill = BootstrapIconData(0xecde);
+    static const IconData file_ppt_fill = IconData(0xecde, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file richtext Icon
-  static const file_richtext = BootstrapIconData(0xecdf);
+    static const IconData file_richtext = IconData(0xecdf, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file richtext fill Icon
-  static const file_richtext_fill = BootstrapIconData(0xece0);
+    static const IconData file_richtext_fill = IconData(0xece0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file ruled Icon
-  static const file_ruled = BootstrapIconData(0xece1);
+    static const IconData file_ruled = IconData(0xece1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file ruled fill Icon
-  static const file_ruled_fill = BootstrapIconData(0xece2);
+    static const IconData file_ruled_fill = IconData(0xece2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's files Icon
-  static const files = BootstrapIconData(0xece3);
+    static const IconData files = IconData(0xece3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's files alt Icon
-  static const files_alt = BootstrapIconData(0xece4);
+    static const IconData files_alt = IconData(0xece4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file slides Icon
-  static const file_slides = BootstrapIconData(0xece5);
+    static const IconData file_slides = IconData(0xece5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file slides fill Icon
-  static const file_slides_fill = BootstrapIconData(0xece6);
+    static const IconData file_slides_fill = IconData(0xece6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file spreadsheet Icon
-  static const file_spreadsheet = BootstrapIconData(0xece7);
+    static const IconData file_spreadsheet = IconData(0xece7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file spreadsheet fill Icon
-  static const file_spreadsheet_fill = BootstrapIconData(0xece8);
+    static const IconData file_spreadsheet_fill = IconData(0xece8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file text Icon
-  static const file_text = BootstrapIconData(0xece9);
+    static const IconData file_text = IconData(0xece9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file text fill Icon
-  static const file_text_fill = BootstrapIconData(0xecea);
+    static const IconData file_text_fill = IconData(0xecea, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype aac Icon
-  static const filetype_aac = BootstrapIconData(0xeceb);
+    static const IconData filetype_aac = IconData(0xeceb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype ai Icon
-  static const filetype_ai = BootstrapIconData(0xecec);
+    static const IconData filetype_ai = IconData(0xecec, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype bmp Icon
-  static const filetype_bmp = BootstrapIconData(0xeced);
+    static const IconData filetype_bmp = IconData(0xeced, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype cs Icon
-  static const filetype_cs = BootstrapIconData(0xecee);
+    static const IconData filetype_cs = IconData(0xecee, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype css Icon
-  static const filetype_css = BootstrapIconData(0xecef);
+    static const IconData filetype_css = IconData(0xecef, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype csv Icon
-  static const filetype_csv = BootstrapIconData(0xecf0);
+    static const IconData filetype_csv = IconData(0xecf0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype doc Icon
-  static const filetype_doc = BootstrapIconData(0xecf1);
+    static const IconData filetype_doc = IconData(0xecf1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype docx Icon
-  static const filetype_docx = BootstrapIconData(0xecf2);
+    static const IconData filetype_docx = IconData(0xecf2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype exe Icon
-  static const filetype_exe = BootstrapIconData(0xecf3);
+    static const IconData filetype_exe = IconData(0xecf3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype gif Icon
-  static const filetype_gif = BootstrapIconData(0xecf4);
+    static const IconData filetype_gif = IconData(0xecf4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype heic Icon
-  static const filetype_heic = BootstrapIconData(0xecf5);
+    static const IconData filetype_heic = IconData(0xecf5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype html Icon
-  static const filetype_html = BootstrapIconData(0xecf6);
+    static const IconData filetype_html = IconData(0xecf6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype java Icon
-  static const filetype_java = BootstrapIconData(0xecf7);
+    static const IconData filetype_java = IconData(0xecf7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype jpg Icon
-  static const filetype_jpg = BootstrapIconData(0xecf8);
+    static const IconData filetype_jpg = IconData(0xecf8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype js Icon
-  static const filetype_js = BootstrapIconData(0xecf9);
+    static const IconData filetype_js = IconData(0xecf9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype json Icon
-  static const filetype_json = BootstrapIconData(0xecfa);
+    static const IconData filetype_json = IconData(0xecfa, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype jsx Icon
-  static const filetype_jsx = BootstrapIconData(0xecfb);
+    static const IconData filetype_jsx = IconData(0xecfb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype key Icon
-  static const filetype_key = BootstrapIconData(0xecfc);
+    static const IconData filetype_key = IconData(0xecfc, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype m4p Icon
-  static const filetype_m4p = BootstrapIconData(0xecfd);
+    static const IconData filetype_m4p = IconData(0xecfd, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype md Icon
-  static const filetype_md = BootstrapIconData(0xecfe);
+    static const IconData filetype_md = IconData(0xecfe, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype mdx Icon
-  static const filetype_mdx = BootstrapIconData(0xecff);
+    static const IconData filetype_mdx = IconData(0xecff, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype mov Icon
-  static const filetype_mov = BootstrapIconData(0xed00);
+    static const IconData filetype_mov = IconData(0xed00, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype mp3 Icon
-  static const filetype_mp3 = BootstrapIconData(0xed01);
+    static const IconData filetype_mp3 = IconData(0xed01, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype mp4 Icon
-  static const filetype_mp4 = BootstrapIconData(0xed02);
+    static const IconData filetype_mp4 = IconData(0xed02, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype otf Icon
-  static const filetype_otf = BootstrapIconData(0xed03);
+    static const IconData filetype_otf = IconData(0xed03, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype pdf Icon
-  static const filetype_pdf = BootstrapIconData(0xed04);
+    static const IconData filetype_pdf = IconData(0xed04, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype php Icon
-  static const filetype_php = BootstrapIconData(0xed05);
+    static const IconData filetype_php = IconData(0xed05, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype png Icon
-  static const filetype_png = BootstrapIconData(0xed06);
+    static const IconData filetype_png = IconData(0xed06, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype ppt Icon
-  static const filetype_ppt = BootstrapIconData(0xed07);
+    static const IconData filetype_ppt = IconData(0xed07, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype pptx Icon
-  static const filetype_pptx = BootstrapIconData(0xed08);
+    static const IconData filetype_pptx = IconData(0xed08, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype psd Icon
-  static const filetype_psd = BootstrapIconData(0xed09);
+    static const IconData filetype_psd = IconData(0xed09, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype py Icon
-  static const filetype_py = BootstrapIconData(0xed0a);
+    static const IconData filetype_py = IconData(0xed0a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype raw Icon
-  static const filetype_raw = BootstrapIconData(0xed0b);
+    static const IconData filetype_raw = IconData(0xed0b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype rb Icon
-  static const filetype_rb = BootstrapIconData(0xed0c);
+    static const IconData filetype_rb = IconData(0xed0c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype sass Icon
-  static const filetype_sass = BootstrapIconData(0xed0d);
+    static const IconData filetype_sass = IconData(0xed0d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype scss Icon
-  static const filetype_scss = BootstrapIconData(0xed0e);
+    static const IconData filetype_scss = IconData(0xed0e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype sh Icon
-  static const filetype_sh = BootstrapIconData(0xed0f);
+    static const IconData filetype_sh = IconData(0xed0f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype sql Icon
-  static const filetype_sql = BootstrapIconData(0xed10);
+    static const IconData filetype_sql = IconData(0xed10, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype svg Icon
-  static const filetype_svg = BootstrapIconData(0xed11);
+    static const IconData filetype_svg = IconData(0xed11, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype tiff Icon
-  static const filetype_tiff = BootstrapIconData(0xed12);
+    static const IconData filetype_tiff = IconData(0xed12, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype tsx Icon
-  static const filetype_tsx = BootstrapIconData(0xed13);
+    static const IconData filetype_tsx = IconData(0xed13, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype ttf Icon
-  static const filetype_ttf = BootstrapIconData(0xed14);
+    static const IconData filetype_ttf = IconData(0xed14, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype txt Icon
-  static const filetype_txt = BootstrapIconData(0xed15);
+    static const IconData filetype_txt = IconData(0xed15, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype wav Icon
-  static const filetype_wav = BootstrapIconData(0xed16);
+    static const IconData filetype_wav = IconData(0xed16, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype woff Icon
-  static const filetype_woff = BootstrapIconData(0xed17);
+    static const IconData filetype_woff = IconData(0xed17, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype xls Icon
-  static const filetype_xls = BootstrapIconData(0xed18);
+    static const IconData filetype_xls = IconData(0xed18, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype xlsx Icon
-  static const filetype_xlsx = BootstrapIconData(0xed19);
+    static const IconData filetype_xlsx = IconData(0xed19, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype xml Icon
-  static const filetype_xml = BootstrapIconData(0xed1a);
+    static const IconData filetype_xml = IconData(0xed1a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filetype yml Icon
-  static const filetype_yml = BootstrapIconData(0xed1b);
+    static const IconData filetype_yml = IconData(0xed1b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file word Icon
-  static const file_word = BootstrapIconData(0xed1c);
+    static const IconData file_word = IconData(0xed1c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file word fill Icon
-  static const file_word_fill = BootstrapIconData(0xed1d);
+    static const IconData file_word_fill = IconData(0xed1d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file x Icon
-  static const file_x = BootstrapIconData(0xed1e);
+    static const IconData file_x = IconData(0xed1e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file x fill Icon
-  static const file_x_fill = BootstrapIconData(0xed1f);
+    static const IconData file_x_fill = IconData(0xed1f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file zip Icon
-  static const file_zip = BootstrapIconData(0xed20);
+    static const IconData file_zip = IconData(0xed20, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's file zip fill Icon
-  static const file_zip_fill = BootstrapIconData(0xed21);
+    static const IconData file_zip_fill = IconData(0xed21, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's film Icon
-  static const film = BootstrapIconData(0xed22);
+    static const IconData film = IconData(0xed22, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filter Icon
-  static const filter = BootstrapIconData(0xed23);
+    static const IconData filter = IconData(0xed23, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filter circle Icon
-  static const filter_circle = BootstrapIconData(0xed24);
+    static const IconData filter_circle = IconData(0xed24, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filter circle fill Icon
-  static const filter_circle_fill = BootstrapIconData(0xed25);
+    static const IconData filter_circle_fill = IconData(0xed25, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filter left Icon
-  static const filter_left = BootstrapIconData(0xed26);
+    static const IconData filter_left = IconData(0xed26, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filter right Icon
-  static const filter_right = BootstrapIconData(0xed27);
+    static const IconData filter_right = IconData(0xed27, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filter square Icon
-  static const filter_square = BootstrapIconData(0xed28);
+    static const IconData filter_square = IconData(0xed28, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's filter square fill Icon
-  static const filter_square_fill = BootstrapIconData(0xed29);
+    static const IconData filter_square_fill = IconData(0xed29, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's fingerprint Icon
-  static const fingerprint = BootstrapIconData(0xed2a);
+    static const IconData fingerprint = IconData(0xed2a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's fire Icon
-  static const fire = BootstrapIconData(0xed2b);
+    static const IconData fire = IconData(0xed2b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's flag Icon
-  static const flag = BootstrapIconData(0xed2c);
+    static const IconData flag = IconData(0xed2c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's flag fill Icon
-  static const flag_fill = BootstrapIconData(0xed2d);
+    static const IconData flag_fill = IconData(0xed2d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's floppy Icon
-  static const floppy = BootstrapIconData(0xed2e);
+    static const IconData floppy = IconData(0xed2e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's floppy2 Icon
-  static const floppy2 = BootstrapIconData(0xed2f);
+    static const IconData floppy2 = IconData(0xed2f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's floppy2 fill Icon
-  static const floppy2_fill = BootstrapIconData(0xed30);
+    static const IconData floppy2_fill = IconData(0xed30, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's floppy fill Icon
-  static const floppy_fill = BootstrapIconData(0xed31);
+    static const IconData floppy_fill = IconData(0xed31, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's flower1 Icon
-  static const flower1 = BootstrapIconData(0xed32);
+    static const IconData flower1 = IconData(0xed32, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's flower2 Icon
-  static const flower2 = BootstrapIconData(0xed33);
+    static const IconData flower2 = IconData(0xed33, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's flower3 Icon
-  static const flower3 = BootstrapIconData(0xed34);
+    static const IconData flower3 = IconData(0xed34, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's folder Icon
-  static const folder = BootstrapIconData(0xed35);
+    static const IconData folder = IconData(0xed35, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's folder2 Icon
-  static const folder2 = BootstrapIconData(0xed36);
+    static const IconData folder2 = IconData(0xed36, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's folder2 open Icon
-  static const folder2_open = BootstrapIconData(0xed37);
+    static const IconData folder2_open = IconData(0xed37, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's folder check Icon
-  static const folder_check = BootstrapIconData(0xed38);
+    static const IconData folder_check = IconData(0xed38, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's folder fill Icon
-  static const folder_fill = BootstrapIconData(0xed39);
+    static const IconData folder_fill = IconData(0xed39, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's folder minus Icon
-  static const folder_minus = BootstrapIconData(0xed3a);
+    static const IconData folder_minus = IconData(0xed3a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's folder plus Icon
-  static const folder_plus = BootstrapIconData(0xed3b);
+    static const IconData folder_plus = IconData(0xed3b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's folder symlink Icon
-  static const folder_symlink = BootstrapIconData(0xed3c);
+    static const IconData folder_symlink = IconData(0xed3c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's folder symlink fill Icon
-  static const folder_symlink_fill = BootstrapIconData(0xed3d);
+    static const IconData folder_symlink_fill = IconData(0xed3d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's folder x Icon
-  static const folder_x = BootstrapIconData(0xed3e);
+    static const IconData folder_x = IconData(0xed3e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's fonts Icon
-  static const fonts = BootstrapIconData(0xed3f);
+    static const IconData fonts = IconData(0xed3f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's forward Icon
-  static const forward = BootstrapIconData(0xed40);
+    static const IconData forward = IconData(0xed40, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's forward fill Icon
-  static const forward_fill = BootstrapIconData(0xed41);
+    static const IconData forward_fill = IconData(0xed41, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's front Icon
-  static const front = BootstrapIconData(0xed42);
+    static const IconData front = IconData(0xed42, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's fuel pump Icon
-  static const fuel_pump = BootstrapIconData(0xed43);
+    static const IconData fuel_pump = IconData(0xed43, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's fuel pump diesel Icon
-  static const fuel_pump_diesel = BootstrapIconData(0xed44);
+    static const IconData fuel_pump_diesel = IconData(0xed44, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's fuel pump diesel fill Icon
-  static const fuel_pump_diesel_fill = BootstrapIconData(0xed45);
+    static const IconData fuel_pump_diesel_fill = IconData(0xed45, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's fuel pump fill Icon
-  static const fuel_pump_fill = BootstrapIconData(0xed46);
+    static const IconData fuel_pump_fill = IconData(0xed46, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's fullscreen Icon
-  static const fullscreen = BootstrapIconData(0xed47);
+    static const IconData fullscreen = IconData(0xed47, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's fullscreen exit Icon
-  static const fullscreen_exit = BootstrapIconData(0xed48);
+    static const IconData fullscreen_exit = IconData(0xed48, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's funnel Icon
-  static const funnel = BootstrapIconData(0xed49);
+    static const IconData funnel = IconData(0xed49, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's funnel fill Icon
-  static const funnel_fill = BootstrapIconData(0xed4a);
+    static const IconData funnel_fill = IconData(0xed4a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's gear Icon
-  static const gear = BootstrapIconData(0xed4b);
+    static const IconData gear = IconData(0xed4b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's gear fill Icon
-  static const gear_fill = BootstrapIconData(0xed4c);
+    static const IconData gear_fill = IconData(0xed4c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's gear wide Icon
-  static const gear_wide = BootstrapIconData(0xed4d);
+    static const IconData gear_wide = IconData(0xed4d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's gear wide connected Icon
-  static const gear_wide_connected = BootstrapIconData(0xed4e);
+    static const IconData gear_wide_connected = IconData(0xed4e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's gem Icon
-  static const gem = BootstrapIconData(0xed4f);
+    static const IconData gem = IconData(0xed4f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's gender ambiguous Icon
-  static const gender_ambiguous = BootstrapIconData(0xed50);
+    static const IconData gender_ambiguous = IconData(0xed50, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's gender female Icon
-  static const gender_female = BootstrapIconData(0xed51);
+    static const IconData gender_female = IconData(0xed51, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's gender male Icon
-  static const gender_male = BootstrapIconData(0xed52);
+    static const IconData gender_male = IconData(0xed52, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's gender neuter Icon
-  static const gender_neuter = BootstrapIconData(0xed53);
+    static const IconData gender_neuter = IconData(0xed53, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's gender trans Icon
-  static const gender_trans = BootstrapIconData(0xed54);
+    static const IconData gender_trans = IconData(0xed54, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's geo Icon
-  static const geo = BootstrapIconData(0xed55);
+    static const IconData geo = IconData(0xed55, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's geo alt Icon
-  static const geo_alt = BootstrapIconData(0xed56);
+    static const IconData geo_alt = IconData(0xed56, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's geo alt fill Icon
-  static const geo_alt_fill = BootstrapIconData(0xed57);
+    static const IconData geo_alt_fill = IconData(0xed57, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's geo fill Icon
-  static const geo_fill = BootstrapIconData(0xed58);
+    static const IconData geo_fill = IconData(0xed58, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's gift Icon
-  static const gift = BootstrapIconData(0xed59);
+    static const IconData gift = IconData(0xed59, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's gift fill Icon
-  static const gift_fill = BootstrapIconData(0xed5a);
+    static const IconData gift_fill = IconData(0xed5a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's git Icon
-  static const git = BootstrapIconData(0xed5b);
+    static const IconData git = IconData(0xed5b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's github Icon
-  static const github = BootstrapIconData(0xed5c);
+    static const IconData github = IconData(0xed5c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's gitlab Icon
-  static const gitlab = BootstrapIconData(0xed5d);
+    static const IconData gitlab = IconData(0xed5d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's globe Icon
-  static const globe = BootstrapIconData(0xed5e);
+    static const IconData globe = IconData(0xed5e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's globe2 Icon
-  static const globe2 = BootstrapIconData(0xed5f);
+    static const IconData globe2 = IconData(0xed5f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's globe americas Icon
-  static const globe_americas = BootstrapIconData(0xed60);
+    static const IconData globe_americas = IconData(0xed60, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's globe asia australia Icon
-  static const globe_asia_australia = BootstrapIconData(0xed61);
+    static const IconData globe_asia_australia = IconData(0xed61, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's globe central south asia Icon
-  static const globe_central_south_asia = BootstrapIconData(0xed62);
+    static const IconData globe_central_south_asia = IconData(0xed62, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's globe europe africa Icon
-  static const globe_europe_africa = BootstrapIconData(0xed63);
+    static const IconData globe_europe_africa = IconData(0xed63, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's google Icon
-  static const google = BootstrapIconData(0xed64);
+    static const IconData google = IconData(0xed64, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's google play Icon
-  static const google_play = BootstrapIconData(0xed65);
+    static const IconData google_play = IconData(0xed65, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's gpu card Icon
-  static const gpu_card = BootstrapIconData(0xed66);
+    static const IconData gpu_card = IconData(0xed66, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's graph down Icon
-  static const graph_down = BootstrapIconData(0xed67);
+    static const IconData graph_down = IconData(0xed67, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's graph down arrow Icon
-  static const graph_down_arrow = BootstrapIconData(0xed68);
+    static const IconData graph_down_arrow = IconData(0xed68, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's graph up Icon
-  static const graph_up = BootstrapIconData(0xed69);
+    static const IconData graph_up = IconData(0xed69, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's graph up arrow Icon
-  static const graph_up_arrow = BootstrapIconData(0xed6a);
+    static const IconData graph_up_arrow = IconData(0xed6a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's grid Icon
-  static const grid = BootstrapIconData(0xed6b);
+    static const IconData grid = IconData(0xed6b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's grid 1x2 Icon
-  static const grid_1x2 = BootstrapIconData(0xed6c);
+    static const IconData grid_1x2 = IconData(0xed6c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's grid 1x2 fill Icon
-  static const grid_1x2_fill = BootstrapIconData(0xed6d);
+    static const IconData grid_1x2_fill = IconData(0xed6d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's grid 3x2 Icon
-  static const grid_3x2 = BootstrapIconData(0xed6e);
+    static const IconData grid_3x2 = IconData(0xed6e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's grid 3x2 gap Icon
-  static const grid_3x2_gap = BootstrapIconData(0xed6f);
+    static const IconData grid_3x2_gap = IconData(0xed6f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's grid 3x2 gap fill Icon
-  static const grid_3x2_gap_fill = BootstrapIconData(0xed70);
+    static const IconData grid_3x2_gap_fill = IconData(0xed70, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's grid 3x3 Icon
-  static const grid_3x3 = BootstrapIconData(0xed71);
+    static const IconData grid_3x3 = IconData(0xed71, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's grid 3x3 gap Icon
-  static const grid_3x3_gap = BootstrapIconData(0xed72);
+    static const IconData grid_3x3_gap = IconData(0xed72, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's grid 3x3 gap fill Icon
-  static const grid_3x3_gap_fill = BootstrapIconData(0xed73);
+    static const IconData grid_3x3_gap_fill = IconData(0xed73, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's grid fill Icon
-  static const grid_fill = BootstrapIconData(0xed74);
+    static const IconData grid_fill = IconData(0xed74, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's grip horizontal Icon
-  static const grip_horizontal = BootstrapIconData(0xed75);
+    static const IconData grip_horizontal = IconData(0xed75, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's grip vertical Icon
-  static const grip_vertical = BootstrapIconData(0xed76);
+    static const IconData grip_vertical = IconData(0xed76, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's hammer Icon
-  static const hammer = BootstrapIconData(0xed77);
+    static const IconData hammer = IconData(0xed77, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's handbag Icon
-  static const handbag = BootstrapIconData(0xed78);
+    static const IconData handbag = IconData(0xed78, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's handbag fill Icon
-  static const handbag_fill = BootstrapIconData(0xed79);
+    static const IconData handbag_fill = IconData(0xed79, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's hand index Icon
-  static const hand_index = BootstrapIconData(0xed7a);
+    static const IconData hand_index = IconData(0xed7a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's hand index fill Icon
-  static const hand_index_fill = BootstrapIconData(0xed7b);
+    static const IconData hand_index_fill = IconData(0xed7b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's hand index thumb Icon
-  static const hand_index_thumb = BootstrapIconData(0xed7c);
+    static const IconData hand_index_thumb = IconData(0xed7c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's hand index thumb fill Icon
-  static const hand_index_thumb_fill = BootstrapIconData(0xed7d);
+    static const IconData hand_index_thumb_fill = IconData(0xed7d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's hand thumbs down Icon
-  static const hand_thumbs_down = BootstrapIconData(0xed7e);
+    static const IconData hand_thumbs_down = IconData(0xed7e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's hand thumbs down fill Icon
-  static const hand_thumbs_down_fill = BootstrapIconData(0xed7f);
+    static const IconData hand_thumbs_down_fill = IconData(0xed7f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's hand thumbs up Icon
-  static const hand_thumbs_up = BootstrapIconData(0xed80);
+    static const IconData hand_thumbs_up = IconData(0xed80, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's hand thumbs up fill Icon
-  static const hand_thumbs_up_fill = BootstrapIconData(0xed81);
+    static const IconData hand_thumbs_up_fill = IconData(0xed81, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's hash Icon
-  static const hash = BootstrapIconData(0xed82);
+    static const IconData hash = IconData(0xed82, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's h circle Icon
-  static const h_circle = BootstrapIconData(0xed83);
+    static const IconData h_circle = IconData(0xed83, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's h circle fill Icon
-  static const h_circle_fill = BootstrapIconData(0xed84);
+    static const IconData h_circle_fill = IconData(0xed84, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's hdd Icon
-  static const hdd = BootstrapIconData(0xed85);
+    static const IconData hdd = IconData(0xed85, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's hdd fill Icon
-  static const hdd_fill = BootstrapIconData(0xed86);
+    static const IconData hdd_fill = IconData(0xed86, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's hdd network Icon
-  static const hdd_network = BootstrapIconData(0xed87);
+    static const IconData hdd_network = IconData(0xed87, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's hdd network fill Icon
-  static const hdd_network_fill = BootstrapIconData(0xed88);
+    static const IconData hdd_network_fill = IconData(0xed88, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's hdd rack Icon
-  static const hdd_rack = BootstrapIconData(0xed89);
+    static const IconData hdd_rack = IconData(0xed89, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's hdd rack fill Icon
-  static const hdd_rack_fill = BootstrapIconData(0xed8a);
+    static const IconData hdd_rack_fill = IconData(0xed8a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's hdd stack Icon
-  static const hdd_stack = BootstrapIconData(0xed8b);
+    static const IconData hdd_stack = IconData(0xed8b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's hdd stack fill Icon
-  static const hdd_stack_fill = BootstrapIconData(0xed8c);
+    static const IconData hdd_stack_fill = IconData(0xed8c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's hdmi Icon
-  static const hdmi = BootstrapIconData(0xed8d);
+    static const IconData hdmi = IconData(0xed8d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's hdmi fill Icon
-  static const hdmi_fill = BootstrapIconData(0xed8e);
+    static const IconData hdmi_fill = IconData(0xed8e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's headphones Icon
-  static const headphones = BootstrapIconData(0xed8f);
+    static const IconData headphones = IconData(0xed8f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's headset Icon
-  static const headset = BootstrapIconData(0xed90);
+    static const IconData headset = IconData(0xed90, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's headset vr Icon
-  static const headset_vr = BootstrapIconData(0xed91);
+    static const IconData headset_vr = IconData(0xed91, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's heart Icon
-  static const heart = BootstrapIconData(0xed92);
+    static const IconData heart = IconData(0xed92, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's heart arrow Icon
-  static const heart_arrow = BootstrapIconData(0xed93);
+    static const IconData heart_arrow = IconData(0xed93, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's heartbreak Icon
-  static const heartbreak = BootstrapIconData(0xed94);
+    static const IconData heartbreak = IconData(0xed94, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's heartbreak fill Icon
-  static const heartbreak_fill = BootstrapIconData(0xed95);
+    static const IconData heartbreak_fill = IconData(0xed95, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's heart fill Icon
-  static const heart_fill = BootstrapIconData(0xed96);
+    static const IconData heart_fill = IconData(0xed96, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's heart half Icon
-  static const heart_half = BootstrapIconData(0xed97);
+    static const IconData heart_half = IconData(0xed97, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's heart pulse Icon
-  static const heart_pulse = BootstrapIconData(0xed98);
+    static const IconData heart_pulse = IconData(0xed98, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's heart pulse fill Icon
-  static const heart_pulse_fill = BootstrapIconData(0xed99);
+    static const IconData heart_pulse_fill = IconData(0xed99, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's hearts Icon
-  static const hearts = BootstrapIconData(0xed9a);
+    static const IconData hearts = IconData(0xed9a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's heptagon Icon
-  static const heptagon = BootstrapIconData(0xed9b);
+    static const IconData heptagon = IconData(0xed9b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's heptagon fill Icon
-  static const heptagon_fill = BootstrapIconData(0xed9c);
+    static const IconData heptagon_fill = IconData(0xed9c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's heptagon half Icon
-  static const heptagon_half = BootstrapIconData(0xed9d);
+    static const IconData heptagon_half = IconData(0xed9d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's hexagon Icon
-  static const hexagon = BootstrapIconData(0xed9e);
+    static const IconData hexagon = IconData(0xed9e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's hexagon fill Icon
-  static const hexagon_fill = BootstrapIconData(0xed9f);
+    static const IconData hexagon_fill = IconData(0xed9f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's hexagon half Icon
-  static const hexagon_half = BootstrapIconData(0xeda0);
+    static const IconData hexagon_half = IconData(0xeda0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's highlighter Icon
-  static const highlighter = BootstrapIconData(0xeda1);
+    static const IconData highlighter = IconData(0xeda1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's highlights Icon
-  static const highlights = BootstrapIconData(0xeda2);
+    static const IconData highlights = IconData(0xeda2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's hospital Icon
-  static const hospital = BootstrapIconData(0xeda3);
+    static const IconData hospital = IconData(0xeda3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's hospital fill Icon
-  static const hospital_fill = BootstrapIconData(0xeda4);
+    static const IconData hospital_fill = IconData(0xeda4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's hourglass Icon
-  static const hourglass = BootstrapIconData(0xeda5);
+    static const IconData hourglass = IconData(0xeda5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's hourglass bottom Icon
-  static const hourglass_bottom = BootstrapIconData(0xeda6);
+    static const IconData hourglass_bottom = IconData(0xeda6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's hourglass split Icon
-  static const hourglass_split = BootstrapIconData(0xeda7);
+    static const IconData hourglass_split = IconData(0xeda7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's hourglass top Icon
-  static const hourglass_top = BootstrapIconData(0xeda8);
+    static const IconData hourglass_top = IconData(0xeda8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's house Icon
-  static const house = BootstrapIconData(0xeda9);
+    static const IconData house = IconData(0xeda9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's house add Icon
-  static const house_add = BootstrapIconData(0xedaa);
+    static const IconData house_add = IconData(0xedaa, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's house add fill Icon
-  static const house_add_fill = BootstrapIconData(0xedab);
+    static const IconData house_add_fill = IconData(0xedab, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's house check Icon
-  static const house_check = BootstrapIconData(0xedac);
+    static const IconData house_check = IconData(0xedac, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's house check fill Icon
-  static const house_check_fill = BootstrapIconData(0xedad);
+    static const IconData house_check_fill = IconData(0xedad, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's house dash Icon
-  static const house_dash = BootstrapIconData(0xedae);
+    static const IconData house_dash = IconData(0xedae, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's house dash fill Icon
-  static const house_dash_fill = BootstrapIconData(0xedaf);
+    static const IconData house_dash_fill = IconData(0xedaf, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's house door Icon
-  static const house_door = BootstrapIconData(0xedb0);
+    static const IconData house_door = IconData(0xedb0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's house door fill Icon
-  static const house_door_fill = BootstrapIconData(0xedb1);
+    static const IconData house_door_fill = IconData(0xedb1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's house down Icon
-  static const house_down = BootstrapIconData(0xedb2);
+    static const IconData house_down = IconData(0xedb2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's house down fill Icon
-  static const house_down_fill = BootstrapIconData(0xedb3);
+    static const IconData house_down_fill = IconData(0xedb3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's house exclamation Icon
-  static const house_exclamation = BootstrapIconData(0xedb4);
+    static const IconData house_exclamation = IconData(0xedb4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's house exclamation fill Icon
-  static const house_exclamation_fill = BootstrapIconData(0xedb5);
+    static const IconData house_exclamation_fill = IconData(0xedb5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's house fill Icon
-  static const house_fill = BootstrapIconData(0xedb6);
+    static const IconData house_fill = IconData(0xedb6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's house gear Icon
-  static const house_gear = BootstrapIconData(0xedb7);
+    static const IconData house_gear = IconData(0xedb7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's house gear fill Icon
-  static const house_gear_fill = BootstrapIconData(0xedb8);
+    static const IconData house_gear_fill = IconData(0xedb8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's house heart Icon
-  static const house_heart = BootstrapIconData(0xedb9);
+    static const IconData house_heart = IconData(0xedb9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's house heart fill Icon
-  static const house_heart_fill = BootstrapIconData(0xedba);
+    static const IconData house_heart_fill = IconData(0xedba, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's house lock Icon
-  static const house_lock = BootstrapIconData(0xedbb);
+    static const IconData house_lock = IconData(0xedbb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's house lock fill Icon
-  static const house_lock_fill = BootstrapIconData(0xedbc);
+    static const IconData house_lock_fill = IconData(0xedbc, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's houses Icon
-  static const houses = BootstrapIconData(0xedbd);
+    static const IconData houses = IconData(0xedbd, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's houses fill Icon
-  static const houses_fill = BootstrapIconData(0xedbe);
+    static const IconData houses_fill = IconData(0xedbe, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's house slash Icon
-  static const house_slash = BootstrapIconData(0xedbf);
+    static const IconData house_slash = IconData(0xedbf, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's house slash fill Icon
-  static const house_slash_fill = BootstrapIconData(0xedc0);
+    static const IconData house_slash_fill = IconData(0xedc0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's house up Icon
-  static const house_up = BootstrapIconData(0xedc1);
+    static const IconData house_up = IconData(0xedc1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's house up fill Icon
-  static const house_up_fill = BootstrapIconData(0xedc2);
+    static const IconData house_up_fill = IconData(0xedc2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's house x Icon
-  static const house_x = BootstrapIconData(0xedc3);
+    static const IconData house_x = IconData(0xedc3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's house x fill Icon
-  static const house_x_fill = BootstrapIconData(0xedc4);
+    static const IconData house_x_fill = IconData(0xedc4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's hr Icon
-  static const hr = BootstrapIconData(0xedc5);
+    static const IconData hr = IconData(0xedc5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's h square Icon
-  static const h_square = BootstrapIconData(0xedc6);
+    static const IconData h_square = IconData(0xedc6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's h square fill Icon
-  static const h_square_fill = BootstrapIconData(0xedc7);
+    static const IconData h_square_fill = IconData(0xedc7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's hurricane Icon
-  static const hurricane = BootstrapIconData(0xedc8);
+    static const IconData hurricane = IconData(0xedc8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's hypnotize Icon
-  static const hypnotize = BootstrapIconData(0xedc9);
+    static const IconData hypnotize = IconData(0xedc9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's image Icon
-  static const image = BootstrapIconData(0xedca);
+    static const IconData image = IconData(0xedca, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's image alt Icon
-  static const image_alt = BootstrapIconData(0xedcb);
+    static const IconData image_alt = IconData(0xedcb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's image fill Icon
-  static const image_fill = BootstrapIconData(0xedcc);
+    static const IconData image_fill = IconData(0xedcc, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's images Icon
-  static const images = BootstrapIconData(0xedcd);
+    static const IconData images = IconData(0xedcd, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's inbox Icon
-  static const inbox = BootstrapIconData(0xedce);
+    static const IconData inbox = IconData(0xedce, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's inboxes Icon
-  static const inboxes = BootstrapIconData(0xedcf);
+    static const IconData inboxes = IconData(0xedcf, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's inboxes fill Icon
-  static const inboxes_fill = BootstrapIconData(0xedd0);
+    static const IconData inboxes_fill = IconData(0xedd0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's inbox fill Icon
-  static const inbox_fill = BootstrapIconData(0xedd1);
+    static const IconData inbox_fill = IconData(0xedd1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's incognito Icon
-  static const incognito = BootstrapIconData(0xedd2);
+    static const IconData incognito = IconData(0xedd2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's indent Icon
-  static const indent = BootstrapIconData(0xedd3);
+    static const IconData indent = IconData(0xedd3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's infinity Icon
-  static const infinity = BootstrapIconData(0xedd4);
+    static const IconData infinity = IconData(0xedd4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's info Icon
-  static const info = BootstrapIconData(0xedd5);
+    static const IconData info = IconData(0xedd5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's info circle Icon
-  static const info_circle = BootstrapIconData(0xedd6);
+    static const IconData info_circle = IconData(0xedd6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's info circle fill Icon
-  static const info_circle_fill = BootstrapIconData(0xedd7);
+    static const IconData info_circle_fill = IconData(0xedd7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's info lg Icon
-  static const info_lg = BootstrapIconData(0xedd8);
+    static const IconData info_lg = IconData(0xedd8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's info square Icon
-  static const info_square = BootstrapIconData(0xedd9);
+    static const IconData info_square = IconData(0xedd9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's info square fill Icon
-  static const info_square_fill = BootstrapIconData(0xedda);
+    static const IconData info_square_fill = IconData(0xedda, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's input cursor Icon
-  static const input_cursor = BootstrapIconData(0xeddb);
+    static const IconData input_cursor = IconData(0xeddb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's input cursor text Icon
-  static const input_cursor_text = BootstrapIconData(0xeddc);
+    static const IconData input_cursor_text = IconData(0xeddc, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's instagram Icon
-  static const instagram = BootstrapIconData(0xeddd);
+    static const IconData instagram = IconData(0xeddd, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's intersect Icon
-  static const intersect = BootstrapIconData(0xedde);
+    static const IconData intersect = IconData(0xedde, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's journal Icon
-  static const journal = BootstrapIconData(0xeddf);
+    static const IconData journal = IconData(0xeddf, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's journal album Icon
-  static const journal_album = BootstrapIconData(0xede0);
+    static const IconData journal_album = IconData(0xede0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's journal arrow down Icon
-  static const journal_arrow_down = BootstrapIconData(0xede1);
+    static const IconData journal_arrow_down = IconData(0xede1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's journal arrow up Icon
-  static const journal_arrow_up = BootstrapIconData(0xede2);
+    static const IconData journal_arrow_up = IconData(0xede2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's journal bookmark Icon
-  static const journal_bookmark = BootstrapIconData(0xede3);
+    static const IconData journal_bookmark = IconData(0xede3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's journal bookmark fill Icon
-  static const journal_bookmark_fill = BootstrapIconData(0xede4);
+    static const IconData journal_bookmark_fill = IconData(0xede4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's journal check Icon
-  static const journal_check = BootstrapIconData(0xede5);
+    static const IconData journal_check = IconData(0xede5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's journal code Icon
-  static const journal_code = BootstrapIconData(0xede6);
+    static const IconData journal_code = IconData(0xede6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's journal medical Icon
-  static const journal_medical = BootstrapIconData(0xede7);
+    static const IconData journal_medical = IconData(0xede7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's journal minus Icon
-  static const journal_minus = BootstrapIconData(0xede8);
+    static const IconData journal_minus = IconData(0xede8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's journal plus Icon
-  static const journal_plus = BootstrapIconData(0xede9);
+    static const IconData journal_plus = IconData(0xede9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's journal richtext Icon
-  static const journal_richtext = BootstrapIconData(0xedea);
+    static const IconData journal_richtext = IconData(0xedea, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's journals Icon
-  static const journals = BootstrapIconData(0xedeb);
+    static const IconData journals = IconData(0xedeb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's journal text Icon
-  static const journal_text = BootstrapIconData(0xedec);
+    static const IconData journal_text = IconData(0xedec, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's journal x Icon
-  static const journal_x = BootstrapIconData(0xeded);
+    static const IconData journal_x = IconData(0xeded, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's joystick Icon
-  static const joystick = BootstrapIconData(0xedee);
+    static const IconData joystick = IconData(0xedee, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's justify Icon
-  static const justify = BootstrapIconData(0xedef);
+    static const IconData justify = IconData(0xedef, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's justify left Icon
-  static const justify_left = BootstrapIconData(0xedf0);
+    static const IconData justify_left = IconData(0xedf0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's justify right Icon
-  static const justify_right = BootstrapIconData(0xedf1);
+    static const IconData justify_right = IconData(0xedf1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's kanban Icon
-  static const kanban = BootstrapIconData(0xedf2);
+    static const IconData kanban = IconData(0xedf2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's kanban fill Icon
-  static const kanban_fill = BootstrapIconData(0xedf3);
+    static const IconData kanban_fill = IconData(0xedf3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's key Icon
-  static const key = BootstrapIconData(0xedf4);
+    static const IconData key = IconData(0xedf4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's keyboard Icon
-  static const keyboard = BootstrapIconData(0xedf5);
+    static const IconData keyboard = IconData(0xedf5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's keyboard fill Icon
-  static const keyboard_fill = BootstrapIconData(0xedf6);
+    static const IconData keyboard_fill = IconData(0xedf6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's key fill Icon
-  static const key_fill = BootstrapIconData(0xedf7);
+    static const IconData key_fill = IconData(0xedf7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's ladder Icon
-  static const ladder = BootstrapIconData(0xedf8);
+    static const IconData ladder = IconData(0xedf8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's lamp Icon
-  static const lamp = BootstrapIconData(0xedf9);
+    static const IconData lamp = IconData(0xedf9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's lamp fill Icon
-  static const lamp_fill = BootstrapIconData(0xedfa);
+    static const IconData lamp_fill = IconData(0xedfa, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's laptop Icon
-  static const laptop = BootstrapIconData(0xedfb);
+    static const IconData laptop = IconData(0xedfb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's laptop fill Icon
-  static const laptop_fill = BootstrapIconData(0xedfc);
+    static const IconData laptop_fill = IconData(0xedfc, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's layer backward Icon
-  static const layer_backward = BootstrapIconData(0xedfd);
+    static const IconData layer_backward = IconData(0xedfd, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's layer forward Icon
-  static const layer_forward = BootstrapIconData(0xedfe);
+    static const IconData layer_forward = IconData(0xedfe, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's layers Icon
-  static const layers = BootstrapIconData(0xedff);
+    static const IconData layers = IconData(0xedff, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's layers fill Icon
-  static const layers_fill = BootstrapIconData(0xee00);
+    static const IconData layers_fill = IconData(0xee00, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's layers half Icon
-  static const layers_half = BootstrapIconData(0xee01);
+    static const IconData layers_half = IconData(0xee01, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's layout sidebar Icon
-  static const layout_sidebar = BootstrapIconData(0xee02);
+    static const IconData layout_sidebar = IconData(0xee02, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's layout sidebar inset Icon
-  static const layout_sidebar_inset = BootstrapIconData(0xee03);
+    static const IconData layout_sidebar_inset = IconData(0xee03, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's layout sidebar inset reverse Icon
-  static const layout_sidebar_inset_reverse = BootstrapIconData(0xee04);
+    static const IconData layout_sidebar_inset_reverse = IconData(0xee04, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's layout sidebar reverse Icon
-  static const layout_sidebar_reverse = BootstrapIconData(0xee05);
+    static const IconData layout_sidebar_reverse = IconData(0xee05, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's layout split Icon
-  static const layout_split = BootstrapIconData(0xee06);
+    static const IconData layout_split = IconData(0xee06, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's layout text sidebar Icon
-  static const layout_text_sidebar = BootstrapIconData(0xee07);
+    static const IconData layout_text_sidebar = IconData(0xee07, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's layout text sidebar reverse Icon
-  static const layout_text_sidebar_reverse = BootstrapIconData(0xee08);
+    static const IconData layout_text_sidebar_reverse = IconData(0xee08, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's layout text window Icon
-  static const layout_text_window = BootstrapIconData(0xee09);
+    static const IconData layout_text_window = IconData(0xee09, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's layout text window reverse Icon
-  static const layout_text_window_reverse = BootstrapIconData(0xee0a);
+    static const IconData layout_text_window_reverse = IconData(0xee0a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's layout three columns Icon
-  static const layout_three_columns = BootstrapIconData(0xee0b);
+    static const IconData layout_three_columns = IconData(0xee0b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's layout wtf Icon
-  static const layout_wtf = BootstrapIconData(0xee0c);
+    static const IconData layout_wtf = IconData(0xee0c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's life preserver Icon
-  static const life_preserver = BootstrapIconData(0xee0d);
+    static const IconData life_preserver = IconData(0xee0d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's lightbulb Icon
-  static const lightbulb = BootstrapIconData(0xee0e);
+    static const IconData lightbulb = IconData(0xee0e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's lightbulb fill Icon
-  static const lightbulb_fill = BootstrapIconData(0xee0f);
+    static const IconData lightbulb_fill = IconData(0xee0f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's lightbulb off Icon
-  static const lightbulb_off = BootstrapIconData(0xee10);
+    static const IconData lightbulb_off = IconData(0xee10, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's lightbulb off fill Icon
-  static const lightbulb_off_fill = BootstrapIconData(0xee11);
+    static const IconData lightbulb_off_fill = IconData(0xee11, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's lightning Icon
-  static const lightning = BootstrapIconData(0xee12);
+    static const IconData lightning = IconData(0xee12, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's lightning charge Icon
-  static const lightning_charge = BootstrapIconData(0xee13);
+    static const IconData lightning_charge = IconData(0xee13, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's lightning charge fill Icon
-  static const lightning_charge_fill = BootstrapIconData(0xee14);
+    static const IconData lightning_charge_fill = IconData(0xee14, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's lightning fill Icon
-  static const lightning_fill = BootstrapIconData(0xee15);
+    static const IconData lightning_fill = IconData(0xee15, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's line Icon
-  static const line = BootstrapIconData(0xee16);
+    static const IconData line = IconData(0xee16, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's link Icon
-  static const link = BootstrapIconData(0xee17);
+    static const IconData link = IconData(0xee17, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's link 45deg Icon
-  static const link_45deg = BootstrapIconData(0xee18);
+    static const IconData link_45deg = IconData(0xee18, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's linkedin Icon
-  static const linkedin = BootstrapIconData(0xee19);
+    static const IconData linkedin = IconData(0xee19, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's list Icon
-  static const list = BootstrapIconData(0xee1a);
+    static const IconData list = IconData(0xee1a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's list check Icon
-  static const list_check = BootstrapIconData(0xee1b);
+    static const IconData list_check = IconData(0xee1b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's list columns Icon
-  static const list_columns = BootstrapIconData(0xee1c);
+    static const IconData list_columns = IconData(0xee1c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's list columns reverse Icon
-  static const list_columns_reverse = BootstrapIconData(0xee1d);
+    static const IconData list_columns_reverse = IconData(0xee1d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's list nested Icon
-  static const list_nested = BootstrapIconData(0xee1e);
+    static const IconData list_nested = IconData(0xee1e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's list ol Icon
-  static const list_ol = BootstrapIconData(0xee1f);
+    static const IconData list_ol = IconData(0xee1f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's list stars Icon
-  static const list_stars = BootstrapIconData(0xee20);
+    static const IconData list_stars = IconData(0xee20, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's list task Icon
-  static const list_task = BootstrapIconData(0xee21);
+    static const IconData list_task = IconData(0xee21, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's list ul Icon
-  static const list_ul = BootstrapIconData(0xee22);
+    static const IconData list_ul = IconData(0xee22, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's lock Icon
-  static const lock = BootstrapIconData(0xee23);
+    static const IconData lock = IconData(0xee23, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's lock fill Icon
-  static const lock_fill = BootstrapIconData(0xee24);
+    static const IconData lock_fill = IconData(0xee24, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's luggage Icon
-  static const luggage = BootstrapIconData(0xee25);
+    static const IconData luggage = IconData(0xee25, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's luggage fill Icon
-  static const luggage_fill = BootstrapIconData(0xee26);
+    static const IconData luggage_fill = IconData(0xee26, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's lungs Icon
-  static const lungs = BootstrapIconData(0xee27);
+    static const IconData lungs = IconData(0xee27, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's lungs fill Icon
-  static const lungs_fill = BootstrapIconData(0xee28);
+    static const IconData lungs_fill = IconData(0xee28, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's magic Icon
-  static const magic = BootstrapIconData(0xee29);
+    static const IconData magic = IconData(0xee29, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's magnet Icon
-  static const magnet = BootstrapIconData(0xee2a);
+    static const IconData magnet = IconData(0xee2a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's magnet fill Icon
-  static const magnet_fill = BootstrapIconData(0xee2b);
+    static const IconData magnet_fill = IconData(0xee2b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's mailbox Icon
-  static const mailbox = BootstrapIconData(0xee2c);
+    static const IconData mailbox = IconData(0xee2c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's mailbox2 Icon
-  static const mailbox2 = BootstrapIconData(0xee2d);
+    static const IconData mailbox2 = IconData(0xee2d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's mailbox2 flag Icon
-  static const mailbox2_flag = BootstrapIconData(0xee2e);
+    static const IconData mailbox2_flag = IconData(0xee2e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's mailbox flag Icon
-  static const mailbox_flag = BootstrapIconData(0xee2f);
+    static const IconData mailbox_flag = IconData(0xee2f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's map Icon
-  static const map = BootstrapIconData(0xee30);
+    static const IconData map = IconData(0xee30, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's map fill Icon
-  static const map_fill = BootstrapIconData(0xee31);
+    static const IconData map_fill = IconData(0xee31, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's markdown Icon
-  static const markdown = BootstrapIconData(0xee32);
+    static const IconData markdown = IconData(0xee32, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's markdown fill Icon
-  static const markdown_fill = BootstrapIconData(0xee33);
+    static const IconData markdown_fill = IconData(0xee33, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's marker tip Icon
-  static const marker_tip = BootstrapIconData(0xee34);
+    static const IconData marker_tip = IconData(0xee34, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's mask Icon
-  static const mask = BootstrapIconData(0xee35);
+    static const IconData mask = IconData(0xee35, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's mastodon Icon
-  static const mastodon = BootstrapIconData(0xee36);
+    static const IconData mastodon = IconData(0xee36, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's medium Icon
-  static const medium = BootstrapIconData(0xee37);
+    static const IconData medium = IconData(0xee37, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's megaphone Icon
-  static const megaphone = BootstrapIconData(0xee38);
+    static const IconData megaphone = IconData(0xee38, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's megaphone fill Icon
-  static const megaphone_fill = BootstrapIconData(0xee39);
+    static const IconData megaphone_fill = IconData(0xee39, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's memory Icon
-  static const memory = BootstrapIconData(0xee3a);
+    static const IconData memory = IconData(0xee3a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's menu app Icon
-  static const menu_app = BootstrapIconData(0xee3b);
+    static const IconData menu_app = IconData(0xee3b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's menu app fill Icon
-  static const menu_app_fill = BootstrapIconData(0xee3c);
+    static const IconData menu_app_fill = IconData(0xee3c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's menu button Icon
-  static const menu_button = BootstrapIconData(0xee3d);
+    static const IconData menu_button = IconData(0xee3d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's menu button fill Icon
-  static const menu_button_fill = BootstrapIconData(0xee3e);
+    static const IconData menu_button_fill = IconData(0xee3e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's menu button wide Icon
-  static const menu_button_wide = BootstrapIconData(0xee3f);
+    static const IconData menu_button_wide = IconData(0xee3f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's menu button wide fill Icon
-  static const menu_button_wide_fill = BootstrapIconData(0xee40);
+    static const IconData menu_button_wide_fill = IconData(0xee40, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's menu down Icon
-  static const menu_down = BootstrapIconData(0xee41);
+    static const IconData menu_down = IconData(0xee41, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's menu up Icon
-  static const menu_up = BootstrapIconData(0xee42);
+    static const IconData menu_up = IconData(0xee42, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's messenger Icon
-  static const messenger = BootstrapIconData(0xee43);
+    static const IconData messenger = IconData(0xee43, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's meta Icon
-  static const meta = BootstrapIconData(0xee44);
+    static const IconData meta = IconData(0xee44, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's mic Icon
-  static const mic = BootstrapIconData(0xee45);
+    static const IconData mic = IconData(0xee45, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's mic fill Icon
-  static const mic_fill = BootstrapIconData(0xee46);
+    static const IconData mic_fill = IconData(0xee46, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's mic mute Icon
-  static const mic_mute = BootstrapIconData(0xee47);
+    static const IconData mic_mute = IconData(0xee47, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's mic mute fill Icon
-  static const mic_mute_fill = BootstrapIconData(0xee48);
+    static const IconData mic_mute_fill = IconData(0xee48, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's microsoft Icon
-  static const microsoft = BootstrapIconData(0xee49);
+    static const IconData microsoft = IconData(0xee49, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's microsoft teams Icon
-  static const microsoft_teams = BootstrapIconData(0xee4a);
+    static const IconData microsoft_teams = IconData(0xee4a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's minecart Icon
-  static const minecart = BootstrapIconData(0xee4b);
+    static const IconData minecart = IconData(0xee4b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's minecart loaded Icon
-  static const minecart_loaded = BootstrapIconData(0xee4c);
+    static const IconData minecart_loaded = IconData(0xee4c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's modem Icon
-  static const modem = BootstrapIconData(0xee4d);
+    static const IconData modem = IconData(0xee4d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's modem fill Icon
-  static const modem_fill = BootstrapIconData(0xee4e);
+    static const IconData modem_fill = IconData(0xee4e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's moisture Icon
-  static const moisture = BootstrapIconData(0xee4f);
+    static const IconData moisture = IconData(0xee4f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's moon Icon
-  static const moon = BootstrapIconData(0xee50);
+    static const IconData moon = IconData(0xee50, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's moon fill Icon
-  static const moon_fill = BootstrapIconData(0xee51);
+    static const IconData moon_fill = IconData(0xee51, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's moon stars Icon
-  static const moon_stars = BootstrapIconData(0xee52);
+    static const IconData moon_stars = IconData(0xee52, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's moon stars fill Icon
-  static const moon_stars_fill = BootstrapIconData(0xee53);
+    static const IconData moon_stars_fill = IconData(0xee53, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's mortarboard Icon
-  static const mortarboard = BootstrapIconData(0xee54);
+    static const IconData mortarboard = IconData(0xee54, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's mortarboard fill Icon
-  static const mortarboard_fill = BootstrapIconData(0xee55);
+    static const IconData mortarboard_fill = IconData(0xee55, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's motherboard Icon
-  static const motherboard = BootstrapIconData(0xee56);
+    static const IconData motherboard = IconData(0xee56, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's motherboard fill Icon
-  static const motherboard_fill = BootstrapIconData(0xee57);
+    static const IconData motherboard_fill = IconData(0xee57, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's mouse Icon
-  static const mouse = BootstrapIconData(0xee58);
+    static const IconData mouse = IconData(0xee58, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's mouse2 Icon
-  static const mouse2 = BootstrapIconData(0xee59);
+    static const IconData mouse2 = IconData(0xee59, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's mouse2 fill Icon
-  static const mouse2_fill = BootstrapIconData(0xee5a);
+    static const IconData mouse2_fill = IconData(0xee5a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's mouse3 Icon
-  static const mouse3 = BootstrapIconData(0xee5b);
+    static const IconData mouse3 = IconData(0xee5b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's mouse3 fill Icon
-  static const mouse3_fill = BootstrapIconData(0xee5c);
+    static const IconData mouse3_fill = IconData(0xee5c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's mouse fill Icon
-  static const mouse_fill = BootstrapIconData(0xee5d);
+    static const IconData mouse_fill = IconData(0xee5d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's music note Icon
-  static const music_note = BootstrapIconData(0xee5e);
+    static const IconData music_note = IconData(0xee5e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's music note beamed Icon
-  static const music_note_beamed = BootstrapIconData(0xee5f);
+    static const IconData music_note_beamed = IconData(0xee5f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's music note list Icon
-  static const music_note_list = BootstrapIconData(0xee60);
+    static const IconData music_note_list = IconData(0xee60, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's music player Icon
-  static const music_player = BootstrapIconData(0xee61);
+    static const IconData music_player = IconData(0xee61, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's music player fill Icon
-  static const music_player_fill = BootstrapIconData(0xee62);
+    static const IconData music_player_fill = IconData(0xee62, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's newspaper Icon
-  static const newspaper = BootstrapIconData(0xee63);
+    static const IconData newspaper = IconData(0xee63, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's nintendo switch Icon
-  static const nintendo_switch = BootstrapIconData(0xee64);
+    static const IconData nintendo_switch = IconData(0xee64, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's node minus Icon
-  static const node_minus = BootstrapIconData(0xee65);
+    static const IconData node_minus = IconData(0xee65, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's node minus fill Icon
-  static const node_minus_fill = BootstrapIconData(0xee66);
+    static const IconData node_minus_fill = IconData(0xee66, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's node plus Icon
-  static const node_plus = BootstrapIconData(0xee67);
+    static const IconData node_plus = IconData(0xee67, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's node plus fill Icon
-  static const node_plus_fill = BootstrapIconData(0xee68);
+    static const IconData node_plus_fill = IconData(0xee68, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's noise reduction Icon
-  static const noise_reduction = BootstrapIconData(0xee69);
+    static const IconData noise_reduction = IconData(0xee69, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's nut Icon
-  static const nut = BootstrapIconData(0xee6a);
+    static const IconData nut = IconData(0xee6a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's nut fill Icon
-  static const nut_fill = BootstrapIconData(0xee6b);
+    static const IconData nut_fill = IconData(0xee6b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's nvidia Icon
-  static const nvidia = BootstrapIconData(0xee6c);
+    static const IconData nvidia = IconData(0xee6c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's nvme Icon
-  static const nvme = BootstrapIconData(0xee6d);
+    static const IconData nvme = IconData(0xee6d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's nvme fill Icon
-  static const nvme_fill = BootstrapIconData(0xee6e);
+    static const IconData nvme_fill = IconData(0xee6e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's octagon Icon
-  static const octagon = BootstrapIconData(0xee6f);
+    static const IconData octagon = IconData(0xee6f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's octagon fill Icon
-  static const octagon_fill = BootstrapIconData(0xee70);
+    static const IconData octagon_fill = IconData(0xee70, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's octagon half Icon
-  static const octagon_half = BootstrapIconData(0xee71);
+    static const IconData octagon_half = IconData(0xee71, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's opencollective Icon
-  static const opencollective = BootstrapIconData(0xee72);
+    static const IconData opencollective = IconData(0xee72, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's optical audio Icon
-  static const optical_audio = BootstrapIconData(0xee74);
+    static const IconData optical_audio = IconData(0xee74, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's optical audio fill Icon
-  static const optical_audio_fill = BootstrapIconData(0xee75);
+    static const IconData optical_audio_fill = IconData(0xee75, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's option Icon
-  static const option = BootstrapIconData(0xee76);
+    static const IconData option = IconData(0xee76, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's outlet Icon
-  static const outlet = BootstrapIconData(0xee77);
+    static const IconData outlet = IconData(0xee77, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's paint bucket Icon
-  static const paint_bucket = BootstrapIconData(0xee78);
+    static const IconData paint_bucket = IconData(0xee78, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's palette Icon
-  static const palette = BootstrapIconData(0xee79);
+    static const IconData palette = IconData(0xee79, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's palette2 Icon
-  static const palette2 = BootstrapIconData(0xee7a);
+    static const IconData palette2 = IconData(0xee7a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's palette fill Icon
-  static const palette_fill = BootstrapIconData(0xee7b);
+    static const IconData palette_fill = IconData(0xee7b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's paperclip Icon
-  static const paperclip = BootstrapIconData(0xee7c);
+    static const IconData paperclip = IconData(0xee7c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's paragraph Icon
-  static const paragraph = BootstrapIconData(0xee7d);
+    static const IconData paragraph = IconData(0xee7d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's pass Icon
-  static const pass = BootstrapIconData(0xee7e);
+    static const IconData pass = IconData(0xee7e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's pass fill Icon
-  static const pass_fill = BootstrapIconData(0xee7f);
+    static const IconData pass_fill = IconData(0xee7f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's passport Icon
-  static const passport = BootstrapIconData(0xee80);
+    static const IconData passport = IconData(0xee80, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's passport fill Icon
-  static const passport_fill = BootstrapIconData(0xee81);
+    static const IconData passport_fill = IconData(0xee81, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's patch check Icon
-  static const patch_check = BootstrapIconData(0xee82);
+    static const IconData patch_check = IconData(0xee82, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's patch check fill Icon
-  static const patch_check_fill = BootstrapIconData(0xee83);
+    static const IconData patch_check_fill = IconData(0xee83, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's patch exclamation Icon
-  static const patch_exclamation = BootstrapIconData(0xee84);
+    static const IconData patch_exclamation = IconData(0xee84, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's patch exclamation fill Icon
-  static const patch_exclamation_fill = BootstrapIconData(0xee85);
+    static const IconData patch_exclamation_fill = IconData(0xee85, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's patch minus Icon
-  static const patch_minus = BootstrapIconData(0xee86);
+    static const IconData patch_minus = IconData(0xee86, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's patch minus fill Icon
-  static const patch_minus_fill = BootstrapIconData(0xee87);
+    static const IconData patch_minus_fill = IconData(0xee87, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's patch plus Icon
-  static const patch_plus = BootstrapIconData(0xee88);
+    static const IconData patch_plus = IconData(0xee88, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's patch plus fill Icon
-  static const patch_plus_fill = BootstrapIconData(0xee89);
+    static const IconData patch_plus_fill = IconData(0xee89, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's patch question Icon
-  static const patch_question = BootstrapIconData(0xee8a);
+    static const IconData patch_question = IconData(0xee8a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's patch question fill Icon
-  static const patch_question_fill = BootstrapIconData(0xee8b);
+    static const IconData patch_question_fill = IconData(0xee8b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's pause Icon
-  static const pause = BootstrapIconData(0xee8c);
+    static const IconData pause = IconData(0xee8c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's pause btn Icon
-  static const pause_btn = BootstrapIconData(0xee8d);
+    static const IconData pause_btn = IconData(0xee8d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's pause btn fill Icon
-  static const pause_btn_fill = BootstrapIconData(0xee8e);
+    static const IconData pause_btn_fill = IconData(0xee8e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's pause circle Icon
-  static const pause_circle = BootstrapIconData(0xee8f);
+    static const IconData pause_circle = IconData(0xee8f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's pause circle fill Icon
-  static const pause_circle_fill = BootstrapIconData(0xee90);
+    static const IconData pause_circle_fill = IconData(0xee90, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's pause fill Icon
-  static const pause_fill = BootstrapIconData(0xee91);
+    static const IconData pause_fill = IconData(0xee91, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's paypal Icon
-  static const paypal = BootstrapIconData(0xee92);
+    static const IconData paypal = IconData(0xee92, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's pc Icon
-  static const pc = BootstrapIconData(0xee93);
+    static const IconData pc = IconData(0xee93, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's pc display Icon
-  static const pc_display = BootstrapIconData(0xee94);
+    static const IconData pc_display = IconData(0xee94, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's pc display horizontal Icon
-  static const pc_display_horizontal = BootstrapIconData(0xee95);
+    static const IconData pc_display_horizontal = IconData(0xee95, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's pc horizontal Icon
-  static const pc_horizontal = BootstrapIconData(0xee96);
+    static const IconData pc_horizontal = IconData(0xee96, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's pci card Icon
-  static const pci_card = BootstrapIconData(0xee97);
+    static const IconData pci_card = IconData(0xee97, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's pci card network Icon
-  static const pci_card_network = BootstrapIconData(0xee98);
+    static const IconData pci_card_network = IconData(0xee98, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's pci card sound Icon
-  static const pci_card_sound = BootstrapIconData(0xee99);
+    static const IconData pci_card_sound = IconData(0xee99, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's p circle Icon
-  static const p_circle = BootstrapIconData(0xee9a);
+    static const IconData p_circle = IconData(0xee9a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's p circle fill Icon
-  static const p_circle_fill = BootstrapIconData(0xee9b);
+    static const IconData p_circle_fill = IconData(0xee9b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's peace Icon
-  static const peace = BootstrapIconData(0xee9c);
+    static const IconData peace = IconData(0xee9c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's peace fill Icon
-  static const peace_fill = BootstrapIconData(0xee9d);
+    static const IconData peace_fill = IconData(0xee9d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's pen Icon
-  static const pen = BootstrapIconData(0xee9e);
+    static const IconData pen = IconData(0xee9e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's pencil Icon
-  static const pencil = BootstrapIconData(0xee9f);
+    static const IconData pencil = IconData(0xee9f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's pencil fill Icon
-  static const pencil_fill = BootstrapIconData(0xeea0);
+    static const IconData pencil_fill = IconData(0xeea0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's pencil square Icon
-  static const pencil_square = BootstrapIconData(0xeea1);
+    static const IconData pencil_square = IconData(0xeea1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's pen fill Icon
-  static const pen_fill = BootstrapIconData(0xeea2);
+    static const IconData pen_fill = IconData(0xeea2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's pentagon Icon
-  static const pentagon = BootstrapIconData(0xeea3);
+    static const IconData pentagon = IconData(0xeea3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's pentagon fill Icon
-  static const pentagon_fill = BootstrapIconData(0xeea4);
+    static const IconData pentagon_fill = IconData(0xeea4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's pentagon half Icon
-  static const pentagon_half = BootstrapIconData(0xeea5);
+    static const IconData pentagon_half = IconData(0xeea5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's people Icon
-  static const people = BootstrapIconData(0xeea6);
+    static const IconData people = IconData(0xeea6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's people fill Icon
-  static const people_fill = BootstrapIconData(0xeea7);
+    static const IconData people_fill = IconData(0xeea7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's percent Icon
-  static const percent = BootstrapIconData(0xeea8);
+    static const IconData percent = IconData(0xeea8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person Icon
-  static const person = BootstrapIconData(0xeea9);
+    static const IconData person = IconData(0xeea9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person add Icon
-  static const person_add = BootstrapIconData(0xeeaa);
+    static const IconData person_add = IconData(0xeeaa, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person arms up Icon
-  static const person_arms_up = BootstrapIconData(0xeeab);
+    static const IconData person_arms_up = IconData(0xeeab, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person badge Icon
-  static const person_badge = BootstrapIconData(0xeeac);
+    static const IconData person_badge = IconData(0xeeac, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person badge fill Icon
-  static const person_badge_fill = BootstrapIconData(0xeead);
+    static const IconData person_badge_fill = IconData(0xeead, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person bounding box Icon
-  static const person_bounding_box = BootstrapIconData(0xeeae);
+    static const IconData person_bounding_box = IconData(0xeeae, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person check Icon
-  static const person_check = BootstrapIconData(0xeeaf);
+    static const IconData person_check = IconData(0xeeaf, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person check fill Icon
-  static const person_check_fill = BootstrapIconData(0xeeb0);
+    static const IconData person_check_fill = IconData(0xeeb0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person circle Icon
-  static const person_circle = BootstrapIconData(0xeeb1);
+    static const IconData person_circle = IconData(0xeeb1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person dash Icon
-  static const person_dash = BootstrapIconData(0xeeb2);
+    static const IconData person_dash = IconData(0xeeb2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person dash fill Icon
-  static const person_dash_fill = BootstrapIconData(0xeeb3);
+    static const IconData person_dash_fill = IconData(0xeeb3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person down Icon
-  static const person_down = BootstrapIconData(0xeeb4);
+    static const IconData person_down = IconData(0xeeb4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person exclamation Icon
-  static const person_exclamation = BootstrapIconData(0xeeb5);
+    static const IconData person_exclamation = IconData(0xeeb5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person fill Icon
-  static const person_fill = BootstrapIconData(0xeeb6);
+    static const IconData person_fill = IconData(0xeeb6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person fill add Icon
-  static const person_fill_add = BootstrapIconData(0xeeb7);
+    static const IconData person_fill_add = IconData(0xeeb7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person fill check Icon
-  static const person_fill_check = BootstrapIconData(0xeeb8);
+    static const IconData person_fill_check = IconData(0xeeb8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person fill dash Icon
-  static const person_fill_dash = BootstrapIconData(0xeeb9);
+    static const IconData person_fill_dash = IconData(0xeeb9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person fill down Icon
-  static const person_fill_down = BootstrapIconData(0xeeba);
+    static const IconData person_fill_down = IconData(0xeeba, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person fill exclamation Icon
-  static const person_fill_exclamation = BootstrapIconData(0xeebb);
+    static const IconData person_fill_exclamation = IconData(0xeebb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person fill gear Icon
-  static const person_fill_gear = BootstrapIconData(0xeebc);
+    static const IconData person_fill_gear = IconData(0xeebc, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person fill lock Icon
-  static const person_fill_lock = BootstrapIconData(0xeebd);
+    static const IconData person_fill_lock = IconData(0xeebd, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person fill slash Icon
-  static const person_fill_slash = BootstrapIconData(0xeebe);
+    static const IconData person_fill_slash = IconData(0xeebe, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person fill up Icon
-  static const person_fill_up = BootstrapIconData(0xeebf);
+    static const IconData person_fill_up = IconData(0xeebf, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person fill x Icon
-  static const person_fill_x = BootstrapIconData(0xeec0);
+    static const IconData person_fill_x = IconData(0xeec0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person gear Icon
-  static const person_gear = BootstrapIconData(0xeec1);
+    static const IconData person_gear = IconData(0xeec1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person heart Icon
-  static const person_heart = BootstrapIconData(0xeec2);
+    static const IconData person_heart = IconData(0xeec2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person hearts Icon
-  static const person_hearts = BootstrapIconData(0xeec3);
+    static const IconData person_hearts = IconData(0xeec3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person lines fill Icon
-  static const person_lines_fill = BootstrapIconData(0xeec4);
+    static const IconData person_lines_fill = IconData(0xeec4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person lock Icon
-  static const person_lock = BootstrapIconData(0xeec5);
+    static const IconData person_lock = IconData(0xeec5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person plus Icon
-  static const person_plus = BootstrapIconData(0xeec6);
+    static const IconData person_plus = IconData(0xeec6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person plus fill Icon
-  static const person_plus_fill = BootstrapIconData(0xeec7);
+    static const IconData person_plus_fill = IconData(0xeec7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person raised hand Icon
-  static const person_raised_hand = BootstrapIconData(0xeec8);
+    static const IconData person_raised_hand = IconData(0xeec8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person rolodex Icon
-  static const person_rolodex = BootstrapIconData(0xeec9);
+    static const IconData person_rolodex = IconData(0xeec9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person slash Icon
-  static const person_slash = BootstrapIconData(0xeeca);
+    static const IconData person_slash = IconData(0xeeca, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person square Icon
-  static const person_square = BootstrapIconData(0xeecb);
+    static const IconData person_square = IconData(0xeecb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person standing Icon
-  static const person_standing = BootstrapIconData(0xeecc);
+    static const IconData person_standing = IconData(0xeecc, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person standing dress Icon
-  static const person_standing_dress = BootstrapIconData(0xeecd);
+    static const IconData person_standing_dress = IconData(0xeecd, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person up Icon
-  static const person_up = BootstrapIconData(0xeece);
+    static const IconData person_up = IconData(0xeece, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person vcard Icon
-  static const person_vcard = BootstrapIconData(0xeecf);
+    static const IconData person_vcard = IconData(0xeecf, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person vcard fill Icon
-  static const person_vcard_fill = BootstrapIconData(0xeed0);
+    static const IconData person_vcard_fill = IconData(0xeed0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person video Icon
-  static const person_video = BootstrapIconData(0xeed1);
+    static const IconData person_video = IconData(0xeed1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person video2 Icon
-  static const person_video2 = BootstrapIconData(0xeed2);
+    static const IconData person_video2 = IconData(0xeed2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person video3 Icon
-  static const person_video3 = BootstrapIconData(0xeed3);
+    static const IconData person_video3 = IconData(0xeed3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person walking Icon
-  static const person_walking = BootstrapIconData(0xeed4);
+    static const IconData person_walking = IconData(0xeed4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person wheelchair Icon
-  static const person_wheelchair = BootstrapIconData(0xeed5);
+    static const IconData person_wheelchair = IconData(0xeed5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person workspace Icon
-  static const person_workspace = BootstrapIconData(0xeed6);
+    static const IconData person_workspace = IconData(0xeed6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person x Icon
-  static const person_x = BootstrapIconData(0xeed7);
+    static const IconData person_x = IconData(0xeed7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's person x fill Icon
-  static const person_x_fill = BootstrapIconData(0xeed8);
+    static const IconData person_x_fill = IconData(0xeed8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's phone Icon
-  static const phone = BootstrapIconData(0xeed9);
+    static const IconData phone = IconData(0xeed9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's phone fill Icon
-  static const phone_fill = BootstrapIconData(0xeeda);
+    static const IconData phone_fill = IconData(0xeeda, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's phone flip Icon
-  static const phone_flip = BootstrapIconData(0xeedb);
+    static const IconData phone_flip = IconData(0xeedb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's phone landscape Icon
-  static const phone_landscape = BootstrapIconData(0xeedc);
+    static const IconData phone_landscape = IconData(0xeedc, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's phone landscape fill Icon
-  static const phone_landscape_fill = BootstrapIconData(0xeedd);
+    static const IconData phone_landscape_fill = IconData(0xeedd, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's phone vibrate Icon
-  static const phone_vibrate = BootstrapIconData(0xeede);
+    static const IconData phone_vibrate = IconData(0xeede, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's phone vibrate fill Icon
-  static const phone_vibrate_fill = BootstrapIconData(0xeedf);
+    static const IconData phone_vibrate_fill = IconData(0xeedf, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's pie chart Icon
-  static const pie_chart = BootstrapIconData(0xeee0);
+    static const IconData pie_chart = IconData(0xeee0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's pie chart fill Icon
-  static const pie_chart_fill = BootstrapIconData(0xeee1);
+    static const IconData pie_chart_fill = IconData(0xeee1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's piggy bank Icon
-  static const piggy_bank = BootstrapIconData(0xeee2);
+    static const IconData piggy_bank = IconData(0xeee2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's piggy bank fill Icon
-  static const piggy_bank_fill = BootstrapIconData(0xeee3);
+    static const IconData piggy_bank_fill = IconData(0xeee3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's pin Icon
-  static const pin = BootstrapIconData(0xeee4);
+    static const IconData pin = IconData(0xeee4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's pin angle Icon
-  static const pin_angle = BootstrapIconData(0xeee5);
+    static const IconData pin_angle = IconData(0xeee5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's pin angle fill Icon
-  static const pin_angle_fill = BootstrapIconData(0xeee6);
+    static const IconData pin_angle_fill = IconData(0xeee6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's pin fill Icon
-  static const pin_fill = BootstrapIconData(0xeee7);
+    static const IconData pin_fill = IconData(0xeee7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's pin map Icon
-  static const pin_map = BootstrapIconData(0xeee8);
+    static const IconData pin_map = IconData(0xeee8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's pin map fill Icon
-  static const pin_map_fill = BootstrapIconData(0xeee9);
+    static const IconData pin_map_fill = IconData(0xeee9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's pinterest Icon
-  static const pinterest = BootstrapIconData(0xeeea);
+    static const IconData pinterest = IconData(0xeeea, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's pip Icon
-  static const pip = BootstrapIconData(0xeeeb);
+    static const IconData pip = IconData(0xeeeb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's pip fill Icon
-  static const pip_fill = BootstrapIconData(0xeeec);
+    static const IconData pip_fill = IconData(0xeeec, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's play Icon
-  static const play = BootstrapIconData(0xeeed);
+    static const IconData play = IconData(0xeeed, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's play btn Icon
-  static const play_btn = BootstrapIconData(0xeeee);
+    static const IconData play_btn = IconData(0xeeee, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's play btn fill Icon
-  static const play_btn_fill = BootstrapIconData(0xeeef);
+    static const IconData play_btn_fill = IconData(0xeeef, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's play circle Icon
-  static const play_circle = BootstrapIconData(0xeef0);
+    static const IconData play_circle = IconData(0xeef0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's play circle fill Icon
-  static const play_circle_fill = BootstrapIconData(0xeef1);
+    static const IconData play_circle_fill = IconData(0xeef1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's play fill Icon
-  static const play_fill = BootstrapIconData(0xeef2);
+    static const IconData play_fill = IconData(0xeef2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's playstation Icon
-  static const playstation = BootstrapIconData(0xeef3);
+    static const IconData playstation = IconData(0xeef3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's plug Icon
-  static const plug = BootstrapIconData(0xeef4);
+    static const IconData plug = IconData(0xeef4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's plug fill Icon
-  static const plug_fill = BootstrapIconData(0xeef5);
+    static const IconData plug_fill = IconData(0xeef5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's plugin Icon
-  static const plugin = BootstrapIconData(0xeef6);
+    static const IconData plugin = IconData(0xeef6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's plus Icon
-  static const plus = BootstrapIconData(0xeef7);
+    static const IconData plus = IconData(0xeef7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's plus circle Icon
-  static const plus_circle = BootstrapIconData(0xeef8);
+    static const IconData plus_circle = IconData(0xeef8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's plus circle dotted Icon
-  static const plus_circle_dotted = BootstrapIconData(0xeef9);
+    static const IconData plus_circle_dotted = IconData(0xeef9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's plus circle fill Icon
-  static const plus_circle_fill = BootstrapIconData(0xeefa);
+    static const IconData plus_circle_fill = IconData(0xeefa, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's plus lg Icon
-  static const plus_lg = BootstrapIconData(0xeefb);
+    static const IconData plus_lg = IconData(0xeefb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's plus slash minus Icon
-  static const plus_slash_minus = BootstrapIconData(0xeefc);
+    static const IconData plus_slash_minus = IconData(0xeefc, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's plus square Icon
-  static const plus_square = BootstrapIconData(0xeefd);
+    static const IconData plus_square = IconData(0xeefd, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's plus square dotted Icon
-  static const plus_square_dotted = BootstrapIconData(0xeefe);
+    static const IconData plus_square_dotted = IconData(0xeefe, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's plus square fill Icon
-  static const plus_square_fill = BootstrapIconData(0xeeff);
+    static const IconData plus_square_fill = IconData(0xeeff, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's postage Icon
-  static const postage = BootstrapIconData(0xef00);
+    static const IconData postage = IconData(0xef00, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's postage fill Icon
-  static const postage_fill = BootstrapIconData(0xef01);
+    static const IconData postage_fill = IconData(0xef01, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's postage heart Icon
-  static const postage_heart = BootstrapIconData(0xef02);
+    static const IconData postage_heart = IconData(0xef02, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's postage heart fill Icon
-  static const postage_heart_fill = BootstrapIconData(0xef03);
+    static const IconData postage_heart_fill = IconData(0xef03, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's postcard Icon
-  static const postcard = BootstrapIconData(0xef04);
+    static const IconData postcard = IconData(0xef04, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's postcard fill Icon
-  static const postcard_fill = BootstrapIconData(0xef05);
+    static const IconData postcard_fill = IconData(0xef05, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's postcard heart Icon
-  static const postcard_heart = BootstrapIconData(0xef06);
+    static const IconData postcard_heart = IconData(0xef06, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's postcard heart fill Icon
-  static const postcard_heart_fill = BootstrapIconData(0xef07);
+    static const IconData postcard_heart_fill = IconData(0xef07, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's power Icon
-  static const power = BootstrapIconData(0xef08);
+    static const IconData power = IconData(0xef08, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's prescription Icon
-  static const prescription = BootstrapIconData(0xef09);
+    static const IconData prescription = IconData(0xef09, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's prescription2 Icon
-  static const prescription2 = BootstrapIconData(0xef0a);
+    static const IconData prescription2 = IconData(0xef0a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's printer Icon
-  static const printer = BootstrapIconData(0xef0b);
+    static const IconData printer = IconData(0xef0b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's printer fill Icon
-  static const printer_fill = BootstrapIconData(0xef0c);
+    static const IconData printer_fill = IconData(0xef0c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's projector Icon
-  static const projector = BootstrapIconData(0xef0d);
+    static const IconData projector = IconData(0xef0d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's projector fill Icon
-  static const projector_fill = BootstrapIconData(0xef0e);
+    static const IconData projector_fill = IconData(0xef0e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's p square Icon
-  static const p_square = BootstrapIconData(0xef0f);
+    static const IconData p_square = IconData(0xef0f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's p square fill Icon
-  static const p_square_fill = BootstrapIconData(0xef10);
+    static const IconData p_square_fill = IconData(0xef10, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's puzzle Icon
-  static const puzzle = BootstrapIconData(0xef11);
+    static const IconData puzzle = IconData(0xef11, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's puzzle fill Icon
-  static const puzzle_fill = BootstrapIconData(0xef12);
+    static const IconData puzzle_fill = IconData(0xef12, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's qr code Icon
-  static const qr_code = BootstrapIconData(0xef13);
+    static const IconData qr_code = IconData(0xef13, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's qr code scan Icon
-  static const qr_code_scan = BootstrapIconData(0xef14);
+    static const IconData qr_code_scan = IconData(0xef14, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's question Icon
-  static const question = BootstrapIconData(0xef15);
+    static const IconData question = IconData(0xef15, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's question circle Icon
-  static const question_circle = BootstrapIconData(0xef16);
+    static const IconData question_circle = IconData(0xef16, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's question circle fill Icon
-  static const question_circle_fill = BootstrapIconData(0xef17);
+    static const IconData question_circle_fill = IconData(0xef17, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's question diamond Icon
-  static const question_diamond = BootstrapIconData(0xef18);
+    static const IconData question_diamond = IconData(0xef18, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's question diamond fill Icon
-  static const question_diamond_fill = BootstrapIconData(0xef19);
+    static const IconData question_diamond_fill = IconData(0xef19, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's question lg Icon
-  static const question_lg = BootstrapIconData(0xef1a);
+    static const IconData question_lg = IconData(0xef1a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's question octagon Icon
-  static const question_octagon = BootstrapIconData(0xef1b);
+    static const IconData question_octagon = IconData(0xef1b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's question octagon fill Icon
-  static const question_octagon_fill = BootstrapIconData(0xef1c);
+    static const IconData question_octagon_fill = IconData(0xef1c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's question square Icon
-  static const question_square = BootstrapIconData(0xef1d);
+    static const IconData question_square = IconData(0xef1d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's question square fill Icon
-  static const question_square_fill = BootstrapIconData(0xef1e);
+    static const IconData question_square_fill = IconData(0xef1e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's quora Icon
-  static const quora = BootstrapIconData(0xef1f);
+    static const IconData quora = IconData(0xef1f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's quote Icon
-  static const quote = BootstrapIconData(0xef20);
+    static const IconData quote = IconData(0xef20, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's radar Icon
-  static const radar = BootstrapIconData(0xef21);
+    static const IconData radar = IconData(0xef21, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's radioactive Icon
-  static const radioactive = BootstrapIconData(0xef22);
+    static const IconData radioactive = IconData(0xef22, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's rainbow Icon
-  static const rainbow = BootstrapIconData(0xef23);
+    static const IconData rainbow = IconData(0xef23, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's r circle Icon
-  static const r_circle = BootstrapIconData(0xef24);
+    static const IconData r_circle = IconData(0xef24, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's r circle fill Icon
-  static const r_circle_fill = BootstrapIconData(0xef25);
+    static const IconData r_circle_fill = IconData(0xef25, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's receipt Icon
-  static const receipt = BootstrapIconData(0xef26);
+    static const IconData receipt = IconData(0xef26, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's receipt cutoff Icon
-  static const receipt_cutoff = BootstrapIconData(0xef27);
+    static const IconData receipt_cutoff = IconData(0xef27, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's reception 0 Icon
-  static const reception_0 = BootstrapIconData(0xef28);
+    static const IconData reception_0 = IconData(0xef28, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's reception 1 Icon
-  static const reception_1 = BootstrapIconData(0xef29);
+    static const IconData reception_1 = IconData(0xef29, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's reception 2 Icon
-  static const reception_2 = BootstrapIconData(0xef2a);
+    static const IconData reception_2 = IconData(0xef2a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's reception 3 Icon
-  static const reception_3 = BootstrapIconData(0xef2b);
+    static const IconData reception_3 = IconData(0xef2b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's reception 4 Icon
-  static const reception_4 = BootstrapIconData(0xef2c);
+    static const IconData reception_4 = IconData(0xef2c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's record Icon
-  static const record = BootstrapIconData(0xef2d);
+    static const IconData record = IconData(0xef2d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's record2 Icon
-  static const record2 = BootstrapIconData(0xef2e);
+    static const IconData record2 = IconData(0xef2e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's record2 fill Icon
-  static const record2_fill = BootstrapIconData(0xef2f);
+    static const IconData record2_fill = IconData(0xef2f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's record btn Icon
-  static const record_btn = BootstrapIconData(0xef30);
+    static const IconData record_btn = IconData(0xef30, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's record btn fill Icon
-  static const record_btn_fill = BootstrapIconData(0xef31);
+    static const IconData record_btn_fill = IconData(0xef31, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's record circle Icon
-  static const record_circle = BootstrapIconData(0xef32);
+    static const IconData record_circle = IconData(0xef32, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's record circle fill Icon
-  static const record_circle_fill = BootstrapIconData(0xef33);
+    static const IconData record_circle_fill = IconData(0xef33, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's record fill Icon
-  static const record_fill = BootstrapIconData(0xef34);
+    static const IconData record_fill = IconData(0xef34, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's recycle Icon
-  static const recycle = BootstrapIconData(0xef35);
+    static const IconData recycle = IconData(0xef35, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's reddit Icon
-  static const reddit = BootstrapIconData(0xef36);
+    static const IconData reddit = IconData(0xef36, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's regex Icon
-  static const regex = BootstrapIconData(0xef37);
+    static const IconData regex = IconData(0xef37, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's repeat Icon
-  static const repeat = BootstrapIconData(0xef38);
+    static const IconData repeat = IconData(0xef38, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's repeat 1 Icon
-  static const repeat_1 = BootstrapIconData(0xef39);
+    static const IconData repeat_1 = IconData(0xef39, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's reply Icon
-  static const reply = BootstrapIconData(0xef3a);
+    static const IconData reply = IconData(0xef3a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's reply all Icon
-  static const reply_all = BootstrapIconData(0xef3b);
+    static const IconData reply_all = IconData(0xef3b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's reply all fill Icon
-  static const reply_all_fill = BootstrapIconData(0xef3c);
+    static const IconData reply_all_fill = IconData(0xef3c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's reply fill Icon
-  static const reply_fill = BootstrapIconData(0xef3d);
+    static const IconData reply_fill = IconData(0xef3d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's rewind Icon
-  static const rewind = BootstrapIconData(0xef3e);
+    static const IconData rewind = IconData(0xef3e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's rewind btn Icon
-  static const rewind_btn = BootstrapIconData(0xef3f);
+    static const IconData rewind_btn = IconData(0xef3f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's rewind btn fill Icon
-  static const rewind_btn_fill = BootstrapIconData(0xef40);
+    static const IconData rewind_btn_fill = IconData(0xef40, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's rewind circle Icon
-  static const rewind_circle = BootstrapIconData(0xef41);
+    static const IconData rewind_circle = IconData(0xef41, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's rewind circle fill Icon
-  static const rewind_circle_fill = BootstrapIconData(0xef42);
+    static const IconData rewind_circle_fill = IconData(0xef42, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's rewind fill Icon
-  static const rewind_fill = BootstrapIconData(0xef43);
+    static const IconData rewind_fill = IconData(0xef43, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's robot Icon
-  static const robot = BootstrapIconData(0xef44);
+    static const IconData robot = IconData(0xef44, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's rocket Icon
-  static const rocket = BootstrapIconData(0xef45);
+    static const IconData rocket = IconData(0xef45, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's rocket fill Icon
-  static const rocket_fill = BootstrapIconData(0xef46);
+    static const IconData rocket_fill = IconData(0xef46, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's rocket takeoff Icon
-  static const rocket_takeoff = BootstrapIconData(0xef47);
+    static const IconData rocket_takeoff = IconData(0xef47, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's rocket takeoff fill Icon
-  static const rocket_takeoff_fill = BootstrapIconData(0xef48);
+    static const IconData rocket_takeoff_fill = IconData(0xef48, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's router Icon
-  static const router = BootstrapIconData(0xef49);
+    static const IconData router = IconData(0xef49, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's router fill Icon
-  static const router_fill = BootstrapIconData(0xef4a);
+    static const IconData router_fill = IconData(0xef4a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's r square Icon
-  static const r_square = BootstrapIconData(0xef4b);
+    static const IconData r_square = IconData(0xef4b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's r square fill Icon
-  static const r_square_fill = BootstrapIconData(0xef4c);
+    static const IconData r_square_fill = IconData(0xef4c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's rss Icon
-  static const rss = BootstrapIconData(0xef4d);
+    static const IconData rss = IconData(0xef4d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's rss fill Icon
-  static const rss_fill = BootstrapIconData(0xef4e);
+    static const IconData rss_fill = IconData(0xef4e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's rulers Icon
-  static const rulers = BootstrapIconData(0xef4f);
+    static const IconData rulers = IconData(0xef4f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's safe Icon
-  static const safe = BootstrapIconData(0xef50);
+    static const IconData safe = IconData(0xef50, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's safe2 Icon
-  static const safe2 = BootstrapIconData(0xef51);
+    static const IconData safe2 = IconData(0xef51, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's safe2 fill Icon
-  static const safe2_fill = BootstrapIconData(0xef52);
+    static const IconData safe2_fill = IconData(0xef52, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's safe fill Icon
-  static const safe_fill = BootstrapIconData(0xef53);
+    static const IconData safe_fill = IconData(0xef53, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's save Icon
-  static const save = BootstrapIconData(0xef54);
+    static const IconData save = IconData(0xef54, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's save2 Icon
-  static const save2 = BootstrapIconData(0xef55);
+    static const IconData save2 = IconData(0xef55, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's save2 fill Icon
-  static const save2_fill = BootstrapIconData(0xef56);
+    static const IconData save2_fill = IconData(0xef56, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's save fill Icon
-  static const save_fill = BootstrapIconData(0xef57);
+    static const IconData save_fill = IconData(0xef57, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's scissors Icon
-  static const scissors = BootstrapIconData(0xef58);
+    static const IconData scissors = IconData(0xef58, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's scooter Icon
-  static const scooter = BootstrapIconData(0xef59);
+    static const IconData scooter = IconData(0xef59, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's screwdriver Icon
-  static const screwdriver = BootstrapIconData(0xef5a);
+    static const IconData screwdriver = IconData(0xef5a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sd card Icon
-  static const sd_card = BootstrapIconData(0xef5b);
+    static const IconData sd_card = IconData(0xef5b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sd card fill Icon
-  static const sd_card_fill = BootstrapIconData(0xef5c);
+    static const IconData sd_card_fill = IconData(0xef5c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's search Icon
-  static const search = BootstrapIconData(0xef5d);
+    static const IconData search = IconData(0xef5d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's search heart Icon
-  static const search_heart = BootstrapIconData(0xef5e);
+    static const IconData search_heart = IconData(0xef5e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's search heart fill Icon
-  static const search_heart_fill = BootstrapIconData(0xef5f);
+    static const IconData search_heart_fill = IconData(0xef5f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's segmented nav Icon
-  static const segmented_nav = BootstrapIconData(0xef60);
+    static const IconData segmented_nav = IconData(0xef60, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's send Icon
-  static const send = BootstrapIconData(0xef61);
+    static const IconData send = IconData(0xef61, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's send arrow down Icon
-  static const send_arrow_down = BootstrapIconData(0xef62);
+    static const IconData send_arrow_down = IconData(0xef62, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's send arrow down fill Icon
-  static const send_arrow_down_fill = BootstrapIconData(0xef63);
+    static const IconData send_arrow_down_fill = IconData(0xef63, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's send arrow up Icon
-  static const send_arrow_up = BootstrapIconData(0xef64);
+    static const IconData send_arrow_up = IconData(0xef64, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's send arrow up fill Icon
-  static const send_arrow_up_fill = BootstrapIconData(0xef65);
+    static const IconData send_arrow_up_fill = IconData(0xef65, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's send check Icon
-  static const send_check = BootstrapIconData(0xef66);
+    static const IconData send_check = IconData(0xef66, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's send check fill Icon
-  static const send_check_fill = BootstrapIconData(0xef67);
+    static const IconData send_check_fill = IconData(0xef67, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's send dash Icon
-  static const send_dash = BootstrapIconData(0xef68);
+    static const IconData send_dash = IconData(0xef68, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's send dash fill Icon
-  static const send_dash_fill = BootstrapIconData(0xef69);
+    static const IconData send_dash_fill = IconData(0xef69, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's send exclamation Icon
-  static const send_exclamation = BootstrapIconData(0xef6a);
+    static const IconData send_exclamation = IconData(0xef6a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's send exclamation fill Icon
-  static const send_exclamation_fill = BootstrapIconData(0xef6b);
+    static const IconData send_exclamation_fill = IconData(0xef6b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's send fill Icon
-  static const send_fill = BootstrapIconData(0xef6c);
+    static const IconData send_fill = IconData(0xef6c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's send plus Icon
-  static const send_plus = BootstrapIconData(0xef6d);
+    static const IconData send_plus = IconData(0xef6d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's send plus fill Icon
-  static const send_plus_fill = BootstrapIconData(0xef6e);
+    static const IconData send_plus_fill = IconData(0xef6e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's send slash Icon
-  static const send_slash = BootstrapIconData(0xef6f);
+    static const IconData send_slash = IconData(0xef6f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's send slash fill Icon
-  static const send_slash_fill = BootstrapIconData(0xef70);
+    static const IconData send_slash_fill = IconData(0xef70, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's send x Icon
-  static const send_x = BootstrapIconData(0xef71);
+    static const IconData send_x = IconData(0xef71, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's send x fill Icon
-  static const send_x_fill = BootstrapIconData(0xef72);
+    static const IconData send_x_fill = IconData(0xef72, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's server Icon
-  static const server = BootstrapIconData(0xef73);
+    static const IconData server = IconData(0xef73, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's shadows Icon
-  static const shadows = BootstrapIconData(0xef74);
+    static const IconData shadows = IconData(0xef74, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's share Icon
-  static const share = BootstrapIconData(0xef75);
+    static const IconData share = IconData(0xef75, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's share fill Icon
-  static const share_fill = BootstrapIconData(0xef76);
+    static const IconData share_fill = IconData(0xef76, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's shield Icon
-  static const shield = BootstrapIconData(0xef77);
+    static const IconData shield = IconData(0xef77, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's shield check Icon
-  static const shield_check = BootstrapIconData(0xef78);
+    static const IconData shield_check = IconData(0xef78, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's shield exclamation Icon
-  static const shield_exclamation = BootstrapIconData(0xef79);
+    static const IconData shield_exclamation = IconData(0xef79, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's shield fill Icon
-  static const shield_fill = BootstrapIconData(0xef7a);
+    static const IconData shield_fill = IconData(0xef7a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's shield fill check Icon
-  static const shield_fill_check = BootstrapIconData(0xef7b);
+    static const IconData shield_fill_check = IconData(0xef7b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's shield fill exclamation Icon
-  static const shield_fill_exclamation = BootstrapIconData(0xef7c);
+    static const IconData shield_fill_exclamation = IconData(0xef7c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's shield fill minus Icon
-  static const shield_fill_minus = BootstrapIconData(0xef7d);
+    static const IconData shield_fill_minus = IconData(0xef7d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's shield fill plus Icon
-  static const shield_fill_plus = BootstrapIconData(0xef7e);
+    static const IconData shield_fill_plus = IconData(0xef7e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's shield fill x Icon
-  static const shield_fill_x = BootstrapIconData(0xef7f);
+    static const IconData shield_fill_x = IconData(0xef7f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's shield lock Icon
-  static const shield_lock = BootstrapIconData(0xef80);
+    static const IconData shield_lock = IconData(0xef80, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's shield lock fill Icon
-  static const shield_lock_fill = BootstrapIconData(0xef81);
+    static const IconData shield_lock_fill = IconData(0xef81, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's shield minus Icon
-  static const shield_minus = BootstrapIconData(0xef82);
+    static const IconData shield_minus = IconData(0xef82, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's shield plus Icon
-  static const shield_plus = BootstrapIconData(0xef83);
+    static const IconData shield_plus = IconData(0xef83, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's shield shaded Icon
-  static const shield_shaded = BootstrapIconData(0xef84);
+    static const IconData shield_shaded = IconData(0xef84, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's shield slash Icon
-  static const shield_slash = BootstrapIconData(0xef85);
+    static const IconData shield_slash = IconData(0xef85, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's shield slash fill Icon
-  static const shield_slash_fill = BootstrapIconData(0xef86);
+    static const IconData shield_slash_fill = IconData(0xef86, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's shield x Icon
-  static const shield_x = BootstrapIconData(0xef87);
+    static const IconData shield_x = IconData(0xef87, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's shift Icon
-  static const shift = BootstrapIconData(0xef88);
+    static const IconData shift = IconData(0xef88, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's shift fill Icon
-  static const shift_fill = BootstrapIconData(0xef89);
+    static const IconData shift_fill = IconData(0xef89, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's shop Icon
-  static const shop = BootstrapIconData(0xef8a);
+    static const IconData shop = IconData(0xef8a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's shop window Icon
-  static const shop_window = BootstrapIconData(0xef8b);
+    static const IconData shop_window = IconData(0xef8b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's shuffle Icon
-  static const shuffle = BootstrapIconData(0xef8c);
+    static const IconData shuffle = IconData(0xef8c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's signal Icon
-  static const signal = BootstrapIconData(0xef8d);
+    static const IconData signal = IconData(0xef8d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign dead end Icon
-  static const sign_dead_end = BootstrapIconData(0xef8e);
+    static const IconData sign_dead_end = IconData(0xef8e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign dead end fill Icon
-  static const sign_dead_end_fill = BootstrapIconData(0xef8f);
+    static const IconData sign_dead_end_fill = IconData(0xef8f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign do not enter Icon
-  static const sign_do_not_enter = BootstrapIconData(0xef90);
+    static const IconData sign_do_not_enter = IconData(0xef90, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign do not enter fill Icon
-  static const sign_do_not_enter_fill = BootstrapIconData(0xef91);
+    static const IconData sign_do_not_enter_fill = IconData(0xef91, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign intersection Icon
-  static const sign_intersection = BootstrapIconData(0xef92);
+    static const IconData sign_intersection = IconData(0xef92, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign intersection fill Icon
-  static const sign_intersection_fill = BootstrapIconData(0xef93);
+    static const IconData sign_intersection_fill = IconData(0xef93, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign intersection side Icon
-  static const sign_intersection_side = BootstrapIconData(0xef94);
+    static const IconData sign_intersection_side = IconData(0xef94, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign intersection side fill Icon
-  static const sign_intersection_side_fill = BootstrapIconData(0xef95);
+    static const IconData sign_intersection_side_fill = IconData(0xef95, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign intersection t Icon
-  static const sign_intersection_t = BootstrapIconData(0xef96);
+    static const IconData sign_intersection_t = IconData(0xef96, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign intersection t fill Icon
-  static const sign_intersection_t_fill = BootstrapIconData(0xef97);
+    static const IconData sign_intersection_t_fill = IconData(0xef97, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign intersection y Icon
-  static const sign_intersection_y = BootstrapIconData(0xef98);
+    static const IconData sign_intersection_y = IconData(0xef98, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign intersection y fill Icon
-  static const sign_intersection_y_fill = BootstrapIconData(0xef99);
+    static const IconData sign_intersection_y_fill = IconData(0xef99, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign merge left Icon
-  static const sign_merge_left = BootstrapIconData(0xef9a);
+    static const IconData sign_merge_left = IconData(0xef9a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign merge left fill Icon
-  static const sign_merge_left_fill = BootstrapIconData(0xef9b);
+    static const IconData sign_merge_left_fill = IconData(0xef9b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign merge right Icon
-  static const sign_merge_right = BootstrapIconData(0xef9c);
+    static const IconData sign_merge_right = IconData(0xef9c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign merge right fill Icon
-  static const sign_merge_right_fill = BootstrapIconData(0xef9d);
+    static const IconData sign_merge_right_fill = IconData(0xef9d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign no left turn Icon
-  static const sign_no_left_turn = BootstrapIconData(0xef9e);
+    static const IconData sign_no_left_turn = IconData(0xef9e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign no left turn fill Icon
-  static const sign_no_left_turn_fill = BootstrapIconData(0xef9f);
+    static const IconData sign_no_left_turn_fill = IconData(0xef9f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign no parking Icon
-  static const sign_no_parking = BootstrapIconData(0xefa0);
+    static const IconData sign_no_parking = IconData(0xefa0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign no parking fill Icon
-  static const sign_no_parking_fill = BootstrapIconData(0xefa1);
+    static const IconData sign_no_parking_fill = IconData(0xefa1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign no right turn Icon
-  static const sign_no_right_turn = BootstrapIconData(0xefa2);
+    static const IconData sign_no_right_turn = IconData(0xefa2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign no right turn fill Icon
-  static const sign_no_right_turn_fill = BootstrapIconData(0xefa3);
+    static const IconData sign_no_right_turn_fill = IconData(0xefa3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's signpost Icon
-  static const signpost = BootstrapIconData(0xefa4);
+    static const IconData signpost = IconData(0xefa4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's signpost 2 Icon
-  static const signpost_2 = BootstrapIconData(0xefa5);
+    static const IconData signpost_2 = IconData(0xefa5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's signpost 2 fill Icon
-  static const signpost_2_fill = BootstrapIconData(0xefa6);
+    static const IconData signpost_2_fill = IconData(0xefa6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's signpost fill Icon
-  static const signpost_fill = BootstrapIconData(0xefa7);
+    static const IconData signpost_fill = IconData(0xefa7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's signpost split Icon
-  static const signpost_split = BootstrapIconData(0xefa8);
+    static const IconData signpost_split = IconData(0xefa8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's signpost split fill Icon
-  static const signpost_split_fill = BootstrapIconData(0xefa9);
+    static const IconData signpost_split_fill = IconData(0xefa9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign railroad Icon
-  static const sign_railroad = BootstrapIconData(0xefaa);
+    static const IconData sign_railroad = IconData(0xefaa, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign railroad fill Icon
-  static const sign_railroad_fill = BootstrapIconData(0xefab);
+    static const IconData sign_railroad_fill = IconData(0xefab, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign stop Icon
-  static const sign_stop = BootstrapIconData(0xefac);
+    static const IconData sign_stop = IconData(0xefac, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign stop fill Icon
-  static const sign_stop_fill = BootstrapIconData(0xefad);
+    static const IconData sign_stop_fill = IconData(0xefad, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign stop lights Icon
-  static const sign_stop_lights = BootstrapIconData(0xefae);
+    static const IconData sign_stop_lights = IconData(0xefae, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign stop lights fill Icon
-  static const sign_stop_lights_fill = BootstrapIconData(0xefaf);
+    static const IconData sign_stop_lights_fill = IconData(0xefaf, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign turn left Icon
-  static const sign_turn_left = BootstrapIconData(0xefb0);
+    static const IconData sign_turn_left = IconData(0xefb0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign turn left fill Icon
-  static const sign_turn_left_fill = BootstrapIconData(0xefb1);
+    static const IconData sign_turn_left_fill = IconData(0xefb1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign turn right Icon
-  static const sign_turn_right = BootstrapIconData(0xefb2);
+    static const IconData sign_turn_right = IconData(0xefb2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign turn right fill Icon
-  static const sign_turn_right_fill = BootstrapIconData(0xefb3);
+    static const IconData sign_turn_right_fill = IconData(0xefb3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign turn slight left Icon
-  static const sign_turn_slight_left = BootstrapIconData(0xefb4);
+    static const IconData sign_turn_slight_left = IconData(0xefb4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign turn slight left fill Icon
-  static const sign_turn_slight_left_fill = BootstrapIconData(0xefb5);
+    static const IconData sign_turn_slight_left_fill = IconData(0xefb5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign turn slight right Icon
-  static const sign_turn_slight_right = BootstrapIconData(0xefb6);
+    static const IconData sign_turn_slight_right = IconData(0xefb6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign turn slight right fill Icon
-  static const sign_turn_slight_right_fill = BootstrapIconData(0xefb7);
+    static const IconData sign_turn_slight_right_fill = IconData(0xefb7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign yield Icon
-  static const sign_yield = BootstrapIconData(0xefb8);
+    static const IconData sign_yield = IconData(0xefb8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sign yield fill Icon
-  static const sign_yield_fill = BootstrapIconData(0xefb9);
+    static const IconData sign_yield_fill = IconData(0xefb9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sim Icon
-  static const sim = BootstrapIconData(0xefba);
+    static const IconData sim = IconData(0xefba, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sim fill Icon
-  static const sim_fill = BootstrapIconData(0xefbb);
+    static const IconData sim_fill = IconData(0xefbb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sim slash Icon
-  static const sim_slash = BootstrapIconData(0xefbc);
+    static const IconData sim_slash = IconData(0xefbc, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sim slash fill Icon
-  static const sim_slash_fill = BootstrapIconData(0xefbd);
+    static const IconData sim_slash_fill = IconData(0xefbd, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sina weibo Icon
-  static const sina_weibo = BootstrapIconData(0xefbe);
+    static const IconData sina_weibo = IconData(0xefbe, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's skip backward Icon
-  static const skip_backward = BootstrapIconData(0xefbf);
+    static const IconData skip_backward = IconData(0xefbf, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's skip backward btn Icon
-  static const skip_backward_btn = BootstrapIconData(0xefc0);
+    static const IconData skip_backward_btn = IconData(0xefc0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's skip backward btn fill Icon
-  static const skip_backward_btn_fill = BootstrapIconData(0xefc1);
+    static const IconData skip_backward_btn_fill = IconData(0xefc1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's skip backward circle Icon
-  static const skip_backward_circle = BootstrapIconData(0xefc2);
+    static const IconData skip_backward_circle = IconData(0xefc2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's skip backward circle fill Icon
-  static const skip_backward_circle_fill = BootstrapIconData(0xefc3);
+    static const IconData skip_backward_circle_fill = IconData(0xefc3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's skip backward fill Icon
-  static const skip_backward_fill = BootstrapIconData(0xefc4);
+    static const IconData skip_backward_fill = IconData(0xefc4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's skip end Icon
-  static const skip_end = BootstrapIconData(0xefc5);
+    static const IconData skip_end = IconData(0xefc5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's skip end btn Icon
-  static const skip_end_btn = BootstrapIconData(0xefc6);
+    static const IconData skip_end_btn = IconData(0xefc6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's skip end btn fill Icon
-  static const skip_end_btn_fill = BootstrapIconData(0xefc7);
+    static const IconData skip_end_btn_fill = IconData(0xefc7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's skip end circle Icon
-  static const skip_end_circle = BootstrapIconData(0xefc8);
+    static const IconData skip_end_circle = IconData(0xefc8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's skip end circle fill Icon
-  static const skip_end_circle_fill = BootstrapIconData(0xefc9);
+    static const IconData skip_end_circle_fill = IconData(0xefc9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's skip end fill Icon
-  static const skip_end_fill = BootstrapIconData(0xefca);
+    static const IconData skip_end_fill = IconData(0xefca, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's skip forward Icon
-  static const skip_forward = BootstrapIconData(0xefcb);
+    static const IconData skip_forward = IconData(0xefcb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's skip forward btn Icon
-  static const skip_forward_btn = BootstrapIconData(0xefcc);
+    static const IconData skip_forward_btn = IconData(0xefcc, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's skip forward btn fill Icon
-  static const skip_forward_btn_fill = BootstrapIconData(0xefcd);
+    static const IconData skip_forward_btn_fill = IconData(0xefcd, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's skip forward circle Icon
-  static const skip_forward_circle = BootstrapIconData(0xefce);
+    static const IconData skip_forward_circle = IconData(0xefce, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's skip forward circle fill Icon
-  static const skip_forward_circle_fill = BootstrapIconData(0xefcf);
+    static const IconData skip_forward_circle_fill = IconData(0xefcf, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's skip forward fill Icon
-  static const skip_forward_fill = BootstrapIconData(0xefd0);
+    static const IconData skip_forward_fill = IconData(0xefd0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's skip start Icon
-  static const skip_start = BootstrapIconData(0xefd1);
+    static const IconData skip_start = IconData(0xefd1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's skip start btn Icon
-  static const skip_start_btn = BootstrapIconData(0xefd2);
+    static const IconData skip_start_btn = IconData(0xefd2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's skip start btn fill Icon
-  static const skip_start_btn_fill = BootstrapIconData(0xefd3);
+    static const IconData skip_start_btn_fill = IconData(0xefd3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's skip start circle Icon
-  static const skip_start_circle = BootstrapIconData(0xefd4);
+    static const IconData skip_start_circle = IconData(0xefd4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's skip start circle fill Icon
-  static const skip_start_circle_fill = BootstrapIconData(0xefd5);
+    static const IconData skip_start_circle_fill = IconData(0xefd5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's skip start fill Icon
-  static const skip_start_fill = BootstrapIconData(0xefd6);
+    static const IconData skip_start_fill = IconData(0xefd6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's skype Icon
-  static const skype = BootstrapIconData(0xefd7);
+    static const IconData skype = IconData(0xefd7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's slack Icon
-  static const slack = BootstrapIconData(0xefd8);
+    static const IconData slack = IconData(0xefd8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's slash Icon
-  static const slash = BootstrapIconData(0xefd9);
+    static const IconData slash = IconData(0xefd9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's slash circle Icon
-  static const slash_circle = BootstrapIconData(0xefda);
+    static const IconData slash_circle = IconData(0xefda, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's slash circle fill Icon
-  static const slash_circle_fill = BootstrapIconData(0xefdb);
+    static const IconData slash_circle_fill = IconData(0xefdb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's slash lg Icon
-  static const slash_lg = BootstrapIconData(0xefdc);
+    static const IconData slash_lg = IconData(0xefdc, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's slash square Icon
-  static const slash_square = BootstrapIconData(0xefdd);
+    static const IconData slash_square = IconData(0xefdd, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's slash square fill Icon
-  static const slash_square_fill = BootstrapIconData(0xefde);
+    static const IconData slash_square_fill = IconData(0xefde, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sliders Icon
-  static const sliders = BootstrapIconData(0xefdf);
+    static const IconData sliders = IconData(0xefdf, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sliders2 Icon
-  static const sliders2 = BootstrapIconData(0xefe0);
+    static const IconData sliders2 = IconData(0xefe0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sliders2 vertical Icon
-  static const sliders2_vertical = BootstrapIconData(0xefe1);
+    static const IconData sliders2_vertical = IconData(0xefe1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's smartwatch Icon
-  static const smartwatch = BootstrapIconData(0xefe2);
+    static const IconData smartwatch = IconData(0xefe2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's snapchat Icon
-  static const snapchat = BootstrapIconData(0xefe3);
+    static const IconData snapchat = IconData(0xefe3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's snow Icon
-  static const snow = BootstrapIconData(0xefe4);
+    static const IconData snow = IconData(0xefe4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's snow2 Icon
-  static const snow2 = BootstrapIconData(0xefe5);
+    static const IconData snow2 = IconData(0xefe5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's snow3 Icon
-  static const snow3 = BootstrapIconData(0xefe6);
+    static const IconData snow3 = IconData(0xefe6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sort alpha down Icon
-  static const sort_alpha_down = BootstrapIconData(0xefe7);
+    static const IconData sort_alpha_down = IconData(0xefe7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sort alpha down alt Icon
-  static const sort_alpha_down_alt = BootstrapIconData(0xefe8);
+    static const IconData sort_alpha_down_alt = IconData(0xefe8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sort alpha up Icon
-  static const sort_alpha_up = BootstrapIconData(0xefe9);
+    static const IconData sort_alpha_up = IconData(0xefe9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sort alpha up alt Icon
-  static const sort_alpha_up_alt = BootstrapIconData(0xefea);
+    static const IconData sort_alpha_up_alt = IconData(0xefea, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sort down Icon
-  static const sort_down = BootstrapIconData(0xefeb);
+    static const IconData sort_down = IconData(0xefeb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sort down alt Icon
-  static const sort_down_alt = BootstrapIconData(0xefec);
+    static const IconData sort_down_alt = IconData(0xefec, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sort numeric down Icon
-  static const sort_numeric_down = BootstrapIconData(0xefed);
+    static const IconData sort_numeric_down = IconData(0xefed, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sort numeric down alt Icon
-  static const sort_numeric_down_alt = BootstrapIconData(0xefee);
+    static const IconData sort_numeric_down_alt = IconData(0xefee, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sort numeric up Icon
-  static const sort_numeric_up = BootstrapIconData(0xefef);
+    static const IconData sort_numeric_up = IconData(0xefef, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sort numeric up alt Icon
-  static const sort_numeric_up_alt = BootstrapIconData(0xeff0);
+    static const IconData sort_numeric_up_alt = IconData(0xeff0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sort up Icon
-  static const sort_up = BootstrapIconData(0xeff1);
+    static const IconData sort_up = IconData(0xeff1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sort up alt Icon
-  static const sort_up_alt = BootstrapIconData(0xeff2);
+    static const IconData sort_up_alt = IconData(0xeff2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's soundwave Icon
-  static const soundwave = BootstrapIconData(0xeff3);
+    static const IconData soundwave = IconData(0xeff3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sourceforge Icon
-  static const sourceforge = BootstrapIconData(0xeff4);
+    static const IconData sourceforge = IconData(0xeff4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's speaker Icon
-  static const speaker = BootstrapIconData(0xeff5);
+    static const IconData speaker = IconData(0xeff5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's speaker fill Icon
-  static const speaker_fill = BootstrapIconData(0xeff6);
+    static const IconData speaker_fill = IconData(0xeff6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's speedometer Icon
-  static const speedometer = BootstrapIconData(0xeff7);
+    static const IconData speedometer = IconData(0xeff7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's speedometer2 Icon
-  static const speedometer2 = BootstrapIconData(0xeff8);
+    static const IconData speedometer2 = IconData(0xeff8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's spellcheck Icon
-  static const spellcheck = BootstrapIconData(0xeff9);
+    static const IconData spellcheck = IconData(0xeff9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's spotify Icon
-  static const spotify = BootstrapIconData(0xeffa);
+    static const IconData spotify = IconData(0xeffa, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's square10 Icon
-  static const square10 = BootstrapIconData(0xeffb);
+    static const IconData square10 = IconData(0xeffb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's square fill10 Icon
-  static const square_fill10 = BootstrapIconData(0xeffc);
+    static const IconData square_fill10 = IconData(0xeffc, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's square half Icon
-  static const square_half = BootstrapIconData(0xeffd);
+    static const IconData square_half = IconData(0xeffd, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's stack Icon
-  static const stack = BootstrapIconData(0xeffe);
+    static const IconData stack = IconData(0xeffe, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's stack overflow Icon
-  static const stack_overflow = BootstrapIconData(0xefff);
+    static const IconData stack_overflow = IconData(0xefff, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's star Icon
-  static const star = BootstrapIconData(0xf000);
+    static const IconData star = IconData(0xf000, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's star fill Icon
-  static const star_fill = BootstrapIconData(0xf001);
+    static const IconData star_fill = IconData(0xf001, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's star half Icon
-  static const star_half = BootstrapIconData(0xf002);
+    static const IconData star_half = IconData(0xf002, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's stars Icon
-  static const stars = BootstrapIconData(0xf003);
+    static const IconData stars = IconData(0xf003, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's steam Icon
-  static const steam = BootstrapIconData(0xf004);
+    static const IconData steam = IconData(0xf004, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's stickies Icon
-  static const stickies = BootstrapIconData(0xf005);
+    static const IconData stickies = IconData(0xf005, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's stickies fill Icon
-  static const stickies_fill = BootstrapIconData(0xf006);
+    static const IconData stickies_fill = IconData(0xf006, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sticky Icon
-  static const sticky = BootstrapIconData(0xf007);
+    static const IconData sticky = IconData(0xf007, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sticky fill Icon
-  static const sticky_fill = BootstrapIconData(0xf008);
+    static const IconData sticky_fill = IconData(0xf008, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's stop Icon
-  static const stop = BootstrapIconData(0xf009);
+    static const IconData stop = IconData(0xf009, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's stop btn Icon
-  static const stop_btn = BootstrapIconData(0xf00a);
+    static const IconData stop_btn = IconData(0xf00a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's stop btn fill Icon
-  static const stop_btn_fill = BootstrapIconData(0xf00b);
+    static const IconData stop_btn_fill = IconData(0xf00b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's stop circle Icon
-  static const stop_circle = BootstrapIconData(0xf00c);
+    static const IconData stop_circle = IconData(0xf00c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's stop circle fill Icon
-  static const stop_circle_fill = BootstrapIconData(0xf00d);
+    static const IconData stop_circle_fill = IconData(0xf00d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's stop fill Icon
-  static const stop_fill = BootstrapIconData(0xf00e);
+    static const IconData stop_fill = IconData(0xf00e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's stoplights Icon
-  static const stoplights = BootstrapIconData(0xf00f);
+    static const IconData stoplights = IconData(0xf00f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's stoplights fill Icon
-  static const stoplights_fill = BootstrapIconData(0xf010);
+    static const IconData stoplights_fill = IconData(0xf010, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's stopwatch Icon
-  static const stopwatch = BootstrapIconData(0xf011);
+    static const IconData stopwatch = IconData(0xf011, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's stopwatch fill Icon
-  static const stopwatch_fill = BootstrapIconData(0xf012);
+    static const IconData stopwatch_fill = IconData(0xf012, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's strava Icon
-  static const strava = BootstrapIconData(0xf013);
+    static const IconData strava = IconData(0xf013, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's stripe Icon
-  static const stripe = BootstrapIconData(0xf014);
+    static const IconData stripe = IconData(0xf014, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's subscript Icon
-  static const subscript = BootstrapIconData(0xf015);
+    static const IconData subscript = IconData(0xf015, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's substack Icon
-  static const substack = BootstrapIconData(0xf016);
+    static const IconData substack = IconData(0xf016, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's subtract Icon
-  static const subtract = BootstrapIconData(0xf017);
+    static const IconData subtract = IconData(0xf017, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's suitcase Icon
-  static const suitcase = BootstrapIconData(0xf018);
+    static const IconData suitcase = IconData(0xf018, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's suitcase2 Icon
-  static const suitcase2 = BootstrapIconData(0xf019);
+    static const IconData suitcase2 = IconData(0xf019, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's suitcase2 fill Icon
-  static const suitcase2_fill = BootstrapIconData(0xf01a);
+    static const IconData suitcase2_fill = IconData(0xf01a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's suitcase fill Icon
-  static const suitcase_fill = BootstrapIconData(0xf01b);
+    static const IconData suitcase_fill = IconData(0xf01b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's suitcase lg Icon
-  static const suitcase_lg = BootstrapIconData(0xf01c);
+    static const IconData suitcase_lg = IconData(0xf01c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's suitcase lg fill Icon
-  static const suitcase_lg_fill = BootstrapIconData(0xf01d);
+    static const IconData suitcase_lg_fill = IconData(0xf01d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's suit club Icon
-  static const suit_club = BootstrapIconData(0xf01e);
+    static const IconData suit_club = IconData(0xf01e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's suit club fill Icon
-  static const suit_club_fill = BootstrapIconData(0xf01f);
+    static const IconData suit_club_fill = IconData(0xf01f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's suit diamond Icon
-  static const suit_diamond = BootstrapIconData(0xf020);
+    static const IconData suit_diamond = IconData(0xf020, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's suit diamond fill Icon
-  static const suit_diamond_fill = BootstrapIconData(0xf021);
+    static const IconData suit_diamond_fill = IconData(0xf021, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's suit heart Icon
-  static const suit_heart = BootstrapIconData(0xf022);
+    static const IconData suit_heart = IconData(0xf022, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's suit heart fill Icon
-  static const suit_heart_fill = BootstrapIconData(0xf023);
+    static const IconData suit_heart_fill = IconData(0xf023, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's suit spade Icon
-  static const suit_spade = BootstrapIconData(0xf024);
+    static const IconData suit_spade = IconData(0xf024, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's suit spade fill Icon
-  static const suit_spade_fill = BootstrapIconData(0xf025);
+    static const IconData suit_spade_fill = IconData(0xf025, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sun Icon
-  static const sun = BootstrapIconData(0xf026);
+    static const IconData sun = IconData(0xf026, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sun fill Icon
-  static const sun_fill = BootstrapIconData(0xf027);
+    static const IconData sun_fill = IconData(0xf027, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sunglasses Icon
-  static const sunglasses = BootstrapIconData(0xf028);
+    static const IconData sunglasses = IconData(0xf028, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sunrise Icon
-  static const sunrise = BootstrapIconData(0xf029);
+    static const IconData sunrise = IconData(0xf029, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sunrise fill Icon
-  static const sunrise_fill = BootstrapIconData(0xf02a);
+    static const IconData sunrise_fill = IconData(0xf02a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sunset Icon
-  static const sunset = BootstrapIconData(0xf02b);
+    static const IconData sunset = IconData(0xf02b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's sunset fill Icon
-  static const sunset_fill = BootstrapIconData(0xf02c);
+    static const IconData sunset_fill = IconData(0xf02c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's superscript Icon
-  static const superscript = BootstrapIconData(0xf02d);
+    static const IconData superscript = IconData(0xf02d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's symmetry horizontal Icon
-  static const symmetry_horizontal = BootstrapIconData(0xf02e);
+    static const IconData symmetry_horizontal = IconData(0xf02e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's symmetry vertical Icon
-  static const symmetry_vertical = BootstrapIconData(0xf02f);
+    static const IconData symmetry_vertical = IconData(0xf02f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's table Icon
-  static const table = BootstrapIconData(0xf030);
+    static const IconData table = IconData(0xf030, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's tablet Icon
-  static const tablet = BootstrapIconData(0xf031);
+    static const IconData tablet = IconData(0xf031, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's tablet fill Icon
-  static const tablet_fill = BootstrapIconData(0xf032);
+    static const IconData tablet_fill = IconData(0xf032, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's tablet landscape Icon
-  static const tablet_landscape = BootstrapIconData(0xf033);
+    static const IconData tablet_landscape = IconData(0xf033, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's tablet landscape fill Icon
-  static const tablet_landscape_fill = BootstrapIconData(0xf034);
+    static const IconData tablet_landscape_fill = IconData(0xf034, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's tag Icon
-  static const tag = BootstrapIconData(0xf035);
+    static const IconData tag = IconData(0xf035, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's tag fill Icon
-  static const tag_fill = BootstrapIconData(0xf036);
+    static const IconData tag_fill = IconData(0xf036, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's tags Icon
-  static const tags = BootstrapIconData(0xf037);
+    static const IconData tags = IconData(0xf037, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's tags fill Icon
-  static const tags_fill = BootstrapIconData(0xf038);
+    static const IconData tags_fill = IconData(0xf038, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's taxi front Icon
-  static const taxi_front = BootstrapIconData(0xf039);
+    static const IconData taxi_front = IconData(0xf039, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's taxi front fill Icon
-  static const taxi_front_fill = BootstrapIconData(0xf03a);
+    static const IconData taxi_front_fill = IconData(0xf03a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's telegram Icon
-  static const telegram = BootstrapIconData(0xf03b);
+    static const IconData telegram = IconData(0xf03b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's telephone Icon
-  static const telephone = BootstrapIconData(0xf03c);
+    static const IconData telephone = IconData(0xf03c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's telephone fill Icon
-  static const telephone_fill = BootstrapIconData(0xf03d);
+    static const IconData telephone_fill = IconData(0xf03d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's telephone forward Icon
-  static const telephone_forward = BootstrapIconData(0xf03e);
+    static const IconData telephone_forward = IconData(0xf03e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's telephone forward fill Icon
-  static const telephone_forward_fill = BootstrapIconData(0xf03f);
+    static const IconData telephone_forward_fill = IconData(0xf03f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's telephone inbound Icon
-  static const telephone_inbound = BootstrapIconData(0xf040);
+    static const IconData telephone_inbound = IconData(0xf040, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's telephone inbound fill Icon
-  static const telephone_inbound_fill = BootstrapIconData(0xf041);
+    static const IconData telephone_inbound_fill = IconData(0xf041, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's telephone minus Icon
-  static const telephone_minus = BootstrapIconData(0xf042);
+    static const IconData telephone_minus = IconData(0xf042, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's telephone minus fill Icon
-  static const telephone_minus_fill = BootstrapIconData(0xf043);
+    static const IconData telephone_minus_fill = IconData(0xf043, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's telephone outbound Icon
-  static const telephone_outbound = BootstrapIconData(0xf044);
+    static const IconData telephone_outbound = IconData(0xf044, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's telephone outbound fill Icon
-  static const telephone_outbound_fill = BootstrapIconData(0xf045);
+    static const IconData telephone_outbound_fill = IconData(0xf045, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's telephone plus Icon
-  static const telephone_plus = BootstrapIconData(0xf046);
+    static const IconData telephone_plus = IconData(0xf046, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's telephone plus fill Icon
-  static const telephone_plus_fill = BootstrapIconData(0xf047);
+    static const IconData telephone_plus_fill = IconData(0xf047, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's telephone x Icon
-  static const telephone_x = BootstrapIconData(0xf048);
+    static const IconData telephone_x = IconData(0xf048, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's telephone x fill Icon
-  static const telephone_x_fill = BootstrapIconData(0xf049);
+    static const IconData telephone_x_fill = IconData(0xf049, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's tencent qq Icon
-  static const tencent_qq = BootstrapIconData(0xf04a);
+    static const IconData tencent_qq = IconData(0xf04a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's terminal Icon
-  static const terminal = BootstrapIconData(0xf04b);
+    static const IconData terminal = IconData(0xf04b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's terminal dash Icon
-  static const terminal_dash = BootstrapIconData(0xf04c);
+    static const IconData terminal_dash = IconData(0xf04c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's terminal fill Icon
-  static const terminal_fill = BootstrapIconData(0xf04d);
+    static const IconData terminal_fill = IconData(0xf04d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's terminal plus Icon
-  static const terminal_plus = BootstrapIconData(0xf04e);
+    static const IconData terminal_plus = IconData(0xf04e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's terminal split Icon
-  static const terminal_split = BootstrapIconData(0xf04f);
+    static const IconData terminal_split = IconData(0xf04f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's terminal x Icon
-  static const terminal_x = BootstrapIconData(0xf050);
+    static const IconData terminal_x = IconData(0xf050, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's textarea Icon
-  static const textarea = BootstrapIconData(0xf051);
+    static const IconData textarea = IconData(0xf051, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's textarea resize Icon
-  static const textarea_resize = BootstrapIconData(0xf052);
+    static const IconData textarea_resize = IconData(0xf052, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's textarea t Icon
-  static const textarea_t = BootstrapIconData(0xf053);
+    static const IconData textarea_t = IconData(0xf053, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's text center Icon
-  static const text_center = BootstrapIconData(0xf054);
+    static const IconData text_center = IconData(0xf054, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's text indent left Icon
-  static const text_indent_left = BootstrapIconData(0xf055);
+    static const IconData text_indent_left = IconData(0xf055, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's text indent right Icon
-  static const text_indent_right = BootstrapIconData(0xf056);
+    static const IconData text_indent_right = IconData(0xf056, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's text left Icon
-  static const text_left = BootstrapIconData(0xf057);
+    static const IconData text_left = IconData(0xf057, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's text paragraph Icon
-  static const text_paragraph = BootstrapIconData(0xf058);
+    static const IconData text_paragraph = IconData(0xf058, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's text right Icon
-  static const text_right = BootstrapIconData(0xf059);
+    static const IconData text_right = IconData(0xf059, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's text wrap Icon
-  static const text_wrap = BootstrapIconData(0xf05a);
+    static const IconData text_wrap = IconData(0xf05a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's thermometer Icon
-  static const thermometer = BootstrapIconData(0xf05b);
+    static const IconData thermometer = IconData(0xf05b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's thermometer half Icon
-  static const thermometer_half = BootstrapIconData(0xf05c);
+    static const IconData thermometer_half = IconData(0xf05c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's thermometer high Icon
-  static const thermometer_high = BootstrapIconData(0xf05d);
+    static const IconData thermometer_high = IconData(0xf05d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's thermometer low Icon
-  static const thermometer_low = BootstrapIconData(0xf05e);
+    static const IconData thermometer_low = IconData(0xf05e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's thermometer snow Icon
-  static const thermometer_snow = BootstrapIconData(0xf05f);
+    static const IconData thermometer_snow = IconData(0xf05f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's thermometer sun Icon
-  static const thermometer_sun = BootstrapIconData(0xf060);
+    static const IconData thermometer_sun = IconData(0xf060, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's threads Icon
-  static const threads = BootstrapIconData(0xf061);
+    static const IconData threads = IconData(0xf061, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's threads fill Icon
-  static const threads_fill = BootstrapIconData(0xf062);
+    static const IconData threads_fill = IconData(0xf062, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's three dots Icon
-  static const three_dots = BootstrapIconData(0xf063);
+    static const IconData three_dots = IconData(0xf063, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's three dots vertical Icon
-  static const three_dots_vertical = BootstrapIconData(0xf064);
+    static const IconData three_dots_vertical = IconData(0xf064, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's thunderbolt Icon
-  static const thunderbolt = BootstrapIconData(0xf065);
+    static const IconData thunderbolt = IconData(0xf065, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's thunderbolt fill Icon
-  static const thunderbolt_fill = BootstrapIconData(0xf066);
+    static const IconData thunderbolt_fill = IconData(0xf066, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's ticket Icon
-  static const ticket = BootstrapIconData(0xf067);
+    static const IconData ticket = IconData(0xf067, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's ticket detailed Icon
-  static const ticket_detailed = BootstrapIconData(0xf068);
+    static const IconData ticket_detailed = IconData(0xf068, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's ticket detailed fill Icon
-  static const ticket_detailed_fill = BootstrapIconData(0xf069);
+    static const IconData ticket_detailed_fill = IconData(0xf069, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's ticket fill Icon
-  static const ticket_fill = BootstrapIconData(0xf06a);
+    static const IconData ticket_fill = IconData(0xf06a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's ticket perforated Icon
-  static const ticket_perforated = BootstrapIconData(0xf06b);
+    static const IconData ticket_perforated = IconData(0xf06b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's ticket perforated fill Icon
-  static const ticket_perforated_fill = BootstrapIconData(0xf06c);
+    static const IconData ticket_perforated_fill = IconData(0xf06c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's tiktok Icon
-  static const tiktok = BootstrapIconData(0xf06d);
+    static const IconData tiktok = IconData(0xf06d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's toggle2 off Icon
-  static const toggle2_off = BootstrapIconData(0xf06e);
+    static const IconData toggle2_off = IconData(0xf06e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's toggle2 on Icon
-  static const toggle2_on = BootstrapIconData(0xf06f);
+    static const IconData toggle2_on = IconData(0xf06f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's toggle off Icon
-  static const toggle_off = BootstrapIconData(0xf070);
+    static const IconData toggle_off = IconData(0xf070, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's toggle on Icon
-  static const toggle_on = BootstrapIconData(0xf071);
+    static const IconData toggle_on = IconData(0xf071, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's toggles Icon
-  static const toggles = BootstrapIconData(0xf072);
+    static const IconData toggles = IconData(0xf072, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's toggles2 Icon
-  static const toggles2 = BootstrapIconData(0xf073);
+    static const IconData toggles2 = IconData(0xf073, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's tools Icon
-  static const tools = BootstrapIconData(0xf074);
+    static const IconData tools = IconData(0xf074, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's tornado Icon
-  static const tornado = BootstrapIconData(0xf075);
+    static const IconData tornado = IconData(0xf075, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's train freight front Icon
-  static const train_freight_front = BootstrapIconData(0xf076);
+    static const IconData train_freight_front = IconData(0xf076, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's train freight front fill Icon
-  static const train_freight_front_fill = BootstrapIconData(0xf077);
+    static const IconData train_freight_front_fill = IconData(0xf077, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's train front Icon
-  static const train_front = BootstrapIconData(0xf078);
+    static const IconData train_front = IconData(0xf078, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's train front fill Icon
-  static const train_front_fill = BootstrapIconData(0xf079);
+    static const IconData train_front_fill = IconData(0xf079, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's train lightrail front Icon
-  static const train_lightrail_front = BootstrapIconData(0xf07a);
+    static const IconData train_lightrail_front = IconData(0xf07a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's train lightrail front fill Icon
-  static const train_lightrail_front_fill = BootstrapIconData(0xf07b);
+    static const IconData train_lightrail_front_fill = IconData(0xf07b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's translate Icon
-  static const translate = BootstrapIconData(0xf07c);
+    static const IconData translate = IconData(0xf07c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's transparency Icon
-  static const transparency = BootstrapIconData(0xf07d);
+    static const IconData transparency = IconData(0xf07d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's trash Icon
-  static const trash = BootstrapIconData(0xf07e);
+    static const IconData trash = IconData(0xf07e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's trash2 Icon
-  static const trash2 = BootstrapIconData(0xf07f);
+    static const IconData trash2 = IconData(0xf07f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's trash2 fill Icon
-  static const trash2_fill = BootstrapIconData(0xf080);
+    static const IconData trash2_fill = IconData(0xf080, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's trash3 Icon
-  static const trash3 = BootstrapIconData(0xf081);
+    static const IconData trash3 = IconData(0xf081, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's trash3 fill Icon
-  static const trash3_fill = BootstrapIconData(0xf082);
+    static const IconData trash3_fill = IconData(0xf082, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's trash fill Icon
-  static const trash_fill = BootstrapIconData(0xf083);
+    static const IconData trash_fill = IconData(0xf083, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's tree Icon
-  static const tree = BootstrapIconData(0xf084);
+    static const IconData tree = IconData(0xf084, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's tree fill Icon
-  static const tree_fill = BootstrapIconData(0xf085);
+    static const IconData tree_fill = IconData(0xf085, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's trello Icon
-  static const trello = BootstrapIconData(0xf086);
+    static const IconData trello = IconData(0xf086, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's triangle Icon
-  static const triangle = BootstrapIconData(0xf087);
+    static const IconData triangle = IconData(0xf087, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's triangle fill Icon
-  static const triangle_fill = BootstrapIconData(0xf088);
+    static const IconData triangle_fill = IconData(0xf088, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's triangle half Icon
-  static const triangle_half = BootstrapIconData(0xf089);
+    static const IconData triangle_half = IconData(0xf089, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's trophy Icon
-  static const trophy = BootstrapIconData(0xf08a);
+    static const IconData trophy = IconData(0xf08a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's trophy fill Icon
-  static const trophy_fill = BootstrapIconData(0xf08b);
+    static const IconData trophy_fill = IconData(0xf08b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's tropical storm Icon
-  static const tropical_storm = BootstrapIconData(0xf08c);
+    static const IconData tropical_storm = IconData(0xf08c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's truck Icon
-  static const truck = BootstrapIconData(0xf08d);
+    static const IconData truck = IconData(0xf08d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's truck flatbed Icon
-  static const truck_flatbed = BootstrapIconData(0xf08e);
+    static const IconData truck_flatbed = IconData(0xf08e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's truck front Icon
-  static const truck_front = BootstrapIconData(0xf08f);
+    static const IconData truck_front = IconData(0xf08f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's truck front fill Icon
-  static const truck_front_fill = BootstrapIconData(0xf090);
+    static const IconData truck_front_fill = IconData(0xf090, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's tsunami Icon
-  static const tsunami = BootstrapIconData(0xf091);
+    static const IconData tsunami = IconData(0xf091, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's tv Icon
-  static const tv = BootstrapIconData(0xf092);
+    static const IconData tv = IconData(0xf092, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's tv fill Icon
-  static const tv_fill = BootstrapIconData(0xf093);
+    static const IconData tv_fill = IconData(0xf093, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's twitch Icon
-  static const twitch = BootstrapIconData(0xf094);
+    static const IconData twitch = IconData(0xf094, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's twitter Icon
-  static const twitter = BootstrapIconData(0xf095);
+    static const IconData twitter = IconData(0xf095, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's twitter x Icon
-  static const twitter_x = BootstrapIconData(0xf096);
+    static const IconData twitter_x = IconData(0xf096, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's type Icon
-  static const type = BootstrapIconData(0xf097);
+    static const IconData type = IconData(0xf097, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's type bold Icon
-  static const type_bold = BootstrapIconData(0xf098);
+    static const IconData type_bold = IconData(0xf098, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's type h1 Icon
-  static const type_h1 = BootstrapIconData(0xf099);
+    static const IconData type_h1 = IconData(0xf099, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's type h2 Icon
-  static const type_h2 = BootstrapIconData(0xf09a);
+    static const IconData type_h2 = IconData(0xf09a, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's type h3 Icon
-  static const type_h3 = BootstrapIconData(0xf09b);
+    static const IconData type_h3 = IconData(0xf09b, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's type h4 Icon
-  static const type_h4 = BootstrapIconData(0xf09c);
+    static const IconData type_h4 = IconData(0xf09c, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's type h5 Icon
-  static const type_h5 = BootstrapIconData(0xf09d);
+    static const IconData type_h5 = IconData(0xf09d, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's type h6 Icon
-  static const type_h6 = BootstrapIconData(0xf09e);
+    static const IconData type_h6 = IconData(0xf09e, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's type italic Icon
-  static const type_italic = BootstrapIconData(0xf09f);
+    static const IconData type_italic = IconData(0xf09f, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's type strikethrough Icon
-  static const type_strikethrough = BootstrapIconData(0xf0a0);
+    static const IconData type_strikethrough = IconData(0xf0a0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's type underline Icon
-  static const type_underline = BootstrapIconData(0xf0a1);
+    static const IconData type_underline = IconData(0xf0a1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's ubuntu Icon
-  static const ubuntu = BootstrapIconData(0xf0a2);
+    static const IconData ubuntu = IconData(0xf0a2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's ui checks Icon
-  static const ui_checks = BootstrapIconData(0xf0a3);
+    static const IconData ui_checks = IconData(0xf0a3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's ui checks grid Icon
-  static const ui_checks_grid = BootstrapIconData(0xf0a4);
+    static const IconData ui_checks_grid = IconData(0xf0a4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's ui radios Icon
-  static const ui_radios = BootstrapIconData(0xf0a5);
+    static const IconData ui_radios = IconData(0xf0a5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's ui radios grid Icon
-  static const ui_radios_grid = BootstrapIconData(0xf0a6);
+    static const IconData ui_radios_grid = IconData(0xf0a6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's umbrella Icon
-  static const umbrella = BootstrapIconData(0xf0a7);
+    static const IconData umbrella = IconData(0xf0a7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's umbrella fill Icon
-  static const umbrella_fill = BootstrapIconData(0xf0a8);
+    static const IconData umbrella_fill = IconData(0xf0a8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's unindent Icon
-  static const unindent = BootstrapIconData(0xf0a9);
+    static const IconData unindent = IconData(0xf0a9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's union Icon
-  static const union = BootstrapIconData(0xf0aa);
+    static const IconData union = IconData(0xf0aa, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's unity Icon
-  static const unity = BootstrapIconData(0xf0ab);
+    static const IconData unity = IconData(0xf0ab, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's universal access Icon
-  static const universal_access = BootstrapIconData(0xf0ac);
+    static const IconData universal_access = IconData(0xf0ac, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's universal access circle Icon
-  static const universal_access_circle = BootstrapIconData(0xf0ad);
+    static const IconData universal_access_circle = IconData(0xf0ad, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's unlock Icon
-  static const unlock = BootstrapIconData(0xf0ae);
+    static const IconData unlock = IconData(0xf0ae, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's unlock fill Icon
-  static const unlock_fill = BootstrapIconData(0xf0af);
+    static const IconData unlock_fill = IconData(0xf0af, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's upc Icon
-  static const upc = BootstrapIconData(0xf0b0);
+    static const IconData upc = IconData(0xf0b0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's upc scan Icon
-  static const upc_scan = BootstrapIconData(0xf0b1);
+    static const IconData upc_scan = IconData(0xf0b1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's upload Icon
-  static const upload = BootstrapIconData(0xf0b2);
+    static const IconData upload = IconData(0xf0b2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's usb Icon
-  static const usb = BootstrapIconData(0xf0b3);
+    static const IconData usb = IconData(0xf0b3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's usb c Icon
-  static const usb_c = BootstrapIconData(0xf0b4);
+    static const IconData usb_c = IconData(0xf0b4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's usb c fill Icon
-  static const usb_c_fill = BootstrapIconData(0xf0b5);
+    static const IconData usb_c_fill = IconData(0xf0b5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's usb drive Icon
-  static const usb_drive = BootstrapIconData(0xf0b6);
+    static const IconData usb_drive = IconData(0xf0b6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's usb drive fill Icon
-  static const usb_drive_fill = BootstrapIconData(0xf0b7);
+    static const IconData usb_drive_fill = IconData(0xf0b7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's usb fill Icon
-  static const usb_fill = BootstrapIconData(0xf0b8);
+    static const IconData usb_fill = IconData(0xf0b8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's usb micro Icon
-  static const usb_micro = BootstrapIconData(0xf0b9);
+    static const IconData usb_micro = IconData(0xf0b9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's usb micro fill Icon
-  static const usb_micro_fill = BootstrapIconData(0xf0ba);
+    static const IconData usb_micro_fill = IconData(0xf0ba, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's usb mini Icon
-  static const usb_mini = BootstrapIconData(0xf0bb);
+    static const IconData usb_mini = IconData(0xf0bb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's usb mini fill Icon
-  static const usb_mini_fill = BootstrapIconData(0xf0bc);
+    static const IconData usb_mini_fill = IconData(0xf0bc, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's usb plug Icon
-  static const usb_plug = BootstrapIconData(0xf0bd);
+    static const IconData usb_plug = IconData(0xf0bd, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's usb plug fill Icon
-  static const usb_plug_fill = BootstrapIconData(0xf0be);
+    static const IconData usb_plug_fill = IconData(0xf0be, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's usb symbol Icon
-  static const usb_symbol = BootstrapIconData(0xf0bf);
+    static const IconData usb_symbol = IconData(0xf0bf, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's valentine Icon
-  static const valentine = BootstrapIconData(0xf0c0);
+    static const IconData valentine = IconData(0xf0c0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's valentine2 Icon
-  static const valentine2 = BootstrapIconData(0xf0c1);
+    static const IconData valentine2 = IconData(0xf0c1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's vector pen Icon
-  static const vector_pen = BootstrapIconData(0xf0c2);
+    static const IconData vector_pen = IconData(0xf0c2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's view list Icon
-  static const view_list = BootstrapIconData(0xf0c3);
+    static const IconData view_list = IconData(0xf0c3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's view stacked Icon
-  static const view_stacked = BootstrapIconData(0xf0c4);
+    static const IconData view_stacked = IconData(0xf0c4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's vignette Icon
-  static const vignette = BootstrapIconData(0xf0c5);
+    static const IconData vignette = IconData(0xf0c5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's vimeo Icon
-  static const vimeo = BootstrapIconData(0xf0c6);
+    static const IconData vimeo = IconData(0xf0c6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's vinyl Icon
-  static const vinyl = BootstrapIconData(0xf0c7);
+    static const IconData vinyl = IconData(0xf0c7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's vinyl fill Icon
-  static const vinyl_fill = BootstrapIconData(0xf0c8);
+    static const IconData vinyl_fill = IconData(0xf0c8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's virus Icon
-  static const virus = BootstrapIconData(0xf0c9);
+    static const IconData virus = IconData(0xf0c9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's virus2 Icon
-  static const virus2 = BootstrapIconData(0xf0ca);
+    static const IconData virus2 = IconData(0xf0ca, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's voicemail Icon
-  static const voicemail = BootstrapIconData(0xf0cb);
+    static const IconData voicemail = IconData(0xf0cb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's volume down Icon
-  static const volume_down = BootstrapIconData(0xf0cc);
+    static const IconData volume_down = IconData(0xf0cc, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's volume down fill Icon
-  static const volume_down_fill = BootstrapIconData(0xf0cd);
+    static const IconData volume_down_fill = IconData(0xf0cd, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's volume mute Icon
-  static const volume_mute = BootstrapIconData(0xf0ce);
+    static const IconData volume_mute = IconData(0xf0ce, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's volume mute fill Icon
-  static const volume_mute_fill = BootstrapIconData(0xf0cf);
+    static const IconData volume_mute_fill = IconData(0xf0cf, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's volume off Icon
-  static const volume_off = BootstrapIconData(0xf0d0);
+    static const IconData volume_off = IconData(0xf0d0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's volume off fill Icon
-  static const volume_off_fill = BootstrapIconData(0xf0d1);
+    static const IconData volume_off_fill = IconData(0xf0d1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's volume up Icon
-  static const volume_up = BootstrapIconData(0xf0d2);
+    static const IconData volume_up = IconData(0xf0d2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's volume up fill Icon
-  static const volume_up_fill = BootstrapIconData(0xf0d3);
+    static const IconData volume_up_fill = IconData(0xf0d3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's vr Icon
-  static const vr = BootstrapIconData(0xf0d4);
+    static const IconData vr = IconData(0xf0d4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's wallet Icon
-  static const wallet = BootstrapIconData(0xf0d5);
+    static const IconData wallet = IconData(0xf0d5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's wallet2 Icon
-  static const wallet2 = BootstrapIconData(0xf0d6);
+    static const IconData wallet2 = IconData(0xf0d6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's wallet fill Icon
-  static const wallet_fill = BootstrapIconData(0xf0d7);
+    static const IconData wallet_fill = IconData(0xf0d7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's watch Icon
-  static const watch = BootstrapIconData(0xf0d8);
+    static const IconData watch = IconData(0xf0d8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's water Icon
-  static const water = BootstrapIconData(0xf0d9);
+    static const IconData water = IconData(0xf0d9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's webcam Icon
-  static const webcam = BootstrapIconData(0xf0da);
+    static const IconData webcam = IconData(0xf0da, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's webcam fill Icon
-  static const webcam_fill = BootstrapIconData(0xf0db);
+    static const IconData webcam_fill = IconData(0xf0db, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's wechat Icon
-  static const wechat = BootstrapIconData(0xf0dc);
+    static const IconData wechat = IconData(0xf0dc, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's whatsapp Icon
-  static const whatsapp = BootstrapIconData(0xf0dd);
+    static const IconData whatsapp = IconData(0xf0dd, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's wifi Icon
-  static const wifi = BootstrapIconData(0xf0de);
+    static const IconData wifi = IconData(0xf0de, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's wifi 1 Icon
-  static const wifi_1 = BootstrapIconData(0xf0df);
+    static const IconData wifi_1 = IconData(0xf0df, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's wifi 2 Icon
-  static const wifi_2 = BootstrapIconData(0xf0e0);
+    static const IconData wifi_2 = IconData(0xf0e0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's wifi off Icon
-  static const wifi_off = BootstrapIconData(0xf0e1);
+    static const IconData wifi_off = IconData(0xf0e1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's wikipedia Icon
-  static const wikipedia = BootstrapIconData(0xf0e2);
+    static const IconData wikipedia = IconData(0xf0e2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's wind Icon
-  static const wind = BootstrapIconData(0xf0e3);
+    static const IconData wind = IconData(0xf0e3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's window Icon
-  static const window = BootstrapIconData(0xf0e4);
+    static const IconData window = IconData(0xf0e4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's window dash Icon
-  static const window_dash = BootstrapIconData(0xf0e5);
+    static const IconData window_dash = IconData(0xf0e5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's window desktop Icon
-  static const window_desktop = BootstrapIconData(0xf0e6);
+    static const IconData window_desktop = IconData(0xf0e6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's window dock Icon
-  static const window_dock = BootstrapIconData(0xf0e7);
+    static const IconData window_dock = IconData(0xf0e7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's window fullscreen Icon
-  static const window_fullscreen = BootstrapIconData(0xf0e8);
+    static const IconData window_fullscreen = IconData(0xf0e8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's window plus Icon
-  static const window_plus = BootstrapIconData(0xf0e9);
+    static const IconData window_plus = IconData(0xf0e9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's windows Icon
-  static const windows = BootstrapIconData(0xf0ea);
+    static const IconData windows = IconData(0xf0ea, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's window sidebar Icon
-  static const window_sidebar = BootstrapIconData(0xf0eb);
+    static const IconData window_sidebar = IconData(0xf0eb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's window split Icon
-  static const window_split = BootstrapIconData(0xf0ec);
+    static const IconData window_split = IconData(0xf0ec, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's window stack Icon
-  static const window_stack = BootstrapIconData(0xf0ed);
+    static const IconData window_stack = IconData(0xf0ed, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's window x Icon
-  static const window_x = BootstrapIconData(0xf0ee);
+    static const IconData window_x = IconData(0xf0ee, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's wordpress Icon
-  static const wordpress = BootstrapIconData(0xf0ef);
+    static const IconData wordpress = IconData(0xf0ef, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's wrench Icon
-  static const wrench = BootstrapIconData(0xf0f0);
+    static const IconData wrench = IconData(0xf0f0, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's wrench adjustable Icon
-  static const wrench_adjustable = BootstrapIconData(0xf0f1);
+    static const IconData wrench_adjustable = IconData(0xf0f1, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's wrench adjustable circle Icon
-  static const wrench_adjustable_circle = BootstrapIconData(0xf0f2);
+    static const IconData wrench_adjustable_circle = IconData(0xf0f2, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's wrench adjustable circle fill Icon
-  static const wrench_adjustable_circle_fill = BootstrapIconData(0xf0f3);
+    static const IconData wrench_adjustable_circle_fill = IconData(0xf0f3, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's x Icon
-  static const x = BootstrapIconData(0xf0f4);
+    static const IconData x = IconData(0xf0f4, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's xbox Icon
-  static const xbox = BootstrapIconData(0xf0f5);
+    static const IconData xbox = IconData(0xf0f5, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's x circle Icon
-  static const x_circle = BootstrapIconData(0xf0f6);
+    static const IconData x_circle = IconData(0xf0f6, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's x circle fill Icon
-  static const x_circle_fill = BootstrapIconData(0xf0f7);
+    static const IconData x_circle_fill = IconData(0xf0f7, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's x diamond Icon
-  static const x_diamond = BootstrapIconData(0xf0f8);
+    static const IconData x_diamond = IconData(0xf0f8, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's x diamond fill Icon
-  static const x_diamond_fill = BootstrapIconData(0xf0f9);
+    static const IconData x_diamond_fill = IconData(0xf0f9, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's x lg Icon
-  static const x_lg = BootstrapIconData(0xf0fa);
+    static const IconData x_lg = IconData(0xf0fa, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's x octagon Icon
-  static const x_octagon = BootstrapIconData(0xf0fb);
+    static const IconData x_octagon = IconData(0xf0fb, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's x octagon fill Icon
-  static const x_octagon_fill = BootstrapIconData(0xf0fc);
+    static const IconData x_octagon_fill = IconData(0xf0fc, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's x square Icon
-  static const x_square = BootstrapIconData(0xf0fd);
+    static const IconData x_square = IconData(0xf0fd, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's x square fill Icon
-  static const x_square_fill = BootstrapIconData(0xf0fe);
+    static const IconData x_square_fill = IconData(0xf0fe, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's yelp Icon
-  static const yelp = BootstrapIconData(0xf0ff);
+    static const IconData yelp = IconData(0xf0ff, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's yin yang Icon
-  static const yin_yang = BootstrapIconData(0xf100);
+    static const IconData yin_yang = IconData(0xf100, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's youtube Icon
-  static const youtube = BootstrapIconData(0xf101);
+    static const IconData youtube = IconData(0xf101, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's zoom in Icon
-  static const zoom_in = BootstrapIconData(0xf102);
+    static const IconData zoom_in = IconData(0xf102, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 
   /// Bootstrap's zoom out Icon
-  static const zoom_out = BootstrapIconData(0xf103);
+    static const IconData zoom_out = IconData(0xf103, fontFamily: 'BootstrapIconData', fontPackage: 'icon_plus');
 }
