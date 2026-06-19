@@ -1,13 +1,13 @@
 ﻿name: icon_plus
-description: Icons Plus is a package that has many icon packs that are popular and easy to use, such as Bootstrap, Font Awesome, Eva Icons, Line Awesome, Ionicons, and others.
-version: 5.0.0
+description: Icon Plus is a package that has many icon packs that are popular and easy to use, such as Bootstrap, Font Awesome, Eva Icons, Line Awesome, Ionicons, and others.
+version: 0.1.0
 homepage: https://github.com/ramazan351
 repository: https://github.com/ramazan351/icon_plus
 issue_tracker: https://github.com/ramazan351/icon_plus/issues
 
 environment:
-  sdk: ">=2.16.1 <4.0.0"
-  flutter: ">=1.17.0"
+  sdk: ">=3.2.0 <4.0.0"
+  flutter: ">=3.10.0"
 
 dependencies:
   flutter:
